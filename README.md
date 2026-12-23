@@ -4,7 +4,7 @@
 
 **What can an observer who can never see past a horizon learn about quantum entanglement that crosses it?**
 
-**➜ [Listening across a horizon](https://krzysztofpiech.github.io/entangled-horizon/)**: an illustrated explanation for everyone, in English and Polish (*Nasłuchiwanie zza horyzontu*).
+**➜ [Listening across a horizon](https://krzysztofpiech.github.io/entangled-horizon/)**: an illustrated, interactive explanation at three levels of depth, in English and Polish (*Nasłuchiwanie zza horyzontu*).
 
 ## The idea in three sentences
 
@@ -21,7 +21,7 @@ Each paper gets its own folder here (`paper1/`, …) with the manuscript, the da
 
 ## On the shoulders of giants
 
-This work builds on Michalski and Dragan and on a long line of research, including work by Polish physicists on relativity and quantum entanglement. The [web page](https://krzysztofpiech.github.io/entangled-horizon/) has a short timeline. The Michalski–Dragan notebook is archived by its authors on [Zenodo (record 20801173)](https://zenodo.org/records/20801173).
+This work builds on Michalski and Dragan and on a long line of research, including work by Polish physicists on relativity and quantum entanglement. The [web page](https://krzysztofpiech.github.io/entangled-horizon/) has a map of the discoveries that led to this question. The Michalski–Dragan notebook is archived by its authors on [Zenodo (record 20801173)](https://zenodo.org/records/20801173).
 
 ## Use of AI tools
 
