@@ -29,7 +29,7 @@ python3 plot_results.py                                    # numpy, scipy, panda
 python3 evidence/witness_correction/certify_witness.py     # numpy, scipy, python-flint 0.9.0
 ```
 
-The second command redraws all figures and compares them with the recorded optima. The third proves the upper bound P_H < 0.225071591802387 at one rational receiver setting, in a few seconds. Do not use `python -O`, which disables the assertions.
+The archived release (Zenodo and GitHub source downloads) contains the data and code without the two manuscript files; there, add `--ignore-missing` to the first command. The second command redraws all figures and compares them with the recorded optima. The third proves the upper bound P_H < 0.225071591802387 at one rational receiver setting, in a few seconds. Do not use `python -O`, which disables the assertions.
 
 ## Reading the historical records
 

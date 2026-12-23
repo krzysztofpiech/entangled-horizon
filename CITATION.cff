@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this material, please cite it as below."
+title: "Entangled Horizon, Paper 1: data, computer-assisted proofs and code for optimal homodyne discrimination of Gaussian field states in a Rindler wedge"
+type: dataset
+version: 1.0.1
+date-released: 2026-12-23
+authors:
+  - family-names: Piech
+    given-names: Krzysztof
+    affiliation: Lazarski University
+    orcid: "https://orcid.org/0000-0001-8120-3675"
+license: CC-BY-4.0
+repository-code: "https://github.com/krzysztofpiech/entangled-horizon"
+url: "https://krzysztofpiech.github.io/entangled-horizon/"

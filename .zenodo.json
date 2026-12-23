@@ -1,0 +1,47 @@
+{
+  "title": "Entangled Horizon, Paper 1: data, computer-assisted proofs and code for optimal homodyne discrimination of Gaussian field states in a Rindler wedge",
+  "upload_type": "dataset",
+  "description": "<p>Numerical data, computer-assisted proofs, certificates and code for the paper <em>Optimal homodyne discrimination of Gaussian field states in a Rindler wedge: unique thresholds and infrared crossover</em> (K. Piech, manuscript version 1.0.1, 23 December 2026, not yet peer reviewed).</p><p>The paper asks how well a uniformly accelerated observer can distinguish a two-mode squeezed state of a massless scalar field in 1+1 dimensions from the product of its marginals, and which homodyne receiver is best. It builds on P. Michalski and A. Dragan, Phys. Rev. A 114, 012420 (2026).</p><p>Contents of the folder <code>paper1/</code>:</p><ul><li><code>EVIDENCE_MAP.md</code>: for each theorem, equation and table, the supporting files and the scope of each check;</li><li><code>data/</code>, <code>figures/</code>, <code>plot_results.py</code>: the data behind the figures, the figures and the plotting program;</li><li><code>evidence/</code>, <code>archive/</code>: interval-arithmetic certificates, replay records, audit programs and logs;</li><li><code>lean/</code>: Lean 4 sources and build logs for selected algebraic lemmas;</li><li><code>SHA256SUMS</code>, <code>PROVENANCE.txt</code>: checksums and origin of the files.</li></ul><p>Status: Theorems 1&ndash;3 and Proposition 4 rest on the analytic proofs in the paper together with the listed certificates. The comparison with unrestricted (Helstrom) measurements over the narrow interval Q_h is conditional: 1,939 of 2,048 initial rectangles are verified, so it is not a completed certificate. Lean covers the stated algebraic lemmas only.</p><p>The manuscript itself is not part of this record.</p>",
+  "version": "1.0.1",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "language": "eng",
+  "creators": [
+    {
+      "name": "Piech, Krzysztof",
+      "affiliation": "Lazarski University",
+      "orcid": "0000-0001-8120-3675"
+    }
+  ],
+  "keywords": [
+    "Unruh effect",
+    "Rindler wedge",
+    "quantum state discrimination",
+    "homodyne detection",
+    "Gaussian states",
+    "quantum entanglement",
+    "relativistic quantum information",
+    "computer-assisted proof",
+    "interval arithmetic",
+    "Lean 4"
+  ],
+  "related_identifiers": [
+    {
+      "scheme": "doi",
+      "identifier": "10.1103/1mch-w3zx",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "scheme": "doi",
+      "identifier": "10.5281/zenodo.20801173",
+      "relation": "references"
+    },
+    {
+      "scheme": "url",
+      "identifier": "https://krzysztofpiech.github.io/entangled-horizon/",
+      "relation": "isDocumentedBy"
+    }
+  ],
+  "notes": "<p>Source code (*.py, *.cpp, *.lean, *.sh) is also available under the MIT licence; see the file LICENSE. AI tools assisted with derivations, programming, numerical checks and editing; the author takes responsibility for the content.</p>"
+}
