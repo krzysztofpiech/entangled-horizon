@@ -3,6 +3,7 @@ message: "If you use this material, please cite it as below."
 title: "Entangled Horizon, Paper 1: data, computer-assisted proofs and code for optimal homodyne discrimination of Gaussian field states in a Rindler wedge"
 type: dataset
 version: 1.0.1
+doi: 10.5281/zenodo.25567343
 date-released: 2026-12-23
 authors:
   - family-names: Piech
