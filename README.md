@@ -19,7 +19,7 @@ An observer who keeps accelerating in empty space has a horizon behind them, jus
 
 Each paper gets its own folder here (`paper1/`, …) with the manuscript, the data behind every figure, the computer-assisted proofs and their checksums. Every release is archived on Zenodo with a DOI. Material appears together with the arXiv preprint.
 
-## Standing on shoulders
+## On the shoulders of giants
 
 This work builds on Michalski and Dragan and on a long line of research, including work by Polish physicists on relativity and quantum entanglement. The [web page](https://krzysztofpiech.github.io/entangled-horizon/) has a short timeline. The Michalski–Dragan notebook is archived by its authors on [Zenodo (record 20801173)](https://zenodo.org/records/20801173).
 
