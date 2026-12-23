@@ -1,0 +1,18 @@
+=== TEST 1: Failing cell root=1946 path=112 depth=6 ===
+  path=112 Stage3: ok=0 (expected 0, NO throw!) N=0
+  child[0] Stage3: ok=0 (expected 0, pre-overflow guard)
+  child[1] Stage3: ok=0 (expected 0, pre-overflow guard)
+  child[2] Stage3: ok=0 (expected 0, pre-overflow guard)
+  child[3] Stage3: ok=0 (expected 0, pre-overflow guard)
+  Subtree path=112 certified (frontier=16): leaves=(0,989,129) unres=0 nf=0 min_lb=0.22508010583851176 area_rel_err=0.000e+00 wall=85.19s
+
+=== TEST 2: NumericFailure & MXCSR Guard Preservation ===
+  NumericFailure + MXCSR guards rejected: 12/12 PASS
+
+=== TEST 3: Exact Bit-Identical Parity on 75 Frozen R2 stress.tsv Cases ===
+  Frozen R2 stress.tsv parity: checked=75 diffs=0 min_|margin|=1.475e-12 PASS
+
+=== TEST 4: Exact Bit-Identical Parity on 21 Frozen R2 paths.tsv Leaves ===
+  Frozen R2 paths.tsv parity: checked=21 diffs=0 PASS
+
+ALL R2.1 CORE TESTS PASSED.

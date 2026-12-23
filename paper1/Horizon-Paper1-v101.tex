@@ -1,0 +1,1320 @@
+\documentclass[aps,pra,reprint,twocolumn,superscriptaddress,
+amsmath,amssymb,floatfix]{revtex4-2}
+\usepackage[T1,OT1]{fontenc}
+\usepackage{amsthm,booktabs,graphicx,hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newcommand{\Id}{\mathbf{I}}
+\newcommand{\dd}{\,\mathrm{d}}
+\newcommand{\ii}{\mathrm{i}}
+\newcommand{\Ph}{P_{\rm hom}}
+\newcommand{\PH}{P_{\rm H}}
+\newcommand{\Pt}{P_{\rm het}}
+\hypersetup{colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue,
+pdftitle={Optimal
+homodyne discrimination of Gaussian field states in a Rindler wedge: unique
+thresholds and infrared crossover},pdfauthor={Krzysztof Piech}}
+\begin{document}
+\title{Optimal homodyne discrimination of Gaussian field states in a Rindler
+wedge: unique thresholds and infrared crossover}
+\author{Krzysztof Piech}
+\email{krzysztof.piech@lazarski.edu.pl}
+\affiliation{Lazarski University, Warsaw, Poland}
+\date{23 December 2026}
+\begin{abstract}
+For a uniformly accelerated observer, extending the received mode to low
+boost frequencies admits both correlated signal and thermal Unruh noise.
+We consider equal-prior minimum-error discrimination of a two-mode squeezed
+state from the product of its marginals in a massless scalar field in
+$1+1$ dimensions. The receiver is restricted to weighted superpositions of
+two sharp right-wedge packet projections. For Gaussian packets with a sharp
+lower Minkowski momentum edge, let $a=a_pL$ set the preparation and
+$q=\Lambda_R/a_d>0$ the lower boost-frequency threshold.
+Optimizing the homodyne measurement and mode at fixed $q$ yields an attainable
+expression in terms of a matrix operator norm. At squeezing $s=3$, a
+computer-assisted proof establishes a unique globally optimal homodyne
+threshold for every $a\ge1$, with $11/128<q_*<37/256$. For fixed finite
+nonzero squeezing, the optimized homodyne advantage in the infrared is of
+order $q\log^2(1/q)$ except at four analytically identified phase-cancellation
+preparations, where it is of order $q\log(1/q)$. A uniform transition law
+connects these regimes. For $a=1,s=3$, a numerical comparison suggests that
+the threshold preferred by unrestricted quantum measurements differs from
+the homodyne optimum.
+\end{abstract}
+\maketitle
+
+\section{Introduction and related work}
+For a uniformly accelerated observer, lowering the frequency threshold
+of a received mode increases the correlated signal but also admits more
+thermal noise. We seek the best balance for equal-prior discrimination of
+a two-mode squeezed state from the product of its thermal marginals.
+The states agree on either input mode separately; the difference is in
+their correlations. Holding the preparation fixed allows us to vary
+the receiver without changing the state pair.
+
+A hovering observer near a black-hole horizon motivates the local
+flat-spacetime model of uniform acceleration and a Rindler horizon.
+The accelerated observer sees the Minkowski vacuum as a thermal state
+through the Unruh effect~\cite{unruh}, which is closely related to
+Hawking radiation. Following Michalski and Dragan~\cite{md}, who ask whether
+observations in one wedge can distinguish these field preparations,
+we consider a massless scalar field in $1+1$ dimensions, with curvature
+outside the model. We quantify the minimum-error performance within
+a restricted family of received modes.
+
+Localized projective measurements in noninertial frames, their low-frequency
+cutoffs, and mode mismatch in entanglement extraction have been studied in
+Refs.~\cite{modes,draganent}. Su and Ralph~\cite{suralph} find homodyne
+communication cutoffs near the Unruh frequency that maximize signal-to-noise
+ratio or minimize conditional variance. They also report phase-sensitive changes
+in the low-frequency response of horizon-straddling packets (Figs.~2 and 3 of
+their preprint arXiv:1507.00402). These precedents motivate a different
+objective here: the equal-prior Bayes error for the specified pair of centered
+Gaussian states. Doukas et al.~\cite{doukas} use quantum discrimination to
+compare alternative noninertial field-detection channels. Localized
+Gaussian-channel descriptions and the separate roles of distance and
+acceleration are established by Ahmadi et al.~\cite{ahmadi,ahmadicorr}. Effects
+of a single-particle excitation beyond the Rindler horizon have also been
+considered by Falcone and Conti~\cite{falcone2023}.
+
+Michalski and Dragan~\cite{md} use a projected mode with equal coefficients
+before normalization (Eq.~(23) of their arXiv v2) and quantify
+distinguishability with fidelity bounds. As they note, that choice need not be
+optimal. Their acceleration parameter also sets the initial packet centers.
+Separating preparation from receiver scale lets us compare receiver modes for
+the same state pair within the modal family below.
+
+Theorem~\ref{thm:hom} gives the exact attainable minimum single-quadrature Bayes
+error at a fixed threshold, optimizing sector weight, phase, and quadrature.
+Theorem~\ref{thm:threshold} establishes existence and uniqueness of the best
+homodyne threshold for the sharp packet family at $s=3$ throughout $a\ge1$, with
+$11/128<q_*<37/256$. Theorem~\ref{thm:ir} identifies a uniform infrared law: the
+optimized advantage is of order $q\log^2(1/q)$ generically, and of order
+$q\log(1/q)$ at four simple phase-cancellation roots. We prove their exact count
+analytically on $u=1/a\in[0,1]$. Near each root a transition law connects the
+two regimes. At $a=38.7005,s=3$, the Helstrom error in the numerical benchmark
+decreases from $0.101005$ for the equal-weight phase-matched reference to
+$0.070236$ for the homodyne-selected weighted mode, a reduction of about 30\%.
+The comparison is between different received modes. For $a=1,s=3$, numerical
+candidates suggest that unrestricted quantum detection favors a different
+threshold.
+
+\section{Field preparations and receiver model}
+\label{sec:model}
+We consider a massless scalar field in $1+1$ dimensions, with Alice's packet
+supported on negative and Bob's on positive Minkowski momentum. The received
+mode is a weighted superposition of their sharp right-wedge projections.
+\subsection{Covariance conventions and hypotheses}
+Let $\hat a,\hat b$ annihilate orthogonal input packets. The received
+annihilator is
+\begin{equation}
+\hat d=\alpha\hat a+\alpha'\hat a^\dagger+\beta\hat b+\beta'\hat b^\dagger+\hat
+e,
+\label{eq:det}
+\end{equation}
+where $\hat e$ contains the orthogonal modes, uncorrelated with the two inputs
+and in their Minkowski vacuum under both hypotheses. Canonical normalization
+imposes $[\hat e,\hat e^\dagger]=1-|\alpha|^2+|\alpha'|^2-|\beta|^2+|\beta'|^2$.
+Use $X=\hat d+\hat d^\dagger$, $P=-\ii(\hat d-\hat d^\dagger)$ and the
+symmetrized covariance convention with vacuum matrix $\Id$~\cite{gauss}.
+For complex numbers $t,z$, define
+\begin{equation}\begin{aligned}
+\mathcal
+T(t,z)&=\begin{pmatrix}\Re(t+z)&-\Im(t-z)\\\Im(t+z)&\Re(t-z)\end{pmatrix},
+\\
+ A&=\mathcal T(\alpha,\alpha'),\quad B=\mathcal T(\beta,\beta').
+\label{eq:blocks}
+\end{aligned}\end{equation}
+We use the squeezed state
+$|\psi_s\rangle=(\cosh s)^{-1}\sum_{n\ge0}(\tanh s)^n |n,n\rangle$
+and the product of its two thermal marginals (occupation $\sinh^2s$).
+Their first moments agree and vanish. Set $Z=\operatorname{diag}(1,-1)$,
+$g=\cosh(2s)-1$ and $h_s=\sinh(2s)$. The cross covariance of the squeezed inputs
+is $h_sZ$. If $n_U$ is the received Rindler-mode occupation in the Minkowski
+vacuum, the two covariances are
+\begin{align}
+ S&=(1+2n_U)\Id+g(AA^\top+BB^\top),\\
+ E&=S+h_s(AZB^\top+BZA^\top).
+\label{eq:cov}
+\end{align}
+The baseline is isotropic because the normalized positive-frequency wedge
+annihilator has zero anomalous moment in the restricted Minkowski vacuum
+\cite{unruh}.
+These equations follow from the linear quadrature map and the input cross
+covariance (Appendix~\ref{app:sign}). In particular the coefficient multiplying
+the cross-covariance matrix is $+h_s$ in our convention (the matrix need not be
+positive semidefinite). Appendix~\ref{app:sign} compares its sign with Eq.~(13)
+of Ref.~\cite{md}; changing the Alice-sector phase by $\pi$ reverses the cross
+term and leaves the separable covariance invariant. The set of attainable errors
+with unrestricted phase is invariant under that convention change.
+
+\subsection{Fixed preparation and lower boost threshold}
+\label{sec:spec}
+Let the packet length unit be $L$, and take $c=\hbar=1$.
+Write $a=a_pL$ for the dimensionless preparation parameter, with nominal centers
+$x_A=-1/a_p$, $x_B=1/a_p$ at Minkowski time zero. We consider the Gaussian
+spectral envelope of Eq.~(29) in Ref.~\cite{md}, with $N=6$ and a sharp
+Minkowski cutoff $\Lambda_M L=0.5$. The dimensionless logarithmic momentum is
+$v=\log(lL)$ for physical momentum magnitude $l$. Define $u=1/a$ and
+\begin{align}
+H(v)&=K_H(6+e^v)\exp[-(e^v-6)^2/4]\notag\\
+&\quad\times\mathbf{1}_{v\ge\log(0.5)},\label{eq:envelope}\\
+F_u(t)&=\int_{\mathbb R}H(v)e^{-\ii u e^v+\ii t v}\dd v,\label{eq:fourier}\\
+2\pi\int_{\mathbb R}H(v)^2\dd v&=1.
+\label{eq:family}
+\end{align}
+We retain $u=0$ as the continuous limiting preparation, not a finite value of
+$a$.
+
+Let $a_d$ be the receiver coordinate scale (the proper acceleration of the
+reference worldline), with
+$(t_M,x_M)=a_d^{-1}e^{a_d\xi}(\sinh(a_d\tau),\cosh(a_d\tau))$.
+The right wedge $x_M>|t_M|$ is fixed, while the worldline $\xi=0$ has proper
+acceleration $a_d$.
+A lower proper-frequency cutoff $\Lambda_R$ on that worldline corresponds to the
+dimensionless lower boost threshold $q=\Lambda_R/a_d>0$, the lowest retained
+boost frequency.
+In the spectral integral we use $t=|k|/a_d$, $b(t)=(e^{2\pi t}-1)^{-1}$ and
+$F_A(t)=F_u(-t)$, $F_B(t)=F_u(t)$. The sharp projection gives the positive
+integrals and the complex overlap
+\begin{align}
+ I_j&=\int_q^\infty(1+b)|F_j|^2\dd t,\notag\\
+ U_j&=\int_q^\infty b(1+b)|F_j|^2\dd t,\label{eq:massint}\\
+ C&=\int_q^\infty e^{-\pi t}(1+b)\overline{F_A F_B}\dd t.
+\label{eq:integrals}
+\end{align}
+The Fourier transform convention in Eqs.~\eqref{eq:envelope}--\eqref{eq:family}
+gives $\int_0^\infty(|F_A|^2+|F_B|^2)\dd t=1$ by Parseval. The bar in
+Eq.~\eqref{eq:integrals} denotes complex conjugation of the product $F_AF_B$.
+The Klein--Gordon overlaps reduce to Eqs.~\eqref{eq:massint} and
+\eqref{eq:integrals} as described in Appendix~\ref{app:spec}.
+
+For sector coefficient $z=r e^{\ii\theta}$ (Alice) and $1$ (Bob), the relative
+phase is measured from the real positive equal-coefficient choice. The measured
+quadrature is $X\cos\phi+P\sin\phi$. Disjoint spectral supports give $D=r^2
+I_A+I_B$. Canonical normalization and antilinearity in the first Klein--Gordon
+argument yield
+\begin{equation}\begin{aligned}
+ (\alpha,\alpha',\beta,\beta')&=D^{-1/2}(z^* I_A,z^* C,I_B,C),
+ \\ n_U&=\frac{r^2U_A+U_B}{D}.
+\label{eq:overlaps}
+\end{aligned}\end{equation}
+At fixed preparation the receiver coordinate scale enters the overlap and noise
+only via $q$. Rescaling $a_d$ and $\Lambda_R$ together therefore preserves the
+received covariances while changing the worldline. Varying $q$ changes the
+spectral support of the measured mode.
+
+Throughout, $p=r^2 I_A/(r^2 I_A+I_B)$ denotes the \emph{normalized sector
+weight}, the fraction of the mode norm in Alice's sector. Thus $r=1$ need not
+give $p=1/2$. We allow $p\in[0,1]$ and $\theta$ modulo $2\pi$. The two endpoints
+are pure sectors: $E=S$ and the Bayes error is $1/2$ for either endpoint. In
+this family $I_A,I_B>0$ at finite positive $q$ because the analytic spectra
+cannot vanish on a whole half-tail. Figure~\ref{fig:setup} illustrates the
+geometry and the different infrared growth of the thermal-noise and correlation
+densities.
+\begin{figure*}[t]
+\centering\includegraphics[width=\textwidth]{figures/setup.pdf}
+\caption{(a) Schematic preparation and receiver (not to scale): the marks A and
+B denote the nominal packet centers at $x_M=\mp1/a_p$ at $t_M=0$; the solid
+curved line is the receiver worldline of proper acceleration $a_d$ in the right
+Rindler wedge. The packets may overlap substantially
+(Sec.~\ref{sec:discussion}). (b) Thermal-noise density $b(1+b)(|F_A|^2+|F_B|^2)$
+and correlation-modulus density $e^{-\pi t}(1+b)|F_AF_B|$ for $a=1$, evaluated
+using the archived reference quadrature. Toward low boost frequency they grow as
+$t^{-2}$ and $t^{-1}$, respectively, leading to the competing $1/q$ and
+logarithmic terms in Eq.~\eqref{eq:expansion}. The vertical marker is the
+enclosed homodyne optimum $q_h$ at $a=1,s=3$. The schematic and plot were
+produced using AI-assisted plotting code.}
+\label{fig:setup}
+\end{figure*}
+
+
+\section{Exact fixed-threshold homodyne optimization}
+\label{sec:homopt}
+At fixed threshold, the variance contrast in appropriately whitened coordinates
+is controlled by one singular value.
+All errors are single-copy and equal-prior. For homodyne quadrature $w$ the
+variance ratio is $\lambda=w^\top Ew/(w^\top Sw)$. The Bayes error depends on
+$R=\max(\lambda,\lambda^{-1})$. For $R>1$,
+\begin{equation}
+ t_R=\sqrt{\frac{\log R}{R-1}},\qquad
+ \mathcal P(R)=\tfrac12+\Phi(t_R)-\Phi(\sqrt R\,t_R).
+\label{eq:bayes}
+\end{equation}
+Here $\Phi$ is the standard normal distribution function; $\mathcal P(1)=1/2$ by
+continuity. The derivative
+$\mathcal P'(R)=-t_R\varphi(\sqrt R\,t_R)/(2\sqrt R)$,
+with $\varphi$ the standard normal density, is strictly negative. This loss is
+the probability of a wrong decision, distinct from fidelity optimization
+\cite{nha}.
+
+Set $h=|h_s|$ and define
+\begin{align}
+ J(C)&=\begin{pmatrix}\Re C&\Im C\\\Im C&-\Re C\end{pmatrix},
+ \qquad M_j=I_j\Id+J(C),\\
+ T_j&=M_j/\sqrt{I_j},
+ \qquad S_j=\frac{I_j+2U_j}{I_j}\Id+g T_jT_j^\top,\\
+ K&=hS_A^{-1/2}T_A Z T_B^\top S_B^{-1/2},
+ \qquad \mu=\|K\|_2.
+\label{eq:mu}
+\end{align}
+The norm is the operator norm. The sign of $h_s$ can be absorbed in the relative
+phase when optimizing over a full circle. Weighting the sectors to balance their
+whitened variances allows a single quadrature to attain the extremal contrast.
+\begin{theorem}[Attainable homodyne contrast]\label{thm:hom}
+For every fixed preparation in Eqs.~\eqref{eq:envelope}--\eqref{eq:family}, with
+$q>0$, finite $s$ and hence $I_A,I_B>0$, the optimized homodyne error over $p$,
+relative phase and one quadrature is
+\[
+  \Ph^*(a,q)=\mathcal P((1-\mu)^{-1}),
+  \qquad 0\le\mu\le\tanh(2|s|)<1.
+\]
+The optimum is attained, with a choice of sector and quadrature directions
+obtained from left and right singular vectors of $K$.
+\end{theorem}
+\begin{proof}
+In the two-sector representation the separable covariance is
+$\operatorname{diag}(S_A,S_B)$ and the other hypothesis adds the off-diagonal
+blocks $hT_AZT_B^\top$ and their transposes. Write
+$n(\phi)=(\cos\phi,\sin\phi)^\top$. By Eq.~\eqref{eq:overlaps}, the measured
+quadrature corresponds to a real vector pair
+$(x,y)\propto(r\sqrt{I_A}n(\phi+\theta),\sqrt{I_B}n(\phi))$.
+Conversely any pair of nonzero real vectors, up to common scaling, is realized
+by $r=\sqrt{I_B/I_A}\,\|x\|/\|y\|$, $\phi=\arg y$, $\theta=\arg x-\arg y$. A
+zero vector corresponds to a pure sector.
+Whitening by $X=S_A^{1/2}x$, $Y=S_B^{1/2}y$ gives
+\[
+ \lambda=1+\frac{2X^\top K Y}{\|X\|^2+\|Y\|^2}.
+\]
+The singular value inequality and $2\|X\|\|Y\|\le\|X\|^2+\|Y\|^2$ bound the
+deviation by $\mu$. Equal-norm signed singular vectors attain both extremes
+$1\pm\mu$; hence the largest $R$ is $(1-\mu)^{-1}$.
+To bound $\mu$, put $w_j=I_j+2U_j$, $t_j=(I_j+|C|)^2/w_j$, and let $k$ be the
+opposite sector. Cauchy--Schwarz in the integral and then on the two-sector
+amplitudes gives
+\begin{align*}
+(I_j+|C|)^2
+ &\le w_j\int_q^\infty
+ \frac{(\sqrt{1+b}|F_j|+\sqrt b|F_k|)^2}{1+2b}\dd t\le w_j.
+\end{align*}
+The last step uses Parseval. Since $S_j$ is a scalar matrix plus $gT_jT_j^\top$,
+its whitened $T_j$ has squared norm $t_j/(1+gt_j)$. Thus
+\[
+ \mu\le h\sqrt{\frac{t_A}{1+gt_A}\frac{t_B}{1+gt_B}}
+ \le \frac{h}{1+g}=\tanh(2|s|).
+\]
+For the present family and $s\ne0$, $\mu>0$: both $I_j>0$, and Cauchy--Schwarz
+gives $|C|\le e^{-\pi q}\sqrt{I_A I_B}$. Simultaneous singularity of $M_A,M_B$
+would imply $I_A=I_B=|C|$, contradicting the strict factor $e^{-\pi q}<1$. Thus
+at least one $T_j$ is invertible, the other is nonzero, and their product with
+$Z$ is nonzero. For $s=0$, $\mu=0$ and all receivers give error $1/2$.
+Monotonicity of Eq.~\eqref{eq:bayes} completes the proof.
+\end{proof}
+The remaining optimization at fixed preparation is a one-dimensional
+maximization of $\mu(q,u)$, with $u=1/a$. The norm in Eq.~\eqref{eq:mu} has the
+form of the Gaussian maximal correlation of Beigi and
+Rahimi-Keshari~\cite{beigi} (Eq.~(47) of arXiv:2303.07155), applied to the
+auxiliary two-sector covariance used in the proof, with diagonal blocks
+$S_A,S_B$ and cross block $hT_AZT_B^\top$. The contribution here is its
+operational relation to the single-copy minimum-error discrimination problem,
+attainment of both extremal directions by the allowed mode coefficients and a
+single homodyne angle, and the bound and threshold analysis for the specified
+Rindler family. The norm describes correlations in the auxiliary covariance.
+Roberson et al.~\cite{roberson} establish Gaussian measurement optimality under
+a common momentum-quadrature condition that we do not assume. Turner et
+al.~\cite{turner} characterize when Gaussian measurements attain the
+max-relative entropy. Here the objective is the single-copy Bayes error and the
+optimum in Theorem~\ref{thm:hom} is restricted to homodyne detection.
+
+\section{Existence and uniqueness of the optimal threshold}
+\label{sec:unique}
+For the sharp packet family defined in
+Eqs.~\eqref{eq:envelope}--\eqref{eq:family}, the signal--noise trade-off has a
+unique optimum at $s=3$ for every $a\ge1$. Figure~\ref{fig:tradeoff} illustrates
+the trade-off at three preparations; the theorem establishes uniqueness over the
+entire stated family.
+\begin{figure*}[t]
+\centering\includegraphics[width=\textwidth]{figures/tradeoff.pdf}
+\caption{Optimized homodyne error versus lower boost threshold for three
+preparations at $s=3$. Curves are floating-point evaluations using the archived
+sharp-packet quadrature and the singular-value expression of
+Theorem~\ref{thm:hom}. Markers represent the corresponding interval-enclosed
+optima; shading is the uniform threshold band of Theorem~\ref{thm:threshold}.
+The legend value $4.78906$ is rounded from $4.7890625$. Plotting code was
+AI-assisted.}
+\label{fig:tradeoff}
+\end{figure*}
+
+\begin{theorem}[Computer-assisted threshold theorem]\label{thm:threshold}
+For the sharp family in Eqs.~\eqref{eq:envelope}--\eqref{eq:family}, with $s=3$,
+each $u\in[0,1]$ has a unique global optimum $q_*(u)>0$ for the homodyne problem
+of Theorem~\ref{thm:hom}. It lies in
+\[
+ \frac{11}{128}<q_*(u)<\frac{37}{256}.
+\]
+At the maximum of $\mu$ the leading singular value is simple and
+$\partial_q^2\mu<0$. The optimizing threshold is locally analytic in $u$ (with
+an analytic extension at the endpoints).
+\end{theorem}
+\begin{proof}[Proof structure and certificate]
+The proof combines analytic exclusion of the spectral tails, interval
+quadrature, and a derivative certificate. A uniform positive lower bound on
+$|F_u(0)|$ together with the noise integral gives $\mu<0.046$ for
+$0<q\le2^{-34}$. An interval upper bound for $q\ge1$ excludes the high-frequency
+tail. Both exclusions use the value at the fixed anchor $q=3/32$. Continuity
+gives attainment in the remaining compact interval.
+There, the spectral integrals and their first two threshold derivatives are
+enclosed using 480 Gauss--Legendre nodes, 64 Chebyshev nodes in $u$ and 68
+dyadic threshold panels, with analytic remainder bounds (Appendix~\ref{app:cert}
+and Ref.~\cite{projectdata}). The finite covering has the following verified
+alternatives: outside the target band a point either lies below the anchor or on
+a cell with a strictly signed derivative excluding a maximum; inside the band
+each cell has a strictly signed first derivative or strictly negative second
+derivative, and the denominator and radical conditions needed for those
+derivative bounds are enclosed. The certificate includes derivative tests
+excluding both endpoints of the band. The inequalities hold on closed
+rectangles, including their common boundaries.
+If two distinct global maxima existed, their common height and continuity would
+give an interior local minimum between them (including the case of a constant
+plateau). At such an interior minimum, including a cell boundary,
+differentiability gives $\partial_q\mu=0$ and $\partial_q^2\mu\ge0$,
+contradicting the certified alternatives. Hence the maximum is unique;
+stationarity and the certified negative curvature hold there. The local spectral
+formula in Appendix~\ref{app:cert}, the analytic integral extensions there and
+the separation of the largest singular value give real analyticity near each
+maximum. The maximizing threshold is continuous in $u$ on the fixed compact
+band: every convergent subsequence of maximizers along $u_n\to u$ has a limit
+maximizing $\mu(\cdot,u)$, and that maximum is unique. The analytic implicit
+function theorem at the stationary point therefore gives the stated branch,
+including its local extensions at the endpoints.
+Two interval implementations establish these conditions on complete coverings
+using a common enclosed spectral grid (Appendix~\ref{app:cert}).
+\end{proof}
+The optimum varies with the preparation within the common certified band.
+Figure~\ref{fig:threshold} illustrates this dependence with sample optima. At
+$a=1$, the interval computation gives $q_h\simeq0.086226424902$ and
+$\Ph^*\simeq0.230227582914$; the enclosed bracket and signs of the derivative
+are given in Appendix~\ref{app:cert}.
+\begin{figure*}[t]
+\centering\includegraphics[width=\textwidth]{figures/threshold.pdf}
+\caption{(a) Sample threshold optima and (b) corresponding optimized homodyne
+errors for the sharp family at $s=3$, from the archived interval calculations.
+The dashed lines delimit the uniform threshold band of
+Theorem~\ref{thm:threshold}; the markers illustrate individual preparations,
+while the bound holds throughout the stated continuous domain, including the
+$u=0$ limit omitted on the logarithmic $a$ axis. Plotting code was AI-assisted.}
+\label{fig:threshold}
+\end{figure*}
+
+\section{Infrared asymptotics and phase crossover}
+\label{sec:ir}
+As the lower threshold tends to zero, rapidly growing thermal noise suppresses
+the advantage; interference of the prepared packet phases can cancel its leading
+term.
+
+Retain the sharp packet family defined in Sec.~\ref{sec:spec}, $0\le u\le1$,
+with fixed finite $s\ne0$. Let
+\begin{equation}\begin{aligned}
+ \ell&=\log(1/q),\qquad c(u)=|F_u(0)|^2,\\ d(u)&=\overline{F_u(0)^2},
+ \quad G(u)=\Re d(u).
+\label{eq:phase}
+\end{aligned}\end{equation}
+Here $d$ is the complex conjugate of the square of $F_u(0)$; $|d|=c$. The
+uniform positive lower bound on $c$ and the Lipschitz bound in spectral
+frequency give the expansions
+\begin{equation}\begin{aligned}
+ I_j&=\frac{c\ell}{2\pi}+a_j(u)+O(q),\\
+ C&=\frac{d\ell}{2\pi}+c_1(u)+O(q),\\
+ U_j&=\frac{c}{4\pi^2q}+O(\ell).
+\label{eq:expansion}
+\end{aligned}\end{equation}
+The finite residuals $a_j,c_1$ are continuous in $u$, and the errors are uniform
+in $u$. This follows by subtraction of the leading singular densities on a fixed
+neighborhood of zero and by Parseval and bounded thermal kernels away from zero
+(Appendix~\ref{app:ir}). Set
+\begin{align*}
+ P&=\tfrac12(\Id+J(d)/c),\quad M_{j0}=a_j\Id+J(c_1),\\
+ N&=PZM_{B0}+M_{A0}ZP.
+\end{align*}
+Here $P$ is a rank-one projector and $PZP=(G/c)P$. The phase in $G$ is fixed by
+the prepared packets relative to the squeezing convention. The receiver phase
+$\theta$ has already been optimized. A zero of $G$ cancels the leading projected
+correlation even though the spectral intensity $c$ remains positive.
+
+\begin{theorem}[Uniform phase-dependent infrared law]\label{thm:ir}
+As $q\downarrow0$, uniformly for $u\in[0,1]$,
+\begin{equation}
+ \frac{\mu(q,u)}{2hq\ell}
+ =\left\|\ell G(u)P(u)+\pi N(u)+O(\ell^{-1})\right\|_2.
+\label{eq:uniform}
+\end{equation}
+At fixed $u$ with $G(u)\ne0$, $\mu\sim 2h|G(u)|q\ell^2$. At a zero of $G$,
+$\mu\sim 2\pi h\|N(u)\|_2 q\ell$, with $\|N(u)\|_2>0$. There exist positive
+constants $K_-,K_+$ (which may depend on $s$) and a sufficiently small threshold
+such that
+\begin{equation}
+ K_- q\ell(1+\ell|G(u)|)\le\mu(q,u)\le K_+ q\ell(1+\ell|G(u)|).
+\label{eq:twosided}
+\end{equation}
+For every simple zero $u_i$ and $u=u_i+\xi/\ell$, uniformly on compact sets of
+$\xi$,
+\begin{equation}
+ \frac{\mu(q,u_i+\xi/\ell)}{2hq\ell}
+ \longrightarrow
+ \|G'(u_i)\xi P(u_i)+\pi N(u_i)\|_2>0.
+\label{eq:crossover}
+\end{equation}
+In the given family there are exactly four simple zeros of $G$ in $(0,1)$ and
+none at the endpoints, as proved analytically in Appendix~\ref{app:ir}.
+\end{theorem}
+\begin{proof}
+Writing $w_j=I_j+2U_j=c/(2\pi^2q)[1+O(q\ell)]$, commutativity of the symmetric
+matrix $M_j$ with its functions gives
+\begin{align*}
+ S_j^{-1/2}T_j
+ &=\left(\Id+gM_j^2/w_j\right)^{-1/2}M_j/\sqrt{w_j}\\
+ &=\sqrt{2q}\left(\sqrt c\,\ell P+\frac{\pi M_{j0}}{\sqrt c}
+ +O(q\ell^3)\right).
+\end{align*}
+The inverse square root differs from $\Id$ by $O(q\ell^2)$. Multiplication and
+$PZP=(G/c)P$ give Eq.~\eqref{eq:uniform}; the constant-order product of the
+residual matrices contributes $O(\ell^{-1})$ in that equation. The ordinary
+leading order follows for $G\ne0$.
+
+At a zero of $G$, take an orthonormal basis $v,k=Zv$ with $P=vv^\top$. The two
+off-diagonal entries of $N$ are $B_j=a_j-\epsilon\Im c_1$, $\epsilon=\Im
+d/c\in\{-1,1\}$. Subtracting the common divergent term in
+Eq.~\eqref{eq:expansion} yields
+\[
+ B_A+B_B\ge\int_0^\infty(1+b)(1-e^{-\pi t})
+ (|F_A|^2+|F_B|^2)\dd t>0.
+\]
+The inequality follows from $2|F_A F_B|\le |F_A|^2+|F_B|^2$. Since
+$(1+b)(1-e^{-\pi t})=1/(1+e^{-\pi t})\ge1/2$, Parseval gives $B_A+B_B\ge1/2$. In
+the stated orthonormal basis the spectral norm is at least the modulus of either
+off-diagonal entry. Consequently $\|N(u_i)\|_2\ge1/4$ and
+$2\pi\|N(u_i)\|_2\ge\pi/2$ at each zero. The coefficient of $q\ell$ in $\mu$ is
+thus at least $\pi h/2$. Therefore $N$ has a nonzero off-diagonal block where
+$G=0$. At a zero, at least one of $P N(\Id-P)$ and $(\Id-P)N P$ has nonzero
+norm. The maximum of these two continuous norms is bounded away from zero on a
+neighborhood of the compact zero set. Applying these same projections at the
+actual $u$ annihilates the leading $\ell G(u)P(u)$ in Eq.~\eqref{eq:uniform}, so
+these blocks give a uniform positive lower bound on the rescaled contrast there.
+The additional reverse triangle inequality against the bounded $N$ term provides
+a bound proportional to $\ell|G|$ when that quantity is large. Away from this
+neighborhood $|G|$ has a positive minimum and the same reverse triangle
+inequality applies. This proves Eq.~\eqref{eq:twosided}. Finally Taylor
+expansion of $G$ at a simple zero and continuity of $P,N$ imply
+Eq.~\eqref{eq:crossover}. The matrix proportional to $P(u_i)$ cannot cancel a
+nonzero off-diagonal block.
+\end{proof}
+The homodyne advantage is $1/2-\Ph^*=(\varphi(1)/2)\mu+O(\mu^2)$ by
+Eq.~\eqref{eq:bayes}. In the generic regime its coefficient is proportional to
+$|\Re(F_u(0)^2)|$. At a phase-cancellation root, the advantage remains positive
+for sufficiently small positive thresholds but vanishes faster as
+$q\downarrow0$, with a strictly positive coefficient of the weaker rate.
+Figure~\ref{fig:phase} shows the four zeros and Fig.~\ref{fig:crossover}
+illustrates the scaled contrast near the first root.
+
+\begin{figure*}[t]
+\centering\includegraphics[width=\textwidth]{figures/phase_zeros.pdf}
+\caption{Preparation-dependent phase coefficient $G(u)$ and the four certified
+simple zeros $u_1,\ldots,u_4$. Lines connecting the numerical samples guide the
+eye. The analytic count is complemented by interval localization of the roots.
+Plotting code was AI-assisted.}
+\label{fig:phase}
+\end{figure*}
+\begin{figure*}[t]
+\centering\includegraphics[width=\textwidth]{figures/crossover.pdf}
+\caption{Scaled contrast near $u_1\simeq0.1354037415$ from the independent
+numerical calculation, with the continuous limiting law evaluated from
+Eq.~\eqref{eq:crossover}. The discrete markers illustrate the asymptotic
+approach for $s=3$ and fixed $\xi$ as $q$ decreases; they are not interpolated.
+Plotting code was AI-assisted.}
+\label{fig:crossover}
+\end{figure*}
+
+\section{Helstrom discrimination and bounds on the optimal threshold}
+\label{sec:helopt}
+We compare homodyne and unrestricted detection for a single preparation and
+obtain bounds on the optimal threshold.
+An unrestricted measurement on the received single mode has equal-prior minimum
+error \cite{helstrom}
+\begin{equation}
+ \PH=\tfrac12-\tfrac14\|\rho_E-\rho_S\|_1 .
+\label{eq:helstrom}
+\end{equation}
+Fidelity-based bounds \cite{fvdg,banchi,pl} are useful for screening but need
+not attain the error. The numerical comparison uses Fock matrix entries of the
+centered Gaussian states, separate even and odd parity blocks, and tail bounds
+in a common projection basis (Appendix~\ref{app:fock}). Gaussian trace-distance
+estimates and fixed-precision truncation methods have been established in
+Refs.~\cite{bittel,mele}; we apply these methods to the receiver optimization.
+
+For sharp edges, $a=1,s=3$, Table~\ref{tab:hel} displays independently
+reproduced numerical candidates at the optimal homodyne threshold and with free
+threshold. The best found free-threshold error is smaller by approximately
+$2.7363\times10^{-5}$, and its threshold is about $5.26\%$ higher. The finite
+multistart search yields candidates; a lower bound over the full fixed-threshold
+domain is needed to certify its minimum.
+\begin{table*}[t]
+\centering
+\caption{Numerical Helstrom candidates, using $p=r^2I_A/(r^2I_A+I_B)$
+throughout. Relative phase is in radians. Precision shown identifies the
+candidates; it does not constitute a parameter enclosure.}
+\label{tab:hel}
+\begin{tabular}{lrrrr}
+\toprule
+Search & $q$ & $p$ & $\theta$ & $\PH$\\
+\midrule
+Fixed $q_h$ &0.086226424902&0.960652&2.222834&0.2250989545\\
+Free $q$ &0.09076152&0.961204&2.223187&0.2250715918\\
+\bottomrule
+\end{tabular}
+\end{table*}
+An interval Fock calculation with a trace-norm dual witness at the
+full-precision rational coordinates in Appendix~\ref{app:fock} (not the rounded
+free-$q$ row) gives a certified upper bound
+\begin{equation}
+ \PH<0.225071591802364
+\label{eq:witness}
+\end{equation}
+using interval spectral enclosures (Appendix~\ref{app:fock}).
+
+\begin{proposition}[Certified restriction of the Helstrom
+search]\label{prop:domain}
+For the same $a=1,s=3$ sharp instance, any global minimizer over the ideal
+receiver family lies in
+\[
+ q\in(3/4096,13/4),\qquad p\in(0,1),\qquad\theta\in S^1.
+\]
+This is a computer-assisted exclusion using the spectral enclosures, analytic
+tail bounds and the upper witness in Eq.~\eqref{eq:witness}.
+\end{proposition}
+\begin{proof}
+The relative covariance deviation is uniformly bounded in $p,\theta$ by the
+optimized contrast $\mu(q)$ of Theorem~\ref{thm:hom}. A one-mode
+squared-fidelity bound (Appendix~\ref{app:domain}) yields the lower error bound
+$(1-\sqrt{m/(2-m)})/2$ for a certified upper deviation $m<1$. Together with
+direct interval fidelity on three-variable cells, this proves that the excluded
+outer regions have $\PH>0.22508$. The outer regions are $(0,3/4096]$ and
+$[13/4,\infty)$; details of the exact dyadic cells are in
+Appendix~\ref{app:domain}. Pure sectors give $E=S$ and error $1/2$. Against the
+upper witness, none of these regions can contain a minimizer. Continuity of the
+covariance parametrization and Gaussian trace distance~\cite{bittel}, together
+with compactness of the remaining closed search domain, gives attainment, with
+the minimizer in the stated open interior in $q,p$.
+\end{proof}
+The following conditional comparison concerns the homodyne threshold.
+Define $P_{\rm H}^*(q)=\min_{p,\theta}\PH(q,p,\theta)$ and let
+\[
+ Q_h=[0.08622642490199514,\,0.08622642490199526].
+\]
+The homodyne enclosure $0.0862264249019952\pm5.23\times10^{-17}$ lies inside
+$Q_h$ (Appendix~\ref{app:cert}). A preliminary subdivision calculation suggests
+$\PH>0.22508$ throughout $Q_h\times[0,1]\times S^1$. The full corrected interval
+cover is not yet verified. If this lower bound holds over the full domain, it
+implies
+\begin{align*}
+ &P_{\rm H}^*(q_h)-\min_{q>0}P_{\rm H}^*(q)\\
+ &\qquad>0.22508-0.225071591802387\\
+ &\qquad>8.4\times10^{-6}.
+\end{align*}
+The upper bound in this conditional comparison is already certified at the
+feasible receiver $(q,p,\theta)=(0.09076152,0.96120362,2.22318687)$
+(Appendix~\ref{app:fock}). Establishing the lower bound across $Q_h$ would
+exclude every threshold in that interval even after reoptimizing the other mode
+parameters.
+
+\section{Discussion and conclusions}
+\label{sec:discussion}
+The correlations distinguishing the two preparations can be detected from the
+right Rindler wedge in this idealized model. How accurately they can be detected
+depends on the received mode. At $a=38.7005,s=3$ the homodyne-selected weighted
+mode gives homodyne error $0.071383$ and Helstrom error $0.070236$, whereas the
+equal-weight phase-matched reference has error $0.101005$ under unrestricted
+measurement. These compare different received modes; a change of measurement
+alone does not produce this improvement. In the threshold problem, the exact
+homodyne reduction gives the best mode at each cutoff, and the uniqueness
+theorem locates the best cutoff throughout a continuous preparation family. The
+infrared law quantifies the loss of discrimination due to thermal noise and the
+additional cancellation of correlations at four preparations. This complements
+the earlier communication-cutoff and fidelity investigations by focusing on the
+minimum-error objective for the prescribed two-state task.
+
+For one preparation the numerical Helstrom comparison suggests a cost to
+retaining the homodyne threshold; the separation remains conditional on a
+uniform lower bound over $Q_h$. As further numerical controls, we compared
+homodyne, heterodyne, and unrestricted measurements on common modes and tapered
+the sharp edges while holding detector settings fixed
+(Appendix~\ref{app:bench}).
+
+\paragraph{Scope and limitations.}
+The results concern the ideal right-wedge modal family and the two prescribed
+hypotheses with the preparation held fixed. The binary test distinguishes a
+two-mode squeezed state from its marginal product; it is not a general
+entanglement witness. The homodyne threshold band is a fixed-preparation result,
+not a constant threshold or an optimization over preparations, and requires a
+separate proof for other packet families, squeezing strengths, or smooth
+windows. Numerical benchmarks and the tapered controls do not establish a global
+smooth-edge theorem. The global Helstrom value, uniqueness, and direction of the
+optimal threshold shift remain open. The infrared rates quantify loss of
+discrimination, not a change in entanglement or in the information content of
+the underlying state. Rescaling the receiver preserves the ideal projected
+covariances as described in Sec.~\ref{sec:spec}; a finite-duration detector on a
+trajectory requires a separate coupling and switching model.
+
+The sharp lower Minkowski edge produces a $1/t$ spectral amplitude tail by
+integration by parts because $H(\log 0.5)$ does not vanish. The first
+boost-frequency moment diverges logarithmically, despite normalization. Tapering
+the Rindler lower edge alone does not remove that ultraviolet feature. A
+Minkowski taper vanishing at the endpoint can yield at least $O(t^{-2})$
+amplitude decay and hence a finite first boost moment, without establishing a
+finite-duration local implementation. Nominal packet centers can lie on opposite
+sides of the horizon while the packets overlap substantially: for $a=38.7005$
+their separation is only about $0.052L$. The signal cannot be attributed
+exclusively to asymptotic localization tails. The discrimination task neither
+permits signaling across a horizon nor demonstrates information recovery from a
+black hole.
+
+\section*{Acknowledgments}
+This research received no external funding.
+
+\section*{Data Availability}
+The numerical data, proof programs, interval certificates and reproduction
+instructions are openly available in Ref.~\cite{projectdata}. The evidence index
+identifies dependencies for each result. The interval comparison over $Q_h$ is
+not a completed certificate.
+
+\section*{Conflicts of Interest}
+The author declares no conflict of interest.
+
+\section*{AI Use Disclosure}
+ChatGPT and Codex (OpenAI), Claude (Anthropic), Gemini and Antigravity (Google),
+Qwen (Alibaba), Kimi (Moonshot AI), Mistral, Meta AI, and GLM (Zhipu AI)
+assisted with mathematical derivations, programming, numerical checks,
+literature review, plotting and editing. ChatGPT helped develop the derivations
+and manuscript; Codex and Antigravity developed and tested interval and
+checkpoint code. Claude, Qwen, Kimi, Mistral, Meta AI, Gemini and GLM provided
+cross-checks and reviews, with Claude also assisting figure design.
+Astra 6.3 Ultra (OpenAI) performed an
+additional independent presubmission audit, including regeneration and replay of
+the threshold certificate and independent interval checks of the phase roots and
+Helstrom witnesses. The author set the research questions, selected and checked
+derivations, directed numerical replication and formal verification of selected
+lemmas, and reviewed the figures and text. Lean checks concern conditional
+mathematical implications and scalar lemmas, not the numerical certificates. The
+author takes responsibility for the scientific claims.
+
+\appendix
+\section{Covariance algebra and phase convention}
+\label{app:sign}
+For a contribution $t\hat a+z\hat a^\dagger$ to Eq.~\eqref{eq:det}, the
+coefficient of $\hat a$ in $X$ is $t+z^*$; substitution of $\hat a=(X_A+\ii
+P_A)/2$ gives the first row of $\mathcal T(t,z)$. Substitution in $P=-\ii(\hat
+d-\hat d^\dagger)$ gives the second. With $y=\tanh s$, the anomalous moment of
+the squeezed state is
+$(1-y^2)\sum_{n\ge1}ny^{2n-1}=y/(1-y^2)=\sinh(2s)/2$.
+Hence its input cross covariance is $h_s Z$. Equivalently, if $c_s=\cosh s$,
+$u_s=\sinh s$, the blocks of the real squeeze map are $c_sA+u_sBZ$ and
+$c_sB+u_sAZ$. Their Gram matrices sum to
+$(c_s^2+u_s^2)(AA^\top+BB^\top)+2c_su_s(AZB^\top+BZA^\top)$.
+Subtracting the input vacuum terms already included in the baseline gives
+Eq.~\eqref{eq:cov}.
+
+Equations (5)--(6) of arXiv:2512.24424v2 specify the positive two-mode squeezed
+expansion above. The $XX$ cross term in its Eq.~(13) is
+$-2h_s\Re[(\beta+\beta'^*)(\alpha+\alpha'^*)]$, while Eq.~\eqref{eq:cov} gives
+the positive expression. Expanding the other entries reverses the same block.
+Equation (14) agrees with the separable covariance. The same negative sign
+appears in Eq.~(13) on p.~012420-3 of the published version of Ref.~\cite{md}.
+Changing $\theta$ by $\pi$ sends $A$ to $-A$ preserving $B,S,n_U$, so the two
+signs are equivalent as mode choices for the full phase domain. At $s\ne0$,
+$E=S$ exactly when $AZB^\top+BZA^\top=0$ (including pure-sector endpoints).
+
+\section{Boost overlaps, spectral integrals and numerical controls}
+\label{app:spec}
+To obtain Eqs.~\eqref{eq:massint} and \eqref{eq:integrals} from the complex
+momentum powers in Eqs.~(30)--(31) of the preprint of Ref.~\cite{md}, use the
+principal value $\log(-l)=\log l+\ii\pi$ for $l>0$ on the negative-momentum
+branch. This specifies the phase convention before the Klein--Gordon
+conjugations; conjugating $d$ alone does not change $G=\Re d$.
+With packet spectral amplitude $\psi(l)$ normalized in $\dd l$,
+$H(v)=\sqrt{l/(2\pi)}|\psi(l)|$ since $\dd l=l\dd v$. The translation phase is
+the same on the two momentum branches because the signed momentum and
+displacement reverse together. Write $c_X(k)=(w_{\mathrm I k},\phi_X)$ and
+$\kappa=\ii e^{\pi t/2}\Gamma(1-\ii t)/\sqrt{2\pi t}$. Factoring the kernel
+power gives
+\begin{widetext}
+\[
+ \sqrt{a_d}c_B(a_dt)=\kappa e^{-\ii t\log(a_d L)}F_u(t),
+ \quad
+ \sqrt{a_d}c_A(-a_dt)=\kappa^*e^{\ii t\log(a_d L)}F_u(-t).
+\]
+\end{widetext}
+Reflection gives $(w_{\mathrm I,-a_dt},\phi_A^*)=e^{-\pi t}c_B(a_dt)^*$ and the
+interchanged relation for Bob. Thus the primed integrals contain the same
+conjugated product $c_A^*c_B^*$. Scale phases cancel; $|\Gamma(1-\ii t)|^2=\pi
+t/\sinh(\pi t)$, $|\kappa|^2=1+b(t)$ and $\dd|k|=a_d\dd t$. This yields the
+common $C$ and the unprimed norm integrals; the occupation has another factor
+$b$.
+
+The unweighted mass difference can be evaluated without cutting off the
+algebraic Fourier tail:
+\begin{widetext}
+\[
+ \int_0^\infty(|F_B|^2-|F_A|^2)\dd t
+ =2\iint H(v)H(w)\frac{\sin[u(e^v-e^w)]}{v-w}\dd v\dd w.
+\]
+\end{widetext}
+This identity follows with an intermediate damping factor $e^{-\epsilon t}$ and
+dominated convergence as $\epsilon\downarrow0$. The diagonal quotient is $u
+e^v$. Parseval gives the sum of the masses. Consequently subtracting
+low-frequency mass and restoring the exponentially suppressed thermal
+contribution avoids imposing a hard upper cutoff on the nonthermal part. The
+numerical benchmark uses 200 Gauss--Legendre nodes per interval, $lL\le22$ and
+$t\le16$ for exponentially suppressed terms. Increasing the order to 280 changes
+268 tested probabilities by at most $5.8\times10^{-14}$.
+
+\section{Threshold proof certificate}
+\label{app:cert}
+For the infrared tail let $q_m=2^{-34}$. The shifted-envelope estimate in
+Appendix~\ref{app:ir} gives $|F_u(0)|/K_H>1.5$ uniformly. The normalization and
+envelope estimates give $K_H>0.05$, $\int H<1$ and $\int |v|H<4$. Hence
+$|F_u(\pm t)|>0.05$ for $0\le t\le2q_m$ by $|\partial_tF_u|<4$. On $[q,2q]$ with
+$0<q\le q_m$, $b(1+b)=1/(4\sinh^2(\pi t))\ge1/(200q^2)$, from $\sinh(\pi
+t)\le1.1\pi t$. Integration gives
+\[
+ U_j\ge\frac{0.0025}{200q}.
+\]
+Since $|F_u|\le1$ and Parseval gives the total unweighted mass, we have
+\begin{align*}
+ I_j&\le1+\int_q^\infty b(t)\dd t\\
+ &=1-\frac{\log(1-e^{-2\pi q})}{2\pi}\\
+ &\le J_q=1-\log(q)/6,
+\end{align*}
+using $1-e^{-2\pi q}\ge q$ for $0<q\le1/2$. By Cauchy--Schwarz, $|C|\le e^{-\pi
+q}\sqrt{I_A I_B}\le J_q$. The contrast bound in Theorem~\ref{thm:hom} then
+yields $\mu\le160000h qJ_q^2<0.046$; the right hand side is increasing up to
+$q_m$. The interval certificate establishes $\mu(3/32,u)>0.1$ uniformly,
+excluding this infrared tail. For $q\ge1$, the bound
+$t_j\le(\sqrt{I_j(1)}+e^{-\pi}\sqrt{I_k(1)})^2$ yields a high-frequency upper
+bound below the anchor by at least $1.880\times10^{-3}$ across the 256
+preparation slabs.
+
+The finite checker uses a scalar expression for the norm in Eq.~\eqref{eq:mu}.
+Write $x=\Re C$, $y=\Im C$, $w_j=I_j+2U_j$ and
+\begin{widetext}
+\[
+ D_j=w_j+g(I_j^2+|C|^2),\quad d_j=D_j^2-4g^2 I_j^2|C|^2,\quad
+ a_j'=\frac{1-w_jD_j/d_j}{g},\quad b_j'=\frac{2w_j I_j}{d_j}.
+\]
+\end{widetext}
+Here $g=\cosh6-1>0$. Direct inversion gives
+$T_j^\top S_j^{-1}T_j=a_j'\Id+b_j' J(C)$.
+The half-trace and discriminant for the squared singular values of $K/h$ are
+\begin{widetext}
+\begin{align*}
+ m_0&=a_A'a_B'+b_A'b_B'(x^2-y^2),\\
+ D&=[(b_A'a_B'+a_A'b_B')x]^2
+   +[(b_A'a_B'-a_A'b_B')y]^2-(2b_A'b_B'xy)^2.
+\end{align*}
+\end{widetext}
+Thus $\mu=h\sqrt{m_0+\sqrt D}$. Enclosing its first and second derivatives is
+permitted only with $D>0$, $m_0+\sqrt D>0$, positive $w_j,d_j$ and nonzero
+denominators; $D>0$ also ensures simplicity of the leading singular value. A
+positive smaller singular value is not needed. Unresolved cells are subdivided
+or excluded by a value bound where allowed; the cover cannot use an undefined
+derivative.
+
+Each octave $[B,2B]$ ($B=2^{-34},\ldots,2^{-1}$ in powers of two) is split into
+panels with centers $5B/4,7B/4$ and half width $B/4$. The local Taylor
+enclosures for $I_A,I_B,BU_A,BU_B,\Re C,\Im C$ use 64 first-kind Chebyshev
+roots, 480-node Gauss--Legendre quadrature, 112 density coefficients and 220-bit
+ball arithmetic at those nodes. The threshold expansion through degree 32
+includes remainder bounds for the value, first derivative and half of the second
+derivative in the scaled panel coordinate. The mass difference uses the integral
+identity in Appendix~\ref{app:spec}.
+
+The analytic extensions used in the proof follow by replacing conjugates
+of the Fourier transforms by their Schwarz reflections in the complex
+parameters. The Gaussian momentum envelope dominates the resulting
+integrals on compact complex neighborhoods; in the bare mass identity
+the divided difference has a removable diagonal. Away from $q=0$ the
+thermal densities are locally analytic, and integrating these densities
+from a fixed positive threshold gives a local analytic primitive in $q$.
+Together with the positive radical and denominator conditions this makes
+the scalar formula locally real analytic wherever needed.
+
+The principal analytic error budgets of the spectral enclosure are as
+follows. For a length-$L_v$ panel, exactness and positivity of an
+$n$-node Gauss--Legendre rule give the Bernstein-ellipse error bound
+$4L_v M\rho^{1-2n}/(\rho-1)$ for an analytic integrand bounded by $M$.
+For the tensor rule one telescopes the error in each variable.
+On the truncated momentum interval $L_v=6\log 2$, taking
+$n=480$, $\rho=1.2$, and the envelope bounds $10^{26}$ and $10^{21}$
+gives transform and double-integral quadrature errors below
+$9.7\times10^{-49}$ and $8.1\times10^{-53}$.
+The Gaussian tail for dimensionless momentum $kL\ge32$ is controlled
+by $(kL-6)^2/4\ge169+13(kL-32)$; the combined allowances are
+$10^{-38}$ for the transform and $10^{-48}$ for the double integral.
+The exponentially weighted spectral tails past $t=16$ are below
+$10^{-42}$ for thermal and noise terms and $10^{-21}$ for the cross term
+by Parseval. The bare mass is recovered separately.
+For the preparation interpolation, the scaled coefficient bound
+$M=10^{16}$ on the ellipse of parameter 4 gives an aliasing allowance
+$4M4^{-64}(4/3)<1.57\times10^{-22}$.
+On each threshold panel the half width is a quarter of the analytic
+disk radius; 112 density coefficients give a geometric remainder
+$4M_{\rm density}4^{-112}/3$. The integrated threshold-series
+coefficient bound $31\,4^{-(n-1)}/n$ yields pads
+$(10^{-17},10^{-16},10^{-14})$ for value, slope and half curvature in
+the scaled panel coordinate. The deposited derivations specify the
+individual integrand bounds and arithmetic radii~\cite{projectdata}.
+
+The interval subdivision tests the strict inequalities on closed cells,
+splitting at the band boundaries. A binary64 checker evaluates only algebraic
+operations and square roots with outward IEEE-754 bounds; a second checker uses
+168-bit Arb arithmetic. The same enclosed spectral grid supplies both
+implementations. They completed their respective coverings with 2,139,904 and
+2,156,063 terminal rectangles, with zero unresolved cells. Independent
+regeneration of the 220-bit spectral grid matched its archived SHA-256, and
+replay of the binary64 checker reproduced all 16 result rows and all 2,139,904
+terminal rectangles. The second cover shares the grid. The calculations and
+analytic error budgets are documented in Ref.~\cite{projectdata}.
+
+For $a=1$, the exact dyadic bracket
+\[
+ q_L=\frac{1553317180232463}{2^{54}},\qquad
+ q_R=\frac{3106634360464927}{2^{55}}
+\]
+lies inside $Q_h$. Independent 240-bit interval integration gives
+$\partial_q\mu(q_L)>6.08\times10^{-18}$ and
+$\partial_q\mu(q_R)<-7.06\times10^{-17}$.
+The signs force an interior local maximum in the bracket.
+A distinct global maximum elsewhere in the certified band would force
+a local minimum between the two maxima, contradicting the derivative
+alternatives throughout the band. Thus this bracket contains $q_h$.
+
+\section{Infrared residuals and root certificate}
+\label{app:ir}
+Write $b=(e^{2\pi t}-1)^{-1}$. The three kernels have the expansions
+\begin{align*}
+ 1+b&=\frac1{2\pi t}+O(1),\\
+ b(1+b)&=\frac1{4\pi^2t^2}+O(1),\\
+ e^{-\pi t}(1+b)&=\frac1{2\pi t}+O(t).
+\end{align*}
+Uniform bounds $|F_u|\le\int H$, $|\partial_tF_u|\le\int|v|H$ give
+$|F_u(\pm t)|^2=c(u)+O(t)$ and $\overline{F_u(-t)F_u(t)}=d(u)+O(t)$, with the
+complex $d(u)$ of Eq.~\eqref{eq:phase}. Splitting the integrals at a fixed
+positive point, subtracting the singular densities, and using Parseval for their
+remaining tails gives Eq.~\eqref{eq:expansion}. The errors in the finite
+residuals after integration down to zero are $O(q)$. The logarithmic remainder
+in $U_j$ follows from the $O(t)$ amplitude-square remainder divided by $t^2$.
+The positive lower bound on $c$ is the uniform shifted-envelope bound used in
+the threshold proof. Continuity of the unweighted tails follows from Parseval
+and $\|F_u-F_{u'}\|_{L^2}\le\sqrt{2\pi}\|e^vH\|_{L^2}|u-u'|$, with
+Cauchy--Schwarz for the differences of products. The singularity-subtracted
+densities near zero are uniformly dominated by the Lipschitz bound, and the
+thermal tails by the exponential weights. Hence the residuals are continuous on
+the compact preparation domain.
+
+
+\subsection{Analytic count and simplicity of the phase zeros}
+Set $z=e^v-6$, $m=11/2$, and write
+\begin{align*}
+ B(u)&=e^{6\ii u}F_u(0)/K_H\\
+ &=\int_{-m}^\infty
+ \left(2-\frac{z}{6+z}\right)e^{-z^2/4-\ii uz}\dd z,\\
+ A(u)&=4\sqrt\pi e^{-u^2}.
+\end{align*}
+Here $A$ is the transform obtained by replacing the prefactor by $2$ and
+extending the Gaussian to the full line. For $0\le u\le1$, $A>2.6$. Split the
+prefactor correction into $[0,\infty)$, $[-2,0]$, $[-4,-2]$ and $[-m,-4]$, where
+the denominator $6+z$ is at least $6,4,2,1/2$, respectively. Together with the
+Gaussian tail inequality $\int_m^\infty e^{-z^2/4}\dd z\le (2/m)e^{-m^2/4}$,
+this gives
+\begin{align*}
+ |B-A|&\le E_0,\\
+ E_0&=\tfrac56+\tfrac12 e^{-1}+3e^{-4}+(4/m)e^{-m^2/4}<1.1 .
+\end{align*}
+For the last bound one may use $e^{-1}<0.371$, $e^{-4}<0.019$, and
+$e^{-m^2/4}<0.001$; the bound on $A$ follows from $\sqrt\pi>1.77$ and $e<2.72$.
+Thus $\Re B>0$, $|B|>1.5$, and the disk centered at the positive real $A$ gives
+$|\arg B|<0.45$, since $\sin(0.45)\ge0.45-0.45^3/6>1.1/2.6$.
+
+To bound the phase derivative, differentiate under the integrable Gaussian
+envelope:
+\begin{align*}
+ D_0(u)&=\ii e^{6\ii u}\partial_uF_u(0)/K_H\\
+ &=\int_{-m}^\infty(12+z)e^{-z^2/4-\ii uz}\dd z .
+\end{align*}
+The full-line transform is $(6-\ii u)A$ and the absolute error is at most
+$(24/m+2)e^{-m^2/4}<0.007$. As $|6-\ii u|\le\sqrt{37}<6.1$,
+\begin{align*}
+ \Re(D_0\overline B)
+ &\ge 6 A^2-\sqrt{37} A E_0-0.007(A+E_0)\\
+ &>6 A^2-6.71 A-0.007(A+1.1)>0 .
+\end{align*}
+The last polynomial is positive at $A=2.6$ and strictly increasing for
+$A\ge2.6$. The continuous phase $\phi(u)=-6u+\arg B(u)$ satisfies $\phi(0)=0$
+because the integrand of $F_0(0)$ is positive. Since
+$\partial_uF_u(0)/F_u(0)=-\ii D_0/B$, we obtain $\phi'=-\Re(D_0/B)<0$. Also
+$-6.45<\phi(1)<-5.55$, which places $\phi(1)$ strictly between $-9\pi/4$ and
+$-7\pi/4$. The phase crosses precisely the four levels
+$-\pi/4,-3\pi/4,-5\pi/4,-7\pi/4$, each once, by continuity and strict decrease.
+From $G=c\cos(2\phi)$ with $c=|F_u(0)|^2>0$, at each crossing
+$G'=-2c\sin(2\phi)\phi'\ne0$. This proves the claimed exact count and simplicity
+without numerical root isolation.
+
+\subsection{Numerical localization and residuals}
+The interval root calculation~\cite{projectdata} localizes the four zeros in
+$[0.135,0.136]$, $[0.405,0.406]$, $[0.675,0.676]$, $[0.944,0.945]$. Opposite
+endpoint signs and a strictly signed derivative on each bracket, together with
+56 sign-definite subintervals covering the complement, independently confirm the
+analytic count. Table~\ref{tab:roots} gives numerical locations and residual
+coefficients.
+\begin{table}[t]
+\centering
+\caption{Numerical approximations to the four certified simple roots;
+$2\pi\|N\|_2$ (operator norm) is the nonzero root-regime coefficient before
+multiplication by $h$. The locations are shown to ten decimal places.}
+\label{tab:roots}
+\begin{tabular}{rrrr}
+\toprule
+$u_i$ & $1/u_i$ & $G'(u_i)$ & $2\pi\|N(u_i)\|_2$\\
+\midrule
+0.1354037415 & 7.385320 & -1.57586 & 3.64111937\\
+0.4059943824 & 2.463088 &  1.15604 & 4.86814801\\
+0.6759188692 & 1.479468 & -0.62436 & 5.68227946\\
+0.9447573601 & 1.058473 &  0.25017 & 6.08352886\\
+\bottomrule
+\end{tabular}
+\end{table}
+The residual calculation uses the nonthermal mass identity in
+Appendix~\ref{app:spec}, avoiding the slow algebraic Fourier tail.
+
+\section{Heterodyne and Fock error evaluation}
+\label{app:fock}
+The heterodyne outcome covariances are $S+\Id,E+\Id$. Whiten the first and
+diagonalize the second in whitened coordinates, with generalized covariance
+eigenvalues $v_1,v_2$. Rescale both whitened coordinates by $1/\sqrt2$ so that
+the first density is $\pi^{-1}e^{-|\mathbf r|^2}$. Set $c_0=1/\sqrt{v_1v_2}$ and
+$Q(\phi)=\cos^2\phi/v_1+\sin^2\phi/v_2$. In whitened polar coordinates the two
+densities with respect to the plane area element are $\pi^{-1}e^{-\rho^2}$ and
+$c_0\pi^{-1}e^{-Q(\phi)\rho^2}$. With $y=\rho^2$ and fourfold angular symmetry,
+the Bayes error is
+\[
+ \Pt=\frac1\pi\int_0^{\pi/2}\int_0^\infty
+ \min\{e^{-y},c_0e^{-Q(\phi)y}\}\dd y\dd\phi.
+\]
+The radial integral splits at $\log(c_0)/(Q-1)$ when positive and finite.
+Adaptive angular integration can split at any interior crossing of $Q=1$.
+
+For Fock calculations, in principal axes with variances $x,y$, set
+$d_0=(x+1)(y+1)$, $v=(xy-1)/d_0$, $z=(x-y)/d_0$. Differentiation of the Gaussian
+Husimi generating function gives $M_{00}=2/\sqrt{d_0}$ and
+\[
+ \sqrt i\,M_{ij}=z\sqrt{i-1}\,M_{i-2,j}+v\sqrt j\,M_{i-1,j-1}\quad (i\ge1).
+\]
+Negative indices vanish and symmetry supplies the first row from the first
+column. For a principal-axis angle $\chi$ measured counterclockwise from $X$,
+restore the phase $e^{\ii(i-j)\chi}$. The two centered matrices commute with
+parity. We calculate the trace norm of their common-basis difference separately
+in the even and odd blocks.
+
+For covariance eigenvalues $\lambda_1,\lambda_2$, the photon-number generating
+function is
+\[
+ G_N(z)=2\left[\prod_{j=1}^2(\lambda_j+1-(\lambda_j-1)z)\right]^{-1/2}.
+\]
+Keeping the Fock indices $0,\ldots,K-1$, at $z>1$ inside the convergence radius,
+$G_N(z)z^{-K}$ bounds the excluded probability $\delta=\Pr(n\ge K)$ by Markov's
+inequality. Gentle projection and the triangle inequality give a conservative
+error budget $(\sqrt{\delta_E}+\sqrt{\delta_S})/2+(\delta_E+\delta_S)/4$ for the
+normalized projections. Tail bounds refer to the actual projection basis; basis
+changes require new such bounds.
+
+For Eq.~\eqref{eq:witness}, we use rational parameter decimals
+$(q,p,\theta)=(0.09076152376839089,\allowbreak 0.9612036241628117,\allowbreak
+2.2231869294090307)$ and Fock cutoff $K=320$. For a Hermitian difference
+$D_\rho$, any operator-norm-contractive test matrix $W$ gives $\|D_\rho\|_1\ge
+|\operatorname{Tr}(W D_\rho)|$. A finite-dimensional test extends by zero to the
+full space. The interval evaluation of this trace provides a lower bound on the
+trace norm and hence an upper bound on the error. Given an approximate
+eigenvector matrix $Q$ and a diagonal sign matrix $S_d$, the choice
+\[
+ W=QS_dQ^\dagger/(1+e),\qquad e\ge\|Q^\dagger Q-\Id\|_F
+\]
+is contractive since $\|Q\|_2^2\le1+e$ and $\|S_d\|_2\le1$. The upper bound in
+the comparison on $Q_h$ is computed separately at
+$(q,p,\theta)=(0.09076152,\allowbreak0.96120362,\allowbreak2.22318687)$, also at
+$K=320$. There an exactly Hermitian finite test $W_0$ is divided by
+$\sqrt{1+\eta}$, where $\eta\ge\|W_0^2-\Id\|_F$ guarantees contractivity. The
+resulting bound is $\PH<0.225071591802387$. Both traces use interval spectral
+enclosures~\cite{projectdata}.
+For the comparison witness the auxiliary analytic envelope is
+$|F_u(t)|\le2$ on $|\Im t|<0.4$: the retained momentum range
+$1/2\le lL\le32$ contributes at most $32^{0.4}\int H<1.504$,
+and the Gaussian tail contributes less than $10^{-70}$.
+This bound also holds for the Schwarz-reflected transform.
+The real transform and mass quadratures use orders 280 and 260:
+the Bernstein-ellipse estimates bound their errors by $10^{-30}$
+and $10^{-20}$ before propagation.
+An independent interval calculation using a common determinant-one
+congruence and a contractive polynomial sign test at both exact
+settings confirmed $\PH<0.225071591802291$.
+We retain the original, weaker bounds above.
+
+\section{Fidelity screening for the Helstrom domain}
+\label{app:domain}
+For positive physical centered one-mode covariances $S,E$, the squared fidelity
+in the vacuum-$\Id$ convention is \cite{banchi}
+\begin{align*}
+ F&=\frac{2}{\sqrt{\Delta+\delta}-\sqrt\delta},\\
+ \Delta&=\det(S+E),\quad\delta=(\det S-1)(\det E-1).
+\end{align*}
+Let $\lambda_1,\lambda_2$ be their positive generalized eigenvalues,
+$k^2=\lambda_1\lambda_2$, $L_\lambda=(1+\lambda_1)(1+\lambda_2)$ and $t=1/\det
+S$. Physicality implies $0<t\le\min(1,k^2)$. Rationalizing gives
+\[
+ F(t)=\frac{2}{L_\lambda}
+ \left(\sqrt{(\lambda_1+t)(\lambda_2+t)}+\sqrt{(1-t)(k^2-t)}\right).
+\]
+Both summands are concave by concavity of the geometric mean of two nonnegative
+affine functions. Thus the value is at least the minimum of the two endpoint
+values (including $t=0$ by continuous extension):
+\[
+ F\ge \min\left(\frac{4k}{L_\lambda},\frac{2\min(1,k)}{\sqrt{L_\lambda}}\right).
+\]
+If $|\lambda_j-1|\le m<1$, the first term is at least
+$4(1-m)/(2-m)^2\ge2(1-m)/(2-m)$, because each factor $2\sqrt\lambda/(1+\lambda)$
+is minimized at $1-m$ over the permitted interval. For $k\le1$, monotonicity of
+$\lambda/(1+\lambda)$ bounds the second term by $2(1-m)/(2-m)$ from below. For
+$k\ge1$, the bound $2/(2+m)$ is also at least $2(1-m)/(2-m)$. Hence $F\ge
+2(1-m)/(2-m)$, attained within the unrestricted class of physical centered
+covariances by $E=\Id,S=\Id/(1-m)$, without claiming attainability in our
+receiver family. Fuchs--van de Graaf then gives
+\[
+ \PH\ge \frac{1-\sqrt{m/(2-m)}}{2}.
+\]
+For a target $T=0.22508$, the sufficient deviation bound is
+$m<2(1-2T)^2/[1+(1-2T)^2]$. This one-variable test excludes all weights and
+phases simultaneously. On additional three-variable cells, directly enclose the
+scalar covariance entries and determinants. An upper bound $\Delta_U$ and lower
+bound $\delta_L\ge0$ give the rationalized estimate
+$F\ge 2(\sqrt{\Delta_U+\delta_L}+\sqrt{\delta_L})/\Delta_U$.
+Use monotonicity of $I_j,U_j$ as nonnegative tail integrals; enclose the real
+and imaginary parts of $C$ directly, without assuming monotonicity.
+
+The outer regions in Proposition~\ref{prop:domain} are excluded by the following
+interval bounds~\cite{projectdata}:
+\begin{table*}[t]
+\centering
+\caption{Certified exterior-region lower bounds for the Helstrom error.}
+\label{tab:outer}
+\begin{tabular}{llr}
+\toprule
+Threshold region & Method & Strict lower bound on $\PH$\\
+\midrule
+$(0,2^{-34}]$ & Analytic tail + relative contrast & $0.421928$\\
+$[2^{-34},1/4096]$ & Relative screening & $0.240639$\\
+$[1/4096,3/4096]$ & Three complete initial cells & $0.22508007435$\\
+$[13/4,16]$ & Relative screening & $0.228139$\\
+$[16,\infty)$ & Analytic tail + relative contrast & $0.274996$\\
+\bottomrule
+\end{tabular}
+\end{table*}
+Table~\ref{tab:outer} gives the bounds, which are rounded downward. For the
+three initial cells in threshold, weight and phase the lower error bound exceeds
+$0.22508007435160$, including the inherited spectral enclosure budgets. These
+cells have adjoining threshold boundaries $1/4096$, $3/8192$, $1/2048$ and
+$3/4096$ and cover the full weight and phase ranges. Their interval inequalities
+and subdivision topology were replayed in Arb. The proof of
+Proposition~\ref{prop:domain} uses these outer-region certificates and the upper
+witness, independently of the central interval comparison below.
+
+\subsection{Comparison on the homodyne interval}\label{app:slab}
+At the rational endpoints of $Q_h$, 220-bit ball arithmetic encloses the
+spectral integrals. Nonnegative integrands give endpoint bounds for $I_j,U_j$.
+With $q_-=\min Q_h$, the variation in $C$ is at most $|Q_h|/(2\sinh(\pi q_-))$
+since $|F|\le1$. These bounds apply throughout the interval.
+
+A $32\times64$ partition covers the closed weight and phase ranges, with the
+upper phase endpoint rounded above $2\pi$. Each subdivision covers the parent.
+The three exclusion tests use fidelity bounds, projected Fock calculations with
+a fidelity perturbation bound, and second-order enclosures. The second-order
+test is used only away from the endpoints ($p\in(10^{-6},1-10^{-6})$ throughout
+the cell); screening and subdivision handle the boundaries without
+differentiating there. With $x=(p,\theta)$, center $x_0$, and half widths
+$r_p,r_\theta$, the affine approximation to each parity block of the projected
+density difference is bounded at its four corners by convexity of the trace
+norm. For each matrix entry, a conservative remainder includes the value radius
+at $x_0$, the two gradient radii times the corresponding half widths, and the
+terms $r_p^2 H_{pp}/2+r_pr_\theta H_{p\theta}+r_\theta^2 H_{\theta\theta}/2$,
+where the $H$ bound the indicated second derivatives on the entire cell. The
+real and imaginary entrywise bounds give a Frobenius bound per parity block,
+multiplied by the square root of its dimension to bound its trace norm.
+Finite-arithmetic residuals and photon-number tails are included separately. The
+Stage-2 change-of-basis matrix is normalized by dividing one row by its positive
+determinant, so the resulting $2\times2$ matrix has determinant one; this is a
+symplectic transformation.
+
+A full corrected certificate requires each accepted leaf to have a
+strict lower bound above $0.22508$, including rounding, trace-norm
+residuals and projection tails, and exact closed coverage of all 2,048
+initial rectangles with no unresolved leaves. Only 1,939 initial
+rectangles have completed the corrected replay. Thus the comparison in
+Sec.~\ref{sec:helopt} remains conditional.
+
+\section{Selected fixed-preparation benchmark controls}
+\label{app:bench}
+The benchmark uses $L=1$, $s=3$, and preparations $a=38.7005$ and $4.7890625$.
+For A, $r=1,\theta=0,a_d=a_p$, at $\Lambda_R=0.5$. The reference $\mathrm A_\pi$
+sets $\theta=\pi$ with the other settings unchanged. D varies sector weight,
+relative phase and threshold. The exact receiver settings are in the archived
+benchmark data~\cite{projectdata}. The numerical candidates were obtained by
+bounded search and local refinement. Table~\ref{tab:bench} gives the results for
+selected matched modes.
+\begin{table*}[t]
+\centering
+\caption{Matched-mode probabilities for sharp numerical candidates. The
+homodyne-selected D is used for all three receivers in a row.}
+\label{tab:bench}
+\begin{tabular}{llrrr}
+\toprule
+Preparation & Mode & $\PH$ & $\Ph$ & $\Pt$\\
+\midrule
+38.7005 & A &0.138656&0.141363&0.163237\\
+38.7005 & $\mathrm A_\pi$ &0.101005&0.102727&0.123577\\
+38.7005 & D &0.070236&0.071383&0.109565\\
+4.7890625 & A &0.297446&0.304528&0.301024\\
+4.7890625 & D &0.078124&0.079408&0.117476\\
+\bottomrule
+\end{tabular}
+\end{table*}
+At $a=38.7005$ the D threshold is approximately 0.0941, whereas the fixed
+reference is 0.0129. The associated occupation decreases from 0.478 to 0.055. At
+$a=4.7890625$ the fixed threshold 0.1044 is close to the joint choice 0.1020.
+Reducing the thermal noise competes with the loss of spectral weight, in a
+preparation-dependent manner.
+
+For the window controls use $w(x)=0$ for $x\le0$, $(1-\cos\pi x)/2$ for $0<x<1$,
+and $1$ otherwise. Multiply the Rindler projection amplitude by $w((t/q-1)/0.1)$
+or the Minkowski envelope by $w((l/\Lambda_M-1)/0.1)$ and renormalize; the
+latter changes the preparation identically for all strategies. The window enters
+linearly in overlaps and quadratically in squared norms and vacuum noise. The
+raw mode ratio $r$, relative phase $\theta$, reference acceleration $a_d$ and
+cutoff settings are held fixed rather than reoptimizing; the normalized sector
+weight $p$ can change because the spectral masses change.
+\begin{table}[htbp]
+\centering
+\caption{Homodyne error for selected fixed receiver settings, with Rindler (R)
+or Minkowski (M) taper.}\label{tab:taper}
+\begin{tabular}{llrrrr}
+\toprule
+$a$ & Mode & Sharp & R only & M only & Both\\
+\midrule
+38.7005 & A &0.141363&0.139567&0.141361&0.139565\\
+38.7005 & D &0.071383&0.071257&0.071383&0.071257\\
+4.7890625 & A &0.304528&0.305193&0.304525&0.305190\\
+4.7890625 & D &0.079408&0.079320&0.079407&0.079319\\
+\bottomrule
+\end{tabular}
+\end{table}
+The ordering survives the fixed-setting tapered-edge controls in
+Table~\ref{tab:taper}. The receiver settings accompany the numerical
+data~\cite{projectdata}.
+
+\begin{thebibliography}{99}
+\bibitem{unruh} L. C. B. Crispino, A. Higuchi and G. E. A. Matsas, The Unruh
+effect and its applications, Rev. Mod. Phys. \textbf{80}, 787 (2008).
+\href{https://doi.org/10.1103/RevModPhys.80.787}{doi:10.1103/RevModPhys.80.787}.
+\bibitem{md} P. Michalski and A. Dragan, Detection of quantum entanglement
+across the event horizon, Phys. Rev. A \textbf{114}, 012420 (2026).
+\href{https://doi.org/10.1103/1mch-w3zx}{doi:10.1103/1mch-w3zx}. Equations cited
+from \href{https://arxiv.org/abs/2512.24424v2}{arXiv:2512.24424v2}.
+\bibitem{modes} A. Dragan, J. Doukas, E. Mart\'in-Mart\'inez and D. E. Bruschi,
+Localized projective measurement of a quantum field in non-inertial frames,
+Class. Quantum Grav. \textbf{30}, 235006 (2013).
+\href{https://doi.org/10.1088/0264-9381/30/23/235006}%
+{doi:10.1088/0264-9381/30/23/235006}.
+\bibitem{draganent} A. Dragan, J. Doukas and E. Mart\'in-Mart\'inez, Localized
+detection of quantum entanglement through the event horizon, Phys. Rev. A
+\textbf{87}, 052326 (2013).
+\href{https://doi.org/10.1103/PhysRevA.87.052326}%
+{doi:10.1103/PhysRevA.87.052326}.
+\bibitem{suralph} D. Su and T. C. Ralph, Quantum communication in the presence
+of a horizon, Phys. Rev. D \textbf{90}, 084022 (2014).
+\href{https://doi.org/10.1103/PhysRevD.90.084022}%
+{doi:10.1103/PhysRevD.90.084022}.
+\bibitem{doukas} J. Doukas, G. Adesso, S. Pirandola and A. Dragan,
+Discriminating quantum field theories in non-inertial frames, Class. Quantum
+Grav. \textbf{32}, 035013 (2015).
+\href{https://doi.org/10.1088/0264-9381/32/3/035013}%
+{doi:10.1088/0264-9381/32/3/035013}.
+\bibitem{ahmadi} M. Ahmadi, K. Lorek, A. {\fontencoding{T1}\selectfont
+Ch\k{e}ci\'nska}, A. R. H. Smith, R. B. Mann, and A. Dragan, Effect of
+relativistic acceleration on localized two-mode Gaussian quantum states, Phys.
+Rev. D \textbf{93}, 124031 (2016).
+\href{https://doi.org/10.1103/PhysRevD.93.124031}%
+{doi:10.1103/PhysRevD.93.124031}.
+\bibitem{ahmadicorr} M. Ahmadi, K. Lorek, A. {\fontencoding{T1}\selectfont
+Ch\k{e}ci\'nska}, A. R. H. Smith, R. B. Mann, and A. Dragan, Erratum: Effect of
+relativistic acceleration on localized two-mode Gaussian quantum states, Phys.
+Rev. D \textbf{95}, 069903 (2017).
+\href{https://doi.org/10.1103/PhysRevD.95.069903}%
+{doi:10.1103/PhysRevD.95.069903}.
+\bibitem{falcone2023} R. Falcone and C. Conti, Observing single particles beyond
+the Rindler horizon, Phys. Rev. A \textbf{107}, L030203 (2023).
+\href{https://doi.org/10.1103/PhysRevA.107.L030203}%
+{doi:10.1103/PhysRevA.107.L030203}.
+\bibitem{gauss} C. Weedbrook, S. Pirandola, R. Garc\'ia-Patr\'on, N. J. Cerf, T.
+C. Ralph, J. H. Shapiro, and S. Lloyd, Gaussian quantum information, Rev. Mod.
+Phys. \textbf{84}, 621 (2012).
+\href{https://doi.org/10.1103/RevModPhys.84.621}{doi:10.1103/RevModPhys.84.621}.
+\bibitem{nha} H. Nha and H. J. Carmichael, Distinguishing two single-mode
+Gaussian states by homodyne detection: An information-theoretic approach, Phys.
+Rev. A \textbf{71}, 032336 (2005).
+\href{https://doi.org/10.1103/PhysRevA.71.032336}%
+{doi:10.1103/PhysRevA.71.032336}.
+\bibitem{beigi} S. Beigi and S. Rahimi-Keshari, Quantum maximal correlation for
+Gaussian states, Phys. Rev. A \textbf{108}, 062419 (2023).
+\href{https://doi.org/10.1103/PhysRevA.108.062419}%
+{doi:10.1103/PhysRevA.108.062419}.
+\bibitem{roberson} D. E. Roberson, S. Izumi, W. Roga, J. S. Neergaard-Nielsen,
+M. Takeoka, and U. L. Andersen, Limit of Gaussian operations and measurements
+for Gaussian state discrimination and its application to state comparison, Phys.
+Rev. A \textbf{103}, 022423 (2021).
+\href{https://doi.org/10.1103/PhysRevA.103.022423}%
+{doi:10.1103/PhysRevA.103.022423}.
+\bibitem{turner} L. Turner, L. Lami, M. Gu\c{t}\u{a} and G. Adesso, Optimal
+Discrimination of Gaussian States by Gaussian Measurements, Phys. Rev. Lett. (in
+press, 2026). \href{https://doi.org/10.1103/bw5v-kqkl}{doi:10.1103/bw5v-kqkl}.
+\bibitem{projectdata} K. Piech, Entangled Horizon: Paper 1, data and software,
+version 1.0.1 (2026),
+\url{https://github.com/krzysztofpiech/entangled-horizon}, folder paper1.
+\bibitem{helstrom} C. W. Helstrom, \emph{Quantum Detection and Estimation
+Theory} (Academic Press, New York, 1976).
+\bibitem{fvdg} C. A. Fuchs and J. van de Graaf, Cryptographic distinguishability
+measures for quantum-mechanical states, IEEE Trans. Inf. Theory \textbf{45},
+1216 (1999). \href{https://doi.org/10.1109/18.761271}{doi:10.1109/18.761271}.
+\bibitem{banchi} L. Banchi, S. L. Braunstein and S. Pirandola, Quantum fidelity
+for arbitrary Gaussian states, Phys. Rev. Lett. \textbf{115}, 260501 (2015).
+\href{https://doi.org/10.1103/PhysRevLett.115.260501}%
+{doi:10.1103/PhysRevLett.115.260501}.
+\bibitem{pl} S. Pirandola and S. Lloyd, Computable bounds for the discrimination
+of Gaussian states, Phys. Rev. A \textbf{78}, 012331 (2008).
+\href{https://doi.org/10.1103/PhysRevA.78.012331}%
+{doi:10.1103/PhysRevA.78.012331}.
+\bibitem{bittel} L. Bittel, F. A. Mele, A. A. Mele, S. Tirone, and L. Lami,
+Optimal estimates of trace distance between bosonic Gaussian states and
+applications to learning, Quantum \textbf{9}, 1769 (2025).
+\href{https://doi.org/10.22331/q-2025-06-12-1769}%
+{doi:10.22331/q-2025-06-12-1769}.
+\bibitem{mele} F. A. Mele, G. Barbarino, V. Giovannetti and M. Fanizza,
+Achievable rates in non-asymptotic bosonic quantum communication, IEEE Trans.
+Inf. Theory (Early Access, 2026).
+\href{https://doi.org/10.1109/TIT.2026.3744994}{doi:10.1109/TIT.2026.3744994}.
+\end{thebibliography}
+\end{document}

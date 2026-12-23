@@ -1,0 +1,29 @@
+case s2_722000 0 0.22508388763104045
+m 96 components 1 eta_slack [1.671213e-11 +/- 4.80e-18] res_slack [2.317375e-13 +/- 8.78e-21] trace_slack [1.235021e-11 +/- 2.84e-18]
+m 96 components 1 eta_slack [1.671192e-11 +/- 2.41e-18] res_slack [1.747577e-13 +/- 4.66e-21] trace_slack [9.891120e-12 +/- 3.17e-19]
+m 160 components 1 eta_slack [4.604337e-11 +/- 2.38e-18] res_slack [4.820578e-13 +/- 2.23e-21] trace_slack [3.385133e-11 +/- 1.92e-18]
+m 160 components 1 eta_slack [4.604329e-11 +/- 1.22e-18] res_slack [3.635241e-13 +/- 4.48e-20] trace_slack [2.712000e-11 +/- 2.97e-19]
+case s2_722000 24 0.22508000000547082
+m 96 components 1 eta_slack [1.671213e-11 +/- 4.80e-18] res_slack [2.317375e-13 +/- 8.78e-21] trace_slack [1.235021e-11 +/- 2.84e-18]
+m 96 components 1 eta_slack [1.671192e-11 +/- 2.41e-18] res_slack [1.747577e-13 +/- 4.66e-21] trace_slack [9.891120e-12 +/- 3.17e-19]
+m 160 components 1 eta_slack [4.604337e-11 +/- 2.38e-18] res_slack [4.820578e-13 +/- 2.23e-21] trace_slack [3.385133e-11 +/- 1.92e-18]
+m 160 components 1 eta_slack [4.604329e-11 +/- 1.22e-18] res_slack [3.635241e-13 +/- 4.48e-20] trace_slack [2.712000e-11 +/- 2.97e-19]
+case s3_37000 0 0.22508100916116186
+m 176 components 2 eta_slack [5.565003e-11 +/- 2.72e-18] res_slack [5.840904e-13 +/- 1.46e-21] trace_slack [4.181648e-11 +/- 1.44e-18]
+m 176 components 2 eta_slack [5.564993e-11 +/- 2.92e-19] res_slack [4.304357e-13 +/- 1.10e-20] trace_slack [3.287942e-11 +/- 3.23e-18]
+m 176 components 2 eta_slack [5.565007e-11 +/- 1.01e-18] res_slack [5.840595e-13 +/- 5.33e-21] trace_slack [4.181486e-11 +/- 1.12e-18]
+m 176 components 2 eta_slack [5.564945e-11 +/- 4.13e-18] res_slack [4.304573e-13 +/- 3.42e-20] trace_slack [3.288767e-11 +/- 3.64e-18]
+m 176 components 2 eta_slack [5.564976e-11 +/- 1.36e-18] res_slack [5.843572e-13 +/- 3.61e-20] trace_slack [4.182071e-11 +/- 1.27e-18]
+m 176 components 2 eta_slack [5.564962e-11 +/- 4.32e-18] res_slack [4.305645e-13 +/- 4.37e-20] trace_slack [3.287993e-11 +/- 3.80e-18]
+m 176 components 2 eta_slack [5.565000e-11 +/- 2.87e-20] res_slack [5.842958e-13 +/- 3.04e-20] trace_slack [4.181775e-11 +/- 2.51e-19]
+m 176 components 2 eta_slack [5.565016e-11 +/- 9.47e-19] res_slack [4.305522e-13 +/- 2.56e-20] trace_slack [3.287970e-11 +/- 1.08e-18]
+case s3_37000 22 0.22508000000147457
+m 176 components 2 eta_slack [5.565000e-11 +/- 2.11e-18] res_slack [5.840871e-13 +/- 2.23e-20] trace_slack [4.181480e-11 +/- 4.57e-18]
+m 176 components 2 eta_slack [5.565006e-11 +/- 4.81e-18] res_slack [4.304555e-13 +/- 2.05e-20] trace_slack [3.287792e-11 +/- 2.97e-18]
+m 176 components 2 eta_slack [5.564970e-11 +/- 3.18e-18] res_slack [5.840767e-13 +/- 2.07e-20] trace_slack [4.181339e-11 +/- 2.18e-18]
+m 176 components 2 eta_slack [5.564908e-11 +/- 1.12e-19] res_slack [4.304492e-13 +/- 6.53e-21] trace_slack [3.288601e-11 +/- 3.85e-18]
+m 176 components 2 eta_slack [5.564966e-11 +/- 2.64e-18] res_slack [5.843429e-13 +/- 4.61e-20] trace_slack [4.181906e-11 +/- 3.74e-19]
+m 176 components 2 eta_slack [5.564964e-11 +/- 1.60e-18] res_slack [4.305550e-13 +/- 2.71e-20] trace_slack [3.287872e-11 +/- 2.05e-18]
+m 176 components 2 eta_slack [5.564999e-11 +/- 3.78e-18] res_slack [5.843200e-13 +/- 4.56e-20] trace_slack [4.182378e-11 +/- 2.86e-18]
+m 176 components 2 eta_slack [5.564932e-11 +/- 3.14e-18] res_slack [4.305486e-13 +/- 4.09e-20] trace_slack [3.287972e-11 +/- 4.19e-19]
+24 blocks verified, transient stream sha256 5d590408c952fcb902850401c6300a1b6e7dcd2fb7cb78f71d9360bbc9574afe

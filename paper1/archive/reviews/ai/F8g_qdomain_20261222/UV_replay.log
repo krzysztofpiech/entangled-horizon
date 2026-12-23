@@ -1,0 +1,18 @@
+{
+  "strip": "UV",
+  "verified_opcodes": 100000,
+  "counts": {
+    "split": 50005,
+    "certified": 49995,
+    "fidelity": 48355,
+    "relative": 1640
+  },
+  "complete_roots": [],
+  "complete_roots_lower": [],
+  "pending_cells": 11,
+  "unstarted_roots": 3,
+  "min_visited_lower": "[0.22508037563220537052503644518323346 +/- 1.64e-36]",
+  "topology_sha256": "948368b949d70458373f3525582a4a85f3108492345ce10194727e827740e519",
+  "raw_journal_sha256": "d56b50ceea33d469618d53584de185d149e34733f7f894b301a5b0be6710b9f7",
+  "seconds": 6.56953260399996
+}

@@ -1,0 +1,25 @@
+PASS numerical state matches audited v1, excluding new metadata/path fields
+PASS reject: resealed wrong source fingerprint checkpoint/source/environment mismatch
+PASS reject: resealed wrong environment checkpoint/source/environment mismatch
+PASS reject: unsealed modified state state digest mismatch
+STRUCTURE PASS ONLY: hashes and stored arithmetic, not fresh numerical verification
+PASS reject: resealed inflated corner bounds under full replay stored corner overclaims replay
+r split ValueError: injected corner evaluation failure
+{
+  "counts": {
+    "certified": 0,
+    "split": 1,
+    "pending": 2,
+    "unresolved": 0
+  },
+  "corners": 0,
+  "completed": false,
+  "certified_min_lower": null,
+  "wall_seconds": 0.918286918999911,
+  "iterations": 1,
+  "state_sha256": "99fef9c1d7aaf636daa2b7d6d0af38932655c1363e1c32cc0947baa3299cd0ad"
+}
+PASS corner failure leads to split with no false certificate
+PASS concurrent writer denied
+PASS optimized Python mode rejected
+ALL TARGETED HARDENING TESTS PASSED

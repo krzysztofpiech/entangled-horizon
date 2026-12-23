@@ -1,0 +1,10 @@
+Linux x86_64
+Python 3.12.14
+g++ (Debian 14.2.0-19) 14.2.0
+g++ -O2 -std=c++17 -fopenmp -fno-fast-math -frounding-math -ffp-contract=off -Wall -Wextra certify_qh_slab_r2.cpp -o worker
+1b93abd3a00160f59940a9deb988bae992d6b08282e131344f1cca03b6b8a66e  worker
+d92ec18118482d13c075750a1230c38e6c2244710b88cee9054dcf954c137038  certify_qh_slab_r2.cpp
+3801a10e56cfb6269a10618ec1ead0b8ba6463c17a51ed909303bdd41de5e759  qh_slab_inputs_r2.bits
+734752d992e6b187812d2ebdc5606fd9ece74ac37620f8294f87a14ba4564def  replay.py
+76d3ea816be3ff998ed073cb6d61ca78e211c7eaea4a2264824ef7d9abdf57ba  verify_topology.py
+F8A_R2_WORKER_V1	2048	0x1.ccf6be37de93bp-3

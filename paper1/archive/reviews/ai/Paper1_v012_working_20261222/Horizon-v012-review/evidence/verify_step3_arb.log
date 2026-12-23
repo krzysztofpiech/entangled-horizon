@@ -1,0 +1,13 @@
+=== 220-bit Arb Spot-Check on Entire Q_h Slab ===
+  near_min_qh      (p=0.96065213, th=2.22283387, N=288): P_H >= 0.225098164502 (tail <= 7.90e-07, pert_q <= 2.02e-13) -> > 0.22508 PASS
+  near_witness_pt  (p=0.96120362, th=2.22318687, N=288): P_H >= 0.225123435111 (tail <= 7.01e-07, pert_q <= 2.02e-13) -> > 0.22508 PASS
+  theta_shifted    (p=0.96065213, th=2.35, N=256): P_H >= 0.225367936012 (tail <= 4.54e-06, pert_q <= 1.98e-13) -> > 0.22508 PASS
+  p_shifted        (p=0.94, th=2.22283387, N=256): P_H >= 0.245696679574 (tail <= 8.98e-05, pert_q <= 1.41e-13) -> > 0.22508 PASS
+
+=== Unified 391-Panel Coverage Check on [2^-34, 16] ===
+  Contiguous gap-free exact rational coverage [2^-34, 16]: PASS (391 panels)
+  EXCLUDED_L1_INEQA   :  43 / 391
+  EXCLUDED_L2_FVDG    :   9 / 391
+  EXCLUDED_L3_FOCK    :   2 / 391
+  UNRESOLVED_PARTIAL  : 337 / 391
+  Saved /mnt/c/Users/krzys/Documents/horizon-information/reviews/ai/F8a_AG/20261222_025057Z/global_3d_all_391_slabs.csv

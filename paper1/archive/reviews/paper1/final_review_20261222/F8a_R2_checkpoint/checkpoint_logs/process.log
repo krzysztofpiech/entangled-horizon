@@ -1,0 +1,14 @@
+locked writer rejected, concurrent status 1/2048 leaves=1 stages=(1, 0, 0) min_lb=0.39908255778346458
+SIGINT exit 130 saved 1 pending 1878 no final
+locked writer rejected, concurrent status 1/2048 leaves=1 stages=(1, 0, 0) min_lb=0.39908255778346458
+SIGTERM exit 143 saved 1 pending 1878 no final
+locked writer rejected, concurrent status 6/2048 leaves=851 stages=(851, 0, 0) min_lb=0.22508003099097451
+SIGKILL exit -9 saved 6 pending 1878 no final
+CHECKED run=9b52295f59e182e0a3d2de70489949e398471dc94ec2cb339a493b3062f12f96 roots=6/2048 leaves=851 stages=(851, 0, 0) min_lb=0.22508003099097451
+WORK root=1878
+SAVED root=1878 roots=7/2048 leaves=189 root_min=0.22519151435945131
+PAUSED roots=7/2048 leaves=1040 stages=(851, 189, 0) min_lb=0.22508003099097451
+re-resume: 0 launches, committed files unchanged
+paused roots=7/2048 leaves=1040 stages=(851, 189, 0) min_lb=0.22508003099097451
+uninterrupted roots=7/2048 leaves=1040 stages=(851, 189, 0) min_lb=0.22508003099097451
+1040 real rows: resumed == uninterrupted == pre-change R2, sha256 3dc4fe9d1edca8169e0801ae10d298b608bd424dd0cef8936d1b65b31b9b5294

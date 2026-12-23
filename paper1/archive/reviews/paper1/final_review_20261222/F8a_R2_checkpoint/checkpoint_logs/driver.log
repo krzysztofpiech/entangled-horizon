@@ -1,0 +1,7 @@
+New scratch directory /tmp/tmp.Om8deoLzFe
+Worker compiled and probed
+Injected failures rejected
+checks 41 passed; complete merge used synthetic records only
+Bounded seven-root reference ready
+1040 real rows: resumed == uninterrupted == pre-change R2, sha256 3dc4fe9d1edca8169e0801ae10d298b608bd424dd0cef8936d1b65b31b9b5294
+Bounded checkpoint tests passed. Logs in /tmp/tmp.Om8deoLzFe/logs

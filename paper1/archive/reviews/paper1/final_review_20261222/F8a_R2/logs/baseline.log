@@ -1,0 +1,26 @@
+RN fe_RN=1 MXCSR_controls=0x0 guard_accepted=1 half_ulp_ties_to_one=1 sum=0x1p+0 neg=-0x1p+0
+FE_DOWNWARD fe_RN=0 MXCSR_controls=0x2000 guard_accepted=0 half_ulp_ties_to_one=0 sum=0x1p+0 neg=-0x1.0000000000001p+0
+FTZ fe_RN=1 MXCSR_controls=0x8000 guard_accepted=0 half_ulp_ties_to_one=1 sum=0x1p+0 neg=-0x1p+0
+DAZ fe_RN=1 MXCSR_controls=0x40 guard_accepted=0 half_ulp_ties_to_one=1 sum=0x1p+0 neg=-0x1p+0
+FTZ_DAZ fe_RN=1 MXCSR_controls=0x8040 guard_accepted=0 half_ulp_ties_to_one=1 sum=0x1p+0 neg=-0x1p+0
+SSE_up fe_RN=1 MXCSR_controls=0x4000 guard_accepted=1 half_ulp_ties_to_one=0 sum=0x1.0000000000001p+0 neg=-0x1p+0
+SSE_down fe_RN=1 MXCSR_controls=0x2000 guard_accepted=1 half_ulp_ties_to_one=0 sum=0x1p+0 neg=-0x1.0000000000001p+0
+SSE_zero fe_RN=1 MXCSR_controls=0x6000 guard_accepted=1 half_ulp_ties_to_one=1 sum=0x1p+0 neg=-0x1p+0
+BBP V=2I D=0I NumericFailure sqrt interval not nonnegative
+BBP V=2I D=9.0949470177292824e-13I NumericFailure sqrt interval not nonnegative
+BBP V=2I D=9.3132257461547852e-10I NumericFailure sqrt interval not nonnegative
+BBP V=2I D=2.384185791015625e-07I UB=1.2347900947010818e-07
+pilot at p=0.96065213 t=2.22283387 +/- 0 NumericFailure sqrt interval not nonnegative
+pilot at p=0.96065213 t=2.22283387 +/- 2.8421709430404007e-14 NumericFailure sqrt interval not nonnegative
+pilot at p=0.96065213 t=2.22283387 +/- 3.637978807091713e-12 NumericFailure sqrt interval not nonnegative
+pilot at p=0.96065213 t=2.22283387 +/- 2.3283064365386963e-10 NumericFailure sqrt interval not nonnegative
+pilot at p=0.96065213 t=2.22283387 +/- 1.4901161193847656e-08 ok=1 lb=0.22509781579987304
+Boundaries of supported m (dense Hermitian matrices with exact nuclear norm m)
+64 real/m=64.000000000515698 complex/m=64.00000000051574
+96 real/m=96.000000001698368 complex/m=96.000000001698552
+128 real/m=128.00000000397227 complex/m=128.00000000397202
+144 real/m=144.00000000562952 complex/m=144.0000000056292
+160 real/m=160.00000000769236 complex/m=160.0000000076916
+176 real/m=176.00000001020365 complex/m=176.00000001020382
+192 real/m=192.00000001321021 complex/m=192.0000000132103
+208 real/m=208.00000001675531 complex/m=208.00000001675451

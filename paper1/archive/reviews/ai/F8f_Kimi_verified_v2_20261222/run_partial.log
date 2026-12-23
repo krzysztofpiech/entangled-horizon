@@ -1,0 +1,17 @@
+r split [0.22479847418881398002083655461288979132310039224030 +/- 5.42e-52]
+r0 split [0.22498619021595446226246980192335933201627630138663 +/- 3.96e-51]
+r00 split [0.22506683188025108890433814590389935950609683724817 +/- 8.24e-52]
+{
+  "counts": {
+    "certified": 0,
+    "split": 3,
+    "pending": 4,
+    "unresolved": 0
+  },
+  "corners": 8,
+  "completed": false,
+  "certified_min_lower": null,
+  "wall_seconds": 6.131332407999935,
+  "iterations": 3,
+  "state_sha256": "9a7596d5a1bbd7fe6e30ebc7f3948ee11776328c73ea86cf517de8a961d2bcd1"
+}

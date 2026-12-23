@@ -1,0 +1,9 @@
+equation 11 11 unchanged up to whitespace/label: 11
+align 4 4 unchanged up to whitespace/label: 4
+align* 3 7 unchanged up to whitespace/label: 3
+theorem 3 3 unchanged up to whitespace/label: 0
+proposition 1 1 unchanged up to whitespace/label: 1
+tabular 5 5 unchanged up to whitespace/label: 4
+figure 0 0 unchanged up to whitespace/label: 0
+figure* 5 5 unchanged up to whitespace/label: 4
+Exact rational arithmetic for the displayed phase proof constants: PASS

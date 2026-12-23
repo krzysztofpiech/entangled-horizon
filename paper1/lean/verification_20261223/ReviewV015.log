@@ -1,0 +1,14 @@
+ReviewV015.lean:32:21: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+ReviewV015.lean:32:17: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ReviewV015.lean:32:21: warning: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'HorizonReviewV015.phase_poly_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HorizonReviewV015.phase_disk_radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HorizonReviewV015.four_levels_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HorizonReviewV015.root_coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HorizonReviewV015.normalized_det' depends on axioms: [propext, Classical.choice, Quot.sound]

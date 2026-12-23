@@ -1,0 +1,9 @@
+original.cpp: OK
+  Stage 1 (FvdG / Ineq A) pruned : 851 leaves
+  Stage 2 (Fock 0th + BBP) pruned: 189 leaves
+  Stage 3 (Fock 2nd-order) pruned: 0 leaves
+  Total certified leaves         : 1040
+  Min certified lower bound P_H  : 0.22508003099097451 (target > 0.22508000000000003)
+  Unresolved cells               : 2041
+  FP failure                     : 0
+  Numeric failures               : 0

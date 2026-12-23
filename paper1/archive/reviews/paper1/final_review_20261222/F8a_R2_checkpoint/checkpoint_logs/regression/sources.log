@@ -1,0 +1,36 @@
+Input revision 7d802815b531114de31dd0b31acd9b63ec5d5b07
+Linux x86_64
+g++ (Debian 14.2.0-19) 14.2.0
+Python 3.12.14
+mpmath 1.3.0 flint 0.9.0 numpy 2.3.5 scipy 1.17.0
+README.md: OK
+certify_qh_slab_r1.cpp: OK
+prepare_bits.py: OK
+qh_slab_inputs_r1.bits: OK
+test_r1.cpp: OK
+verify_constants_and_trig.py: OK
+verify_topology.py: OK
+test_topology.py: OK
+test_kimi_r1.cpp: OK
+test_r1.log: OK
+test_topology.log: OK
+test_kimi_r1.log: OK
+35256dc7ccc7533c3fad2b5258c34240dd18594674ceaa88c6f1ccb0f5cd7938  v012.zip
+c530bfca810b9b3e1f9fb6804e8e338c319e44ebd2b778c6178677d345b0b53e  f7.zip
+18c7e2c066e7ffe735d2e790604d64de7da6866a1fd84d5c6d37cfb02a2a1550  qh_slab_inputs.json
+de70766be9b24d4eb9fe34960459c539d063ecadfe6fe0b6a4835fd4c6e40948  qh_slab_cert.log
+465c1306bcce5ae38ed46bda6596cd6debf71363b3e3f66dbace1e8e4ae1a9cb  check_corners.py
+655d60e11913c067e263d46f2b2e126348da5105f3cc93fa58060bfb1542372f  check_remainder.py
+cf671a38ea8d6eaf09dd9bd466132c9f50fd0fc4a6f25291f508139f607babf0  certify.py
+962056046e74de100219a5701f25e8e41281a8eaf5ca05cd835796d1e509bf61  prep.csv
+27248b0ceb791e8281eacd8e5fdfb47d34506476ead897cee62ce73b16284cf0  prep/certify_witness.py
+14a366e485c32dc18cff856d7a96f777e24a63d47e6b3b1fd9afa6fa9d26f41f  prep/prep_qh_slab.py
+Computed Q_h slab 220-bit Arb enclosures in 4.45s:
+  I_A  = [0.02198892678228186 +/- 5.48e-18]
+  I_B  = [0.97987150838403531 +/- 5.80e-18]
+  U_A  = [0.00330371726139155 +/- 3.70e-18]
+  U_B  = [0.00432916403123714 +/- 6.35e-18]
+  Re_C = [0.003294049252522 +/- 6.72e-16]
+  Im_C = [-0.004279253935012 +/- 2.33e-16]
+Saved strictly enclosing IEEE-754 sector blocks to /tmp/tmp.LzdIbbUuqV/prep/qh_slab_inputs.json
+Rebuilt JSON byte-identical

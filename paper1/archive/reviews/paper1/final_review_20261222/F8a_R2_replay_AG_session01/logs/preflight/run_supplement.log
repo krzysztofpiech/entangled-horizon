@@ -1,0 +1,44 @@
+New scratch directory /tmp/tmp.U54DtUGOX8
+Supplement source 52dbbf9b985c08997070a7521d25147eb79ed548
+hardest_core_leaves_r1.tsv: OK
+sample_complete_roots_r1.tsv: OK
+6d27d4dce1c27c62da048b1e23f866b36276acb6a59b0e0315acb34f28a9f9d9  physical.py
+3801a10e56cfb6269a10618ec1ead0b8ba6463c17a51ed909303bdd41de5e759  qh_slab_inputs_r2.bits
+SA-I leading minor: exact rational lower > 0; approx 6.30254373905
+SA-I determinant: exact rational lower > 0; approx 20.1029896452
+SB-I leading minor: exact rational lower > 0; approx 198.012677359
+SB-I determinant: exact rational lower > 0; approx 38682.3915246
+real Schur leading minor: exact rational lower > 0; approx 38.1579241312
+real Schur determinant: exact rational lower > 0; approx 2054.52303473
+complex A determinant: exact rational lower > 0; approx 30.0634083587
+complex A leading minor: exact rational lower > 0; approx 7.30254373905
+complex Schur leading minor: exact rational lower > 0; approx 32.8074079386
+complex Schur determinant: exact rational lower > 0; approx 876.853722065
+PASS: exact rational interval checks of covariance and Gaussian physicality, conditional on authenticated spectral input and covariance convention.
+archived R1 root coverage only 0 1
+archived R1 root coverage only 500 1
+archived R1 root coverage only 1878 189
+archived R1 root coverage only 2006 3106
+method 1 root/path 2006 89981 core_rank - R1 0.22511418527404614 R2 0.22511418527404614 margin 3.4185274046111269e-05 delta 0.0
+method 1 root/path 2006 89980 core_rank - R1 0.22511555490922736 R2 0.22511555490922736 margin 3.5554909227325515e-05 delta 0.0
+method 1 root/path 2006 89977 core_rank - R1 0.22511690820291397 R2 0.22511690820291397 margin 3.6908202913937815e-05 delta 0.0
+method 1 root/path 2006 89976 core_rank - R1 0.2251182451537208 R2 0.22511824515372081 margin 3.8245153720778413e-05 delta 0.0
+method 1 root/path 2006 89965 core_rank - R1 0.22511956576029823 R2 0.22511956576029823 margin 3.9565760298204689e-05 delta 0.0
+method 2 root/path 2006 16694 core_rank - R1 0.22508206018307333 R2 0.22508206018308571 margin 2.0601830856836756e-06 delta 1.2378986724570495e-14
+method 2 root/path 2006 8801 core_rank - R1 0.22508352087457686 R2 0.22508352087458589 margin 3.5208745858550383e-06 delta 9.020562075079397e-15
+method 2 root/path 2006 16679 core_rank - R1 0.2250837097586805 R2 0.22508370975869083 margin 3.7097586907952618e-06 delta 1.0325074129013956e-14
+method 2 root/path 2006 2268 core_rank - R1 0.22508506539108275 R2 0.22508506539108858 margin 5.0653910885489761e-06 delta 5.828670879282072e-15
+method 2 root/path 2006 2297 core_rank - R1 0.22508617740524745 R2 0.22508617740525333 margin 6.1774052532992396e-06 delta 5.88418203051333e-15
+method 3 root/path - - core_rank 0 R1 0.22508335583763597 R2 0.22508335583763597 margin 3.3558376359432707e-06 delta 0.0
+method 3 root/path - - core_rank 1 R1 0.22508335840400095 R2 0.22508335840400095 margin 3.3584040009249083e-06 delta 0.0
+method 3 root/path - - core_rank 2 R1 0.22508336426065456 R2 0.22508336426065456 margin 3.3642606545314369e-06 delta 0.0
+method 3 root/path - - core_rank 3 R1 0.2250833697201655 R2 0.22508336972016549 margin 3.3697201654581121e-06 delta 0.0
+method 3 root/path - - core_rank 4 R1 0.22508340083357942 R2 0.22508340083357942 margin 3.4008335793866973e-06 delta 0.0
+method 3 root/path - - core_rank 5 R1 0.22508345173848868 R2 0.22508345173848868 margin 3.4517384886467717e-06 delta 0.0
+method 3 root/path - - core_rank 6 R1 0.22508345853896383 R2 0.22508345853896383 margin 3.4585389638019937e-06 delta 0.0
+method 3 root/path - - core_rank 7 R1 0.22508346213745914 R2 0.22508346213745914 margin 3.4621374591092824e-06 delta 0.0
+method 3 root/path - - core_rank 8 R1 0.2250834670377951 R2 0.22508346703779511 margin 3.4670377950796194e-06 delta 0.0
+method 3 root/path - - core_rank 9 R1 0.2250834735050519 R2 0.2250834735050519 margin 3.4735050518652777e-06 delta 0.0
+method 3 root/path - - core_rank 10 R1 0.22508350466737764 R2 0.22508350466737764 margin 3.5046673776129023e-06 delta 0.0
+method 3 root/path - - core_rank 11 R1 0.2250835224541247 R2 0.22508352245412469 margin 3.5224541246603458e-06 delta 0.0
+R2 22/22 accepted, 5 S1 + 5 S2 + 12 core S3. No coverage claim for the core.

@@ -1,0 +1,11 @@
+normal exit 1 
+leaves 71278 unresolved 239 numeric 0 fp_failure 0
+incomplete trace rejected line 1: not a complete R2 trace
+R2 real hex records parsed 71278 top 10 early S1 rows exact match to R1
+FAIL exit 1 First numeric failure root=0 path=1 depth=0: injected
+leaves 71277 unresolved 240 numeric 1 fp_failure 0
+incomplete trace rejected line 1: not a complete R2 trace
+SSE exit 1 FP failure in worker 1: MXCSR rounding mode is not RN
+leaves 0 unresolved 2048 numeric 0 fp_failure 1
+incomplete trace rejected line 1: not a complete R2 trace
+MAIN exit 2 FP preflight failed: MXCSR rounding mode is not RN

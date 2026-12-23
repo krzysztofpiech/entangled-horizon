@@ -1,0 +1,17 @@
+fp exit 2
+STOPPED: worker preflight failed: FP preflight failed: MXCSR rounding mode is not RN
+
+OK no checkpoint, no final trace
+numeric exit 2
+CHECKED run=ed7cebcf13b1e125aca22db5eda9200bf53f2333d60340262ec20ccde65cdab8 roots=0/2048 leaves=0 stages=(0, 0, 0) min_lb=-
+WORK root=0
+First numeric failure root=0 path=1 depth=0: injected
+Root 0 failed, unresolved=1 fp=0 numeric=1
+STOPPED: root 0 failed with exit 1
+OK no checkpoint, no final trace
+unresolved exit 2
+CHECKED run=406485b7c6a16dee7c2595846bc7bb20fbde111e49b592b3535f5316e3da32a8 roots=0/2048 leaves=0 stages=(0, 0, 0) min_lb=-
+WORK root=1878
+Root 1878 failed, unresolved=1 fp=0 numeric=0
+STOPPED: root 1878 failed with exit 1
+OK no checkpoint, no final trace

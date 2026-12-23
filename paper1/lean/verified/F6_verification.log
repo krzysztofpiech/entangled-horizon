@@ -1,0 +1,16 @@
+2026-12-21T19:42:51+01:00
+Lean (version 4.37.1, x86_64-unknown-linux-gnu, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)
+Lake version 5.0.0-src+6be762c (Lean version 4.37.1)
+=== Mathlib commit ===
+58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+=== SHA256 ===
+90012cdce38e2ae246a61f11ea0ae896e1690e6efff99da8263a1239b9602f8a  HorizonCovariance.lean
+7b6e3ff0628e586bb4088489067ee4be53e9fef10915cdb98aebe1a2f212f846  Spectral.lean
+=== HorizonCovariance ===
+'HorizonCovariance.squeeze_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HorizonCovariance.phase_pi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HorizonCovariance.equality_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HorizonCovariance.matrix_equality_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== Spectral ===
+'HorizonSpectral.ratio_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HorizonSpectral.reflected' depends on axioms: [propext, Classical.choice, Quot.sound]

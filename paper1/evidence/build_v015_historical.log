@@ -1,0 +1,191 @@
+This is pdfTeX, Version 3.141592653-2.6-1.40.26 (TeX Live 2025/dev/Debian) (preloaded format=pdflatex)
+ restricted \write18 enabled.
+entering extended mode
+(./Horizon-Paper1-v015.tex
+LaTeX2e <2024-11-01> patch level 2
+L3 programming layer <2025-01-18>
+(/tmp/v015/texmf/revtex4-2.cls
+Document Class: revtex4-2 2020/10/03 4.2e (https://journals.aps.org/revtex/ for
+ documentation)
+ltxutil[2020/10/03 4.2e utilities package (portions licensed from W. E. Baxter 
+web at superscript.com)]
+ltxfront[2020/10/03 4.2e frontmatter package (AO,DPC,MD)]
+ltxgrid[2020/10/03 4.2e page grid package (portions licensed from W. E. Baxter 
+web at superscript.com)]
+
+Class revtex4-2 Warning: No Society specified, using default society aps.
+
+(/tmp/v015/texmf/aps4-2.rtx) (/tmp/v015/texmf/aps10pt4-2.rtx)
+(/usr/share/texlive/texmf-dist/tex/latex/textcase/textcase.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/amssymb.sty
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/amsfonts.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsmath.sty
+For additional information on amsmath, use the `?' option.
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amstext.sty
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsgen.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsbsy.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsopn.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/url/url.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/natbib/natbib.sty)
+(/tmp/v015/texmf/revsymb4-2.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/base/fontenc.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/amscls/amsthm.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/booktabs/booktabs.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/graphicx.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/keyval.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/graphics.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/trig.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-cfg/graphics.cfg)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-def/pdftex.def)))
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/hyperref.sty
+(/usr/share/texlive/texmf-dist/tex/generic/iftex/iftex.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/kvsetkeys/kvsetkeys.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/kvdefinekeys/kvdefinekeys.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/pdfescape/pdfescape.sty
+(/usr/share/texlive/texmf-dist/tex/generic/ltxcmds/ltxcmds.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/pdftexcmds/pdftexcmds.sty
+(/usr/share/texlive/texmf-dist/tex/generic/infwarerr/infwarerr.sty)))
+(/usr/share/texlive/texmf-dist/tex/latex/hycolor/hycolor.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/nameref.sty
+(/usr/share/texlive/texmf-dist/tex/latex/refcount/refcount.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/gettitlestring/gettitlestring.sty
+(/usr/share/texlive/texmf-dist/tex/latex/kvoptions/kvoptions.sty))
+
+Package nameref Warning: The definition of \label has changed! 
+(nameref)                Check your packages! 
+(nameref)                Replacing it with the kernel definition on input line 
+149.
+
+) (/usr/share/texlive/texmf-dist/tex/latex/etoolbox/etoolbox.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/stringenc/stringenc.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/pd1enc.def)
+(/usr/share/texlive/texmf-dist/tex/generic/intcalc/intcalc.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/puenc.def)
+(/usr/share/texlive/texmf-dist/tex/generic/bitset/bitset.sty
+(/usr/share/texlive/texmf-dist/tex/generic/bigintcalc/bigintcalc.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/base/atbegshi-ltx.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/hpdftex.def
+(/usr/share/texlive/texmf-dist/tex/latex/base/atveryend-ltx.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/rerunfilecheck/rerunfilecheck.sty
+(/usr/share/texlive/texmf-dist/tex/generic/uniquecounter/uniquecounter.sty)))
+(/usr/share/texlive/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def)
+(./Horizon-Paper1-v015.aux)
+(/usr/share/texlive/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
+[Loading MPS to PDF converter (version 2006.09.02).]
+) (/usr/share/texlive/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
+(/usr/share/texlive/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg))
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/color.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-cfg/color.cfg)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/mathcolor.ltx))
+(./Horizon-Paper1-v015.out) (./Horizon-Paper1-v015.out)
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsa.fd)
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+Underfull \hbox (badness 3343) in paragraph at lines 35--36
+[]\OT1/cmr/m/n/10 Localized pro-jec-tive mea-sure-ments in non-in-er-tial
+[1{/workspace/scratch/803593035847/paper/pdftex.map}]
+Underfull \hbox (badness 10000) in paragraph at lines 60--64
+\OT1/cmr/m/n/10 We use the squeezed s-tate $\OMS/cmsy/m/n/10 j\OML/cmm/m/it/10 
+ []\OMS/cmsy/m/n/10 i \OT1/cmr/m/n/10 =
+
+Underfull \hbox (badness 5924) in paragraph at lines 60--64
+\OT1/cmr/m/n/10 ([] \OML/cmm/m/it/10 s\OT1/cmr/m/n/10 )[] [][]([] \OML/cmm/m/it
+/10 s\OT1/cmr/m/n/10 )[]\OMS/cmsy/m/n/10 j\OML/cmm/m/it/10 n; n\OMS/cmsy/m/n/10
+ i$ \OT1/cmr/m/n/10 and the prod-uc-t of
+[2] [3] [4 <./figures/setup.pdf>]
+Overfull \vbox (12.35767pt too high) has occurred while \output is active
+Overfull \vbox (12.35767pt too high) has occurred while \output is active
+[5] [6 <./figures/tradeoff.pdf> <./figures/threshold.pdf>] [7] [8 <./figures/ph
+ase_zeros.pdf> <./figures/crossover.pdf>] [9] [10]
+Overfull \vbox (6.15544pt too high) has occurred while \output is active
+Overfull \vbox (6.15544pt too high) has occurred while \output is active
+[11]
+Overfull \vbox (5.95331pt too high) has occurred while \output is active
+Overfull \vbox (5.95331pt too high) has occurred while \output is active
+[12] [13]
+Underfull \hbox (badness 5147) in paragraph at lines 518--519
+[]\OT1/cmr/m/n/10 For the up-per wit-ness E-q. [], the in-ter-val
+
+Underfull \hbox (badness 7168) in paragraph at lines 518--519
+\OT1/cmr/m/n/10 cal-cu-la-tion us-es the ra-tio-nal pa-ram-e-ter dec-i-mal-s
+[14] [15]
+Underfull \hbox (badness 1418) in paragraph at lines 613--614
+ \OT1/cmr/m/n/9 cal-ized de-tec-tion of quan-tum en-tan-gle-men-t through
+
+Underfull \hbox (badness 1748) in paragraph at lines 615--616
+ \OT1/cmr/m/n/9 frames, Class. Quan-tum Grav. \OT1/cmr/bx/n/9 32\OT1/cmr/m/n/9 
+, 035013 (2015).
+
+Underfull \hbox (badness 2799) in paragraph at lines 616--617
+ []\OT1/cmr/m/n/9 M. Ah-ma-di, K. Lorek, A. \T1/cmr/m/n/9 Ch^^a6-ci^^abs-ka\OT1
+/cmr/m/n/9 , A. R. H.
+
+Underfull \hbox (badness 1314) in paragraph at lines 616--617
+ \OT1/cmr/m/n/9 quan-tum s-tates, Phys. Rev. D \OT1/cmr/bx/n/9 93\OT1/cmr/m/n/9
+ , 124031 (2016).
+
+Underfull \hbox (badness 1107) in paragraph at lines 617--618
+ \OT1/cmr/m/n/9 R. B. Man-n, and A. Dra-gan, Er-ra-tum: Ef-fec-t of
+
+Underfull \hbox (badness 1005) in paragraph at lines 620--621
+ \OT1/cmr/m/n/9 mode Gaus-sian s-tates by ho-mo-dyne de-tec-tion: An
+
+Underfull \hbox (badness 1997) in paragraph at lines 622--623
+ \OT1/cmr/m/n/9 Nielsen, M. Takeo-ka, and U. L. An-der-sen, Lim-it
+
+Underfull \hbox (badness 1831) in paragraph at lines 622--623
+ \OT1/cmr/m/n/9 sian s-tate dis-crim-i-na-tion and it-s ap-pli-ca-tion to s-
+
+Underfull \hbox (badness 10000) in paragraph at lines 624--626
+ []\OT1/cmr/m/n/9 K. Piech, Hori-zon In-for-ma-tion, ver-
+
+Underfull \hbox (badness 10000) in paragraph at lines 624--626
+ \OT1/cmr/m/n/9 sioned re-search repos-i-to-ry (2026), com-mit
+
+Underfull \hbox (badness 10000) in paragraph at lines 624--626
+ \OT1/cmr/m/n/9 a09f59cbf1a663c1694aca8a0fd06603a710fbcd; cer-tifi-
+
+Underfull \hbox (badness 2119) in paragraph at lines 627--628
+ []\OT1/cmr/m/n/9 C. A. Fuch-s and J. van de Graaf, Cryp-to-graph-
+
+Underfull \hbox (badness 1648) in paragraph at lines 627--628
+ \OT1/cmr/m/n/9 s-tates, IEEE Tran-s. In-f. The-o-ry \OT1/cmr/bx/n/9 45\OT1/cmr
+/m/n/9 , 1216 (1999).
+
+Underfull \hbox (badness 10000) in paragraph at lines 628--629
+ []\OT1/cmr/m/n/9 L. Banchi, S. L. Braun-stein and S. Pi-ran-
+
+Underfull \hbox (badness 10000) in paragraph at lines 628--629
+ \OT1/cmr/m/n/9 dola, Quan-tum fi-deli-ty for ar-bi-trary Gaus-sian
+
+Underfull \hbox (badness 10000) in paragraph at lines 628--629
+ \OT1/cmr/m/n/9 s-tates, Phys. Rev. Let-t. \OT1/cmr/bx/n/9 115\OT1/cmr/m/n/9 , 
+260501 (2015).
+[16]
+No file Horizon-Paper1-v015.bbl.
+[17] (./Horizon-Paper1-v015.aux) )
+(see the transcript file for additional information) </tmp/v015/texmf/ecrm0900.
+600pk></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx10.pfb>
+</usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx12.pfb></usr/
+share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx7.pfb></usr/share/t
+exlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx9.pfb></usr/share/texlive/
+texmf-dist/fonts/type1/public/amsfonts/cm/cmex10.pfb></usr/share/texlive/texmf-
+dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb></usr/share/texlive/texmf-dist/f
+onts/type1/public/amsfonts/cm/cmmi5.pfb></usr/share/texlive/texmf-dist/fonts/ty
+pe1/public/amsfonts/cm/cmmi6.pfb></usr/share/texlive/texmf-dist/fonts/type1/pub
+lic/amsfonts/cm/cmmi7.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/ams
+fonts/cm/cmmi9.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/c
+m/cmr10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr5.
+pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr6.pfb></us
+r/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr7.pfb></usr/share/
+texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr9.pfb></usr/share/texlive/
+texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb></usr/share/texlive/texmf-
+dist/fonts/type1/public/amsfonts/cm/cmsy6.pfb></usr/share/texlive/texmf-dist/fo
+nts/type1/public/amsfonts/cm/cmsy7.pfb></usr/share/texlive/texmf-dist/fonts/typ
+e1/public/amsfonts/cm/cmsy9.pfb></usr/share/texlive/texmf-dist/fonts/type1/publ
+ic/amsfonts/cm/cmti10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/ams
+fonts/cm/cmti9.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/c
+m/cmtt10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/symbols
+/msbm10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/symbols/
+msbm7.pfb>
+Output written on Horizon-Paper1-v015.pdf (17 pages, 505358 bytes).
+Transcript written on Horizon-Paper1-v015.log.

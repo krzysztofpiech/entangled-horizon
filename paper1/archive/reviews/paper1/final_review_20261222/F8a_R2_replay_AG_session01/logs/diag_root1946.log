@@ -1,0 +1,22 @@
+Step path=1 depth=0 p=[0.9375,0.96875] th=[2.5525440310417076,2.6507188014663887] -> bit=1 (S2 split_p ok2=0 cph2=0)
+Step path=3 depth=1 p=[0.953125,0.96875] th=[2.5525440310417076,2.6507188014663887] -> bit=1 (S2 split_p ok2=0 cph2=0)
+Step path=7 depth=2 p=[0.9609375,0.96875] th=[2.5525440310417076,2.6507188014663887] -> bit=0 (S2 split_p ok2=0 cph2=0)
+Step path=14 depth=3 p=[0.9609375,0.96484375] th=[2.5525440310417076,2.6507188014663887] -> bit=0 (S2 split_th ok2=0 cph2=0)
+Step path=28 depth=4 p=[0.9609375,0.96484375] th=[2.5525440310417076,2.6016314162540484] -> bit=0 (S2 split_p ok2=0 cph2=0)
+Step path=56 depth=5 p=[0.9609375,0.962890625] th=[2.5525440310417076,2.6016314162540484] -> bit=0 (S2 split_th ok2=0 cph2=0)
+
+=== AT FAILING BOX: root=1946 path=112 depth=6 ===
+  p  = [0.9609375, 0.962890625] (hex: 0x1.ecp-1, 0x1.edp-1)
+  th = [2.5525440310417076, 2.5770877236478782] (hex: 0x1.46b9c347764a5p+1, 0x1.49de02b1fedp+1)
+  wid_p = 0.0019531250000000004 wid_th = 0.024543692606170623
+  screen_fvdg        : OK -> 0.091175592152850121
+  point_fvdg_heur    : OK -> 0.15173233983458878
+  certify_fock_order0: OK -> ok2=1 lb2=0.14868158204287293 cph2=0.22705747231211185 N2=320
+  try_ord2           : 1
+  certify_fock_order2: THREW nonfinite intermediate
+
+=== Testing children of path=112 ===
+  split_p L S3: OK ok=1 lb=-3.4846864104631008e+126 rem=3.4846864104630984e+126 N=352
+  split_p R S3: OK ok=1 lb=-1.6086481784888834e+127 rem=1.6086481784888824e+127 N=352
+  split_th L S3: OK ok=1 lb=-1.7888492693338228e+120 rem=1.7888492693338217e+120 N=352
+  split_th R S3: OK ok=1 lb=-3.4720879324199014e+119 rem=3.4720879324198985e+119 N=352

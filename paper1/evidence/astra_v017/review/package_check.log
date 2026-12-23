@@ -1,0 +1,172 @@
+./EVIDENCE_MAP.md: OK
+./Horizon-Paper1-v017.pdf: OK
+./Horizon-Paper1-v017.tex: OK
+./README.md: OK
+./REVIEW_TASK.md: OK
+./data/crossover_limit_curve.csv: OK
+./data/crossover_profile_root1.csv: OK
+./data/homodyne_threshold_samples.csv: OK
+./data/phase_zeros_independent.csv: OK
+./data/setup_densities.csv: OK
+./data/tradeoff_curve.csv: OK
+./data/uniform_two_sided_scan.csv: OK
+./evidence/F7_SHA256SUMS: OK
+./evidence/F7c_dependencies.sha256: OK
+./evidence/F7c_proof_1.0.json: OK
+./evidence/F7d_AG_REPORT.md: OK
+./evidence/F7e_AG_REPORT.md: OK
+./evidence/F7e_phase_correction.md: OK
+./evidence/F8a_R2_1_README.md: OK
+./evidence/F8a_R2_ASSESSMENT.md: OK
+./evidence/F8a_R2_CHECKPOINTS.md: OK
+./evidence/F8a_R2_README.md: OK
+./evidence/F8a_R2_SESSION01_REPORT.md: OK
+./evidence/F8a_R2_preflight.md: OK
+./evidence/F8f_SHA256SUMS: OK
+./evidence/F8f_witness_result.json: OK
+./evidence/F8g_SHA256SUMS: OK
+./evidence/F8g_proof.md: OK
+./evidence/IR_replay_result.json: OK
+./evidence/R7_ANALYTIC_ZERO_PROOF.md: OK
+./evidence/SRC_A_recheck.log: OK
+./evidence/build_final.log: OK
+./evidence/order_check_both.log: OK
+./evidence/order_check_replay.log: OK
+./evidence/q_screen_leaves.json: OK
+./evidence/structural_checks.log: OK
+./evidence/v09_checksum_recheck.log: OK
+./figures/crossover.pdf: OK
+./figures/phase_zeros.pdf: OK
+./figures/setup.pdf: OK
+./figures/threshold.pdf: OK
+./figures/tradeoff.pdf: OK
+./frozen/sensitivity.py: OK
+./lean/README.md: OK
+./lean/ReviewV015.lean: OK
+./lean/verification_20261223/README.md: OK
+./lean/verification_20261223/ReviewV015.log: OK
+./lean/verification_20261223/ReviewV015_clean.lean: OK
+./lean/verified/ExistenceUnique.lean: OK
+./lean/verified/ExistenceUnique.log: OK
+./lean/verified/F6_verification.log: OK
+./lean/verified/F7dStage2.lean: OK
+./lean/verified/F7dStage2.log: OK
+./lean/verified/F7dStage3.lean: OK
+./lean/verified/F7dStage3.log: OK
+./lean/verified/F7dStage4.lean: OK
+./lean/verified/F7dStage4.log: OK
+./lean/verified/F7d_stage1.md: OK
+./lean/verified/F7d_stage2.md: OK
+./lean/verified/F7d_stage3_README.md: OK
+./lean/verified/HorizonCovariance.lean: OK
+./lean/verified/LEAN01.md: OK
+./lean/verified/Spectral.lean: OK
+./lean/verified/ThresholdUnique.lean: OK
+./lean/verified/ThresholdUnique.log: OK
+./lean/verified/lakefile.toml: OK
+./lean/verified/lean-toolchain: OK
+./lean/verified/lean_Report.md: OK
+./lean/verified/lean_Verification.md: OK
+./lean/verified/stage4_prerequisite.log: OK
+./plot_results.py: OK
+Standalone manuscript PDF and package copy identical.
+pdfTeX 3.141592653-2.6-1.40.26 (TeX Live 2025/dev/Debian)
+kpathsea version 6.4.0/dev
+
+kpathsea: Running mktexpk --mfmode / --bdpi 600 --mag 1+0/600 --dpi 600 ecrm0900
+mkdir: cannot create directory ‘././home/agent/.texlive2025’: Read-only file system
+mktexpk: Running mf-nowin -progname=mf \mode:=ljfour; mag:=1+0/600; nonstopmode; input ecrm0900
+This is METAFONT, Version 2.71828182 (TeX Live 2025/dev/Debian) (preloaded base=mf)
+
+(/usr/share/texlive/texmf-dist/fonts/source/jknappen/ec/ecrm0900.mf
+(/usr/share/texlive/texmf-dist/fonts/source/jknappen/ec/exbase.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/jknappen/ec/ecrm.mf
+(/usr/share/texlive/texmf-dist/fonts/source/jknappen/ec/exroman.mf
+ Ok (/usr/share/texlive/texmf-dist/fonts/source/jknappen/ec/exaccess.mf
+ Ok) (/usr/share/texlive/texmf-dist/fonts/source/jknappen/ec/expseudo.mf
+ Ok) (/usr/share/texlive/texmf-dist/fonts/source/jknappen/ec/exruwest.mf
+ Ok [192] [193] [194] [195] [196] [197] [198] [199] [200] [201] [202] [203]
+[204] [205] [206] [207] [208] [209] [210] [211] [212] [213] [214] [215]
+[216] [217] [218] [219] [220] [221] [222] [223])
+(/usr/share/texlive/texmf-dist/fonts/source/jknappen/ec/exrlwest.mf
+ Ok [224] [225] [226] [227] [228] [229] [230] [231] [232] [233] [234] [235]
+[236] [237] [238] [239] [240] [241] [242] [243] [244] [245] [246] [247]
+[248] [249] [250] [251] [252] [253] [254] [255])
+(/usr/share/texlive/texmf-dist/fonts/source/jknappen/ec/exrueast.mf
+ Ok [128] [129] [130] [131] [132] [133] [134] [135] [136] [137] [138] [139]
+[140] [141] [142] [143] [144] [145] [146] [147] [148] [149] [150] [151]
+[152] [153] [154] [155] [156] [157])
+(/usr/share/texlive/texmf-dist/fonts/source/jknappen/ec/exrleast.mf
+ Ok [158] [160] [161] [162] [163] [164] [165] [166] [167] [168] [169] [170]
+[171] [172] [173] [174] [175] [176] [177] [178] [179] [180] [181] [182]
+[183] [184] [185] [186] [187] [188])
+(/usr/share/texlive/texmf-dist/fonts/source/jknappen/ec/exbraces.mf
+ Ok [94] [126] [23] [40] [41] [60] [124] [62] [91] [93] [92] [123] [125]
+[95] [127] [32])
+(/usr/share/texlive/texmf-dist/fonts/source/jknappen/ec/expunct.mf
+ Ok [14] [15] [19] [20] [13] [18] [33] [39] [42] [43] [44] [46] [47] [58]
+[59] [61] [96] [189] [17] [45] [16] [21] [22])
+(/usr/share/texlive/texmf-dist/fonts/source/jknappen/ec/exaccent.mf
+ Ok [0] [1] [2] [3] [4] [5] [6] [7] [8] [9] [10] [11] [12])
+(/usr/share/texlive/texmf-dist/fonts/source/jknappen/ec/exsign.mf
+ Ok [24] [34] [35] [36] [37] [64] [191] [159])
+(/usr/share/texlive/texmf-dist/fonts/source/jknappen/ec/exrlig.mf
+ Ok [25] [26] [28] [27] [29] [30] [31])
+(/usr/share/texlive/texmf-dist/fonts/source/jknappen/ec/exromp.mf
+ Ok [38] [63] [190])
+(/usr/share/texlive/texmf-dist/fonts/source/jknappen/ec/exrulett.mf
+ Ok [65] [66] [67] [68] [69] [70] [71] [72] [73] [74] [75] [76] [77] [78]
+[79] [80] [81] [82] [83] [84] [85] [86] [87] [88] [89] [90])
+(/usr/share/texlive/texmf-dist/fonts/source/jknappen/ec/exrllett.mf
+ Ok [97] [98] [99] [100] [101] [102] [103] [104] [105] [106] [107] [108]
+[109] [110] [111] [112] [113] [114] [115] [116] [117] [118] [119] [120]
+[121] [122])
+(/usr/share/texlive/texmf-dist/fonts/source/jknappen/ec/exrdigit.mf
+ Ok [48] [49] [50] [51] [52] [53] [54] [55] [56] [57])
+(/usr/share/texlive/texmf-dist/fonts/source/jknappen/ec/exrligtb.mf
+ Ok) ) ) )
+(some charht values had to be adjusted by as much as 0.07498pt)
+Font metrics written on ecrm0900.tfm.
+Output written on ecrm0900.600gf (256 characters, 46448 bytes).
+Transcript written on ecrm0900.log.
+mktexpk: /tmp/texfonts/pk/ljfour/jknappen/ec/ecrm0900.600pk: successfully generated.
+Class revtex4-2 Warning: No Society specified, using default society aps.
+Package nameref Warning: The definition of \label has changed! 
+Package epstopdf Warning: Shell escape feature is not enabled.
+LaTeX Warning: A float is stuck (cannot be placed); try class option [floatfix]
+Output written on Horizon-Paper1-v017.pdf (15 pages, 484247 bytes).
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Matplotlib is building the font cache; this may take a moment.
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+PASS: band, all three certified optimum markers and all archived limiting-law samples.
+versions: 2.3.5 2.2.3 3.10.8
+setup_densities 400 rows, max abs difference 0.0
+tradeoff_curve 339 rows, max abs difference 0.0
+crossover_limit_curve 501 rows, max abs difference 0.0

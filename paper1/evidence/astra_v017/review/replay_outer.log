@@ -1,0 +1,122 @@
+Horizon_F7c.zip: OK
+v012.zip: OK
+qh_slab_inputs_r2.bits: OK
+69 ../f7c.checks
+F8f_interpolation.md: OK
+check_corners.py: OK
+check_remainder.py: OK
+check_witness.py: OK
+./IR_summary.json: OK
+./IR_topology.gz: OK
+./q_screen.py: OK
+./replay_strip.py: OK
+./scalar_fidelity.py: OK
+./strip_screen.py: OK
+1.17.0 0.9.0 2.3.5
+CERTIFIED [5.82076609134674e-11 +/- 7.23e-27] 0.000244140625000000 leaves 44 P_H >= [0.24063956439696826614 +/- 2.21e-21]
+CERTIFIED 3.25000000000000 16.0000000000000 leaves 40 P_H >= [0.22813994253425666170 +/- 3.37e-21]
+target [0.22508000000000000000000000000000000000000000000000000000000000000 +/- 1.15e-67] mu cutoff [0.46428387967535934246070934191940012382737078485792161369767176934 +/- 6.63e-66] counts {'evaluations': 119, 'leaves': 84, 'splits': 35} wall 47.276348447999965
+Screen identical
+{
+  "strip": "IR",
+  "verified_opcodes": 100000,
+  "counts": {
+    "split": 50001,
+    "certified": 49999,
+    "relative": 580,
+    "fidelity": 49419
+  },
+  "complete_roots": [
+    [
+      [
+        "1/4096",
+        "3/8192"
+      ],
+      [
+        "0",
+        "1"
+      ],
+      [
+        "0",
+        "1"
+      ]
+    ],
+    [
+      [
+        "3/8192",
+        "1/2048"
+      ],
+      [
+        "0",
+        "1"
+      ],
+      [
+        "0",
+        "1"
+      ]
+    ],
+    [
+      [
+        "1/2048",
+        "3/4096"
+      ],
+      [
+        "0",
+        "1"
+      ],
+      [
+        "0",
+        "1"
+      ]
+    ]
+  ],
+  "complete_roots_lower": [
+    "[0.22508965817183771209143399697811614 +/- 3.12e-36]",
+    "[0.22508226667832156871831178030535162 +/- 3.37e-36]",
+    "[0.22508007435160029298584554069358104 +/- 1.75e-36]"
+  ],
+  "pending_cells": 6,
+  "unstarted_roots": 4,
+  "min_visited_lower": "[0.22508007435160029298584554069358104 +/- 1.75e-36]",
+  "topology_sha256": "42c09fb083e51c4d605eb29e3731f09dd2bb2aef9bda651ca9431a3ca9790fa7",
+  "raw_journal_sha256": null,
+  "seconds": 82.80160438400003
+}
+{
+  "q": "0.09076152376839089",
+  "p": "0.9612036241628117",
+  "theta": "2.2231869294090307",
+  "N": 320,
+  "P_H_upper": "[0.22507159180236305942 +/- 4.21e-21]",
+  "nuclear_lowers": [
+    "[0.61213874854696163402 +/- 1.91e-22]",
+    "[0.48757488424358612828 +/- 3.36e-21]"
+  ],
+  "gram_errors": [
+    "[3.1438590193141578467e-13 +/- 9.33e-34]",
+    "[2.0301617456707204936e-13 +/- 4.62e-33]"
+  ],
+  "certified": true
+}
+PASS: certified witness only, seconds 67.952
+
+220-bit Arb rigorous integrals at q = 1134519/12500000 (computed in 24.45s, NO grid.bin):
+  I_A  = [0.0218189952230430115 +/- 4.20e-20]
+  I_B  = [0.9796782596439622855 +/- 7.66e-20]
+  U_A  = [0.003075110494879396797668 +/- 1.63e-25]
+  U_B  = [0.004069198496742578873700 +/- 2.42e-25]
+  Re C = [0.003211243370825019152 +/- 4.57e-22]
+  Im C = [-0.004169810339085780905 +/- 6.06e-22]
+Minimax-basis covariance enclosures:
+  S' = [[[17.5293313001 +/- 4.20e-11], [1e-16 +/- 3.88e-17]], [[1e-16 +/- 3.88e-17], [9.94361809649 +/- 3.24e-12]]]
+  E' = [[[1.42184338048 +/- 3.89e-12], [7e-16 +/- 8.89e-17]], [[7e-16 +/- 8.89e-17], [17.5293313001 +/- 4.19e-11]]]
+Built 220-bit Arb Fock blocks (N=320, 2 x 160x160) in 5.62s.
+  Block even (160x160): ||W^2-I||_F <= [8.78673e-13 +/- 4.36e-19], Tr(W D)/||W||_inf = [0.612138745145863 +/- 9.41e-16]
+  Block odd  (160x160): ||W^2-I||_F <= [4.70219e-13 +/- 1.69e-20], Tr(W D)/||W||_inf = [0.487574887644592 +/- 6.03e-16]
+
+Dual trace-norm certification finished in 8.17s:
+  ||rho_E - rho_S||_1 >= [1.09971363279046 +/- 5.69e-15]
+  P_H(q_w, p_w, th_w) <= [0.225071591802386 +/- 4.21e-16]
+  Strictly < 0.225072 ?  True
+  Reference P_hom at witness = 0.230265743664
+Saved certified witness to /workspace/scratch/ext/rerun_aux/witness_certificate.json

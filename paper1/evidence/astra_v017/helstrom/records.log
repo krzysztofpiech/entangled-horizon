@@ -1,0 +1,10 @@
+IR 44 contiguous leaves, reported upper m implies P strictly above .24063956439696
+UV 40 contiguous leaves, reported upper m implies P strictly above .22813994253425
+Three IR strip summaries cover claimed range and clear the threshold. No topology in these JSON files.
+First witness upper from reported nuclear norm lower bounds exactly 900286367209452237703551/4000000000000000000000000
+Q_h strictly contains printed interval and bracket balls.
+Exact binary64 threshold 0.2250800000000000300470759384552366100251674652099609375
+Strictly above threshold in binary64 implies strictly above decimal target.
+Exact threshold minus target 3383/112589990684262400000
+Conditional strict gap exceeds 8408197613/1000000000000000 = 8.408197613e-06
+Approximate initial rectangle of fixed-q numerical candidate 1942

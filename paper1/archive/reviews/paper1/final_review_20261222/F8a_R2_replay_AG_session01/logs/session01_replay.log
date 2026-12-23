@@ -1,0 +1,3893 @@
+=== F8a R2 Session 01 START: 2026-12-23T02:01:51+00:00 | JOBS=8 | BUDGET=4h ===
+CHECKED run=92b59a250817a1350d5948f241ca5e7c3ed9f9b70e427deb4c6d3cc88667ba9b roots=0/2048 leaves=0 stages=(0, 0, 0) min_lb=-
+WORK root=0
+WORK root=1
+WORK root=2
+WORK root=3
+WORK root=4
+WORK root=5
+WORK root=6
+WORK root=7
+SAVED root=0 roots=1/2048 leaves=1 root_min=0.39908255778346458
+SAVED root=1 roots=2/2048 leaves=1 root_min=0.39908255778346458
+SAVED root=3 roots=3/2048 leaves=1 root_min=0.39908255778346458
+WORK root=8
+WORK root=9
+WORK root=10
+SAVED root=2 roots=4/2048 leaves=1 root_min=0.39908255778346458
+SAVED root=4 roots=5/2048 leaves=1 root_min=0.39908255778346458
+SAVED root=5 roots=6/2048 leaves=1 root_min=0.39908255778346458
+SAVED root=6 roots=7/2048 leaves=1 root_min=0.39908255778346458
+SAVED root=7 roots=8/2048 leaves=1 root_min=0.39908255778346458
+WORK root=11
+WORK root=12
+WORK root=13
+WORK root=14
+WORK root=15
+SAVED root=8 roots=9/2048 leaves=1 root_min=0.39908255778346458
+SAVED root=9 roots=10/2048 leaves=1 root_min=0.39908255778346458
+SAVED root=10 roots=11/2048 leaves=1 root_min=0.39908255778346458
+SAVED root=11 roots=12/2048 leaves=1 root_min=0.39908255778346458
+SAVED root=12 roots=13/2048 leaves=1 root_min=0.39908255778346458
+WORK root=16
+WORK root=17
+WORK root=18
+WORK root=19
+WORK root=20
+SAVED root=13 roots=14/2048 leaves=1 root_min=0.39908255778346458
+SAVED root=14 roots=15/2048 leaves=1 root_min=0.39908255778346458
+SAVED root=15 roots=16/2048 leaves=1 root_min=0.39908255778346458
+SAVED root=16 roots=17/2048 leaves=1 root_min=0.39908255778346458
+SAVED root=17 roots=18/2048 leaves=1 root_min=0.39908255778346458
+WORK root=21
+WORK root=22
+WORK root=23
+WORK root=24
+WORK root=25
+SAVED root=18 roots=19/2048 leaves=1 root_min=0.39908255778346458
+SAVED root=19 roots=20/2048 leaves=1 root_min=0.39908255778346458
+SAVED root=20 roots=21/2048 leaves=1 root_min=0.39908255778346458
+SAVED root=21 roots=22/2048 leaves=1 root_min=0.39908255778346458
+SAVED root=22 roots=23/2048 leaves=1 root_min=0.39908255778346458
+SAVED root=23 roots=24/2048 leaves=1 root_min=0.39908255778346458
+SAVED root=24 roots=25/2048 leaves=1 root_min=0.39908255778346458
+WORK root=26
+WORK root=27
+WORK root=28
+WORK root=29
+WORK root=30
+WORK root=31
+WORK root=32
+SAVED root=25 roots=26/2048 leaves=1 root_min=0.39908255778346458
+SAVED root=26 roots=27/2048 leaves=1 root_min=0.39908255778346458
+SAVED root=27 roots=28/2048 leaves=1 root_min=0.39908255778346458
+SAVED root=28 roots=29/2048 leaves=1 root_min=0.39908255778346458
+WORK root=33
+WORK root=34
+WORK root=35
+WORK root=36
+SAVED root=29 roots=30/2048 leaves=1 root_min=0.39908255778346458
+SAVED root=30 roots=31/2048 leaves=1 root_min=0.39908255778346458
+SAVED root=31 roots=32/2048 leaves=1 root_min=0.39908255778346458
+SAVED root=32 roots=33/2048 leaves=1 root_min=0.39908255778346458
+SAVED root=33 roots=34/2048 leaves=1 root_min=0.39908255778346458
+SAVED root=34 roots=35/2048 leaves=1 root_min=0.39908255778346458
+SAVED root=35 roots=36/2048 leaves=1 root_min=0.39908255778346458
+WORK root=37
+WORK root=38
+WORK root=39
+WORK root=40
+WORK root=41
+WORK root=42
+WORK root=43
+SAVED root=36 roots=37/2048 leaves=1 root_min=0.39908255778346458
+SAVED root=37 roots=38/2048 leaves=1 root_min=0.39908255778346458
+SAVED root=38 roots=39/2048 leaves=1 root_min=0.39908255778346458
+SAVED root=39 roots=40/2048 leaves=1 root_min=0.39908255778346458
+SAVED root=40 roots=41/2048 leaves=1 root_min=0.39908255778346458
+SAVED root=41 roots=42/2048 leaves=1 root_min=0.39908255778346458
+SAVED root=42 roots=43/2048 leaves=1 root_min=0.39908255778346458
+WORK root=44
+WORK root=45
+WORK root=46
+WORK root=47
+WORK root=48
+WORK root=49
+WORK root=50
+SAVED root=43 roots=44/2048 leaves=1 root_min=0.39908255778346458
+SAVED root=44 roots=45/2048 leaves=1 root_min=0.39908255778346458
+SAVED root=45 roots=46/2048 leaves=1 root_min=0.39908255778346458
+SAVED root=46 roots=47/2048 leaves=1 root_min=0.39908255778346458
+SAVED root=47 roots=48/2048 leaves=1 root_min=0.39908255778346458
+SAVED root=48 roots=49/2048 leaves=1 root_min=0.39908255778346458
+SAVED root=49 roots=50/2048 leaves=1 root_min=0.39908255778346458
+WORK root=51
+WORK root=52
+WORK root=53
+WORK root=54
+WORK root=55
+WORK root=56
+WORK root=57
+SAVED root=50 roots=51/2048 leaves=1 root_min=0.39908255778346458
+SAVED root=51 roots=52/2048 leaves=1 root_min=0.39908255778346458
+SAVED root=52 roots=53/2048 leaves=1 root_min=0.39908255778346458
+SAVED root=53 roots=54/2048 leaves=1 root_min=0.39908255778346458
+SAVED root=54 roots=55/2048 leaves=1 root_min=0.39908255778346458
+SAVED root=55 roots=56/2048 leaves=1 root_min=0.39908255778346458
+WORK root=58
+WORK root=59
+WORK root=60
+WORK root=61
+WORK root=62
+WORK root=63
+SAVED root=56 roots=57/2048 leaves=1 root_min=0.39908255778346458
+SAVED root=57 roots=58/2048 leaves=1 root_min=0.39908255778346458
+SAVED root=58 roots=59/2048 leaves=1 root_min=0.39908255778346458
+SAVED root=59 roots=60/2048 leaves=1 root_min=0.39908255778346458
+SAVED root=60 roots=61/2048 leaves=1 root_min=0.39908255778346458
+SAVED root=61 roots=62/2048 leaves=1 root_min=0.39908255778346458
+WORK root=64
+WORK root=65
+WORK root=66
+WORK root=67
+WORK root=68
+WORK root=69
+SAVED root=62 roots=63/2048 leaves=1 root_min=0.39908255778346458
+SAVED root=63 roots=64/2048 leaves=1 root_min=0.39908255778346458
+SAVED root=64 roots=65/2048 leaves=1 root_min=0.3763589385611531
+SAVED root=65 roots=66/2048 leaves=1 root_min=0.3763589385611531
+WORK root=70
+WORK root=71
+WORK root=72
+WORK root=73
+SAVED root=66 roots=67/2048 leaves=1 root_min=0.3763589385611531
+SAVED root=67 roots=68/2048 leaves=1 root_min=0.3763589385611531
+SAVED root=68 roots=69/2048 leaves=1 root_min=0.3763589385611531
+SAVED root=69 roots=70/2048 leaves=1 root_min=0.3763589385611531
+SAVED root=70 roots=71/2048 leaves=1 root_min=0.3763589385611531
+SAVED root=71 roots=72/2048 leaves=1 root_min=0.3763589385611531
+WORK root=74
+WORK root=75
+WORK root=76
+WORK root=77
+WORK root=78
+WORK root=79
+SAVED root=72 roots=73/2048 leaves=1 root_min=0.3763589385611531
+SAVED root=73 roots=74/2048 leaves=1 root_min=0.3763589385611531
+SAVED root=74 roots=75/2048 leaves=1 root_min=0.3763589385611531
+SAVED root=75 roots=76/2048 leaves=1 root_min=0.3763589385611531
+SAVED root=76 roots=77/2048 leaves=1 root_min=0.3763589385611531
+SAVED root=77 roots=78/2048 leaves=1 root_min=0.3763589385611531
+WORK root=80
+WORK root=81
+WORK root=82
+WORK root=83
+WORK root=84
+WORK root=85
+SAVED root=78 roots=79/2048 leaves=1 root_min=0.3763589385611531
+SAVED root=79 roots=80/2048 leaves=1 root_min=0.3763589385611531
+SAVED root=80 roots=81/2048 leaves=1 root_min=0.3763589385611531
+SAVED root=81 roots=82/2048 leaves=1 root_min=0.3763589385611531
+SAVED root=82 roots=83/2048 leaves=1 root_min=0.3763589385611531
+SAVED root=83 roots=84/2048 leaves=1 root_min=0.3763589385611531
+WORK root=86
+WORK root=87
+WORK root=88
+WORK root=89
+WORK root=90
+WORK root=91
+SAVED root=84 roots=85/2048 leaves=1 root_min=0.3763589385611531
+SAVED root=85 roots=86/2048 leaves=1 root_min=0.3763589385611531
+SAVED root=86 roots=87/2048 leaves=1 root_min=0.3763589385611531
+SAVED root=87 roots=88/2048 leaves=1 root_min=0.3763589385611531
+SAVED root=88 roots=89/2048 leaves=1 root_min=0.3763589385611531
+WORK root=92
+WORK root=93
+WORK root=94
+WORK root=95
+WORK root=96
+SAVED root=89 roots=90/2048 leaves=1 root_min=0.3763589385611531
+SAVED root=90 roots=91/2048 leaves=1 root_min=0.3763589385611531
+SAVED root=91 roots=92/2048 leaves=1 root_min=0.3763589385611531
+SAVED root=92 roots=93/2048 leaves=1 root_min=0.3763589385611531
+SAVED root=93 roots=94/2048 leaves=1 root_min=0.3763589385611531
+SAVED root=94 roots=95/2048 leaves=1 root_min=0.3763589385611531
+SAVED root=95 roots=96/2048 leaves=1 root_min=0.3763589385611531
+WORK root=97
+WORK root=98
+WORK root=99
+WORK root=100
+WORK root=101
+WORK root=102
+WORK root=103
+SAVED root=96 roots=97/2048 leaves=1 root_min=0.3763589385611531
+SAVED root=97 roots=98/2048 leaves=1 root_min=0.3763589385611531
+SAVED root=98 roots=99/2048 leaves=1 root_min=0.3763589385611531
+SAVED root=99 roots=100/2048 leaves=1 root_min=0.3763589385611531
+SAVED root=100 roots=101/2048 leaves=1 root_min=0.3763589385611531
+WORK root=104
+WORK root=105
+WORK root=106
+WORK root=107
+WORK root=108
+SAVED root=101 roots=102/2048 leaves=1 root_min=0.3763589385611531
+SAVED root=102 roots=103/2048 leaves=1 root_min=0.3763589385611531
+SAVED root=103 roots=104/2048 leaves=1 root_min=0.3763589385611531
+SAVED root=104 roots=105/2048 leaves=1 root_min=0.3763589385611531
+SAVED root=105 roots=106/2048 leaves=1 root_min=0.3763589385611531
+SAVED root=106 roots=107/2048 leaves=1 root_min=0.3763589385611531
+WORK root=109
+WORK root=110
+WORK root=111
+WORK root=112
+WORK root=113
+WORK root=114
+SAVED root=107 roots=108/2048 leaves=1 root_min=0.3763589385611531
+SAVED root=108 roots=109/2048 leaves=1 root_min=0.3763589385611531
+SAVED root=109 roots=110/2048 leaves=1 root_min=0.3763589385611531
+SAVED root=110 roots=111/2048 leaves=1 root_min=0.3763589385611531
+SAVED root=111 roots=112/2048 leaves=1 root_min=0.3763589385611531
+SAVED root=112 roots=113/2048 leaves=1 root_min=0.3763589385611531
+WORK root=115
+WORK root=116
+WORK root=117
+WORK root=118
+WORK root=119
+WORK root=120
+SAVED root=113 roots=114/2048 leaves=1 root_min=0.3763589385611531
+SAVED root=114 roots=115/2048 leaves=1 root_min=0.3763589385611531
+SAVED root=115 roots=116/2048 leaves=1 root_min=0.3763589385611531
+SAVED root=116 roots=117/2048 leaves=1 root_min=0.3763589385611531
+SAVED root=117 roots=118/2048 leaves=1 root_min=0.3763589385611531
+SAVED root=118 roots=119/2048 leaves=1 root_min=0.3763589385611531
+WORK root=121
+WORK root=122
+WORK root=123
+WORK root=124
+WORK root=125
+WORK root=126
+SAVED root=119 roots=120/2048 leaves=1 root_min=0.3763589385611531
+SAVED root=120 roots=121/2048 leaves=1 root_min=0.3763589385611531
+SAVED root=121 roots=122/2048 leaves=1 root_min=0.3763589385611531
+SAVED root=122 roots=123/2048 leaves=1 root_min=0.3763589385611531
+WORK root=127
+WORK root=128
+WORK root=129
+WORK root=130
+SAVED root=123 roots=124/2048 leaves=1 root_min=0.3763589385611531
+SAVED root=124 roots=125/2048 leaves=1 root_min=0.3763589385611531
+SAVED root=125 roots=126/2048 leaves=1 root_min=0.3763589385611531
+SAVED root=126 roots=127/2048 leaves=1 root_min=0.3763589385611531
+SAVED root=127 roots=128/2048 leaves=1 root_min=0.3763589385611531
+WORK root=131
+WORK root=132
+WORK root=133
+WORK root=134
+WORK root=135
+SAVED root=128 roots=129/2048 leaves=1 root_min=0.35966708747635245
+SAVED root=129 roots=130/2048 leaves=1 root_min=0.35966708747635245
+SAVED root=130 roots=131/2048 leaves=1 root_min=0.35966708747635245
+SAVED root=131 roots=132/2048 leaves=1 root_min=0.35966708747635245
+SAVED root=132 roots=133/2048 leaves=1 root_min=0.35966708747635245
+SAVED root=133 roots=134/2048 leaves=1 root_min=0.35966708747635245
+WORK root=136
+WORK root=137
+WORK root=138
+WORK root=139
+WORK root=140
+WORK root=141
+SAVED root=134 roots=135/2048 leaves=1 root_min=0.35966708747635245
+SAVED root=135 roots=136/2048 leaves=1 root_min=0.35966708747635245
+SAVED root=136 roots=137/2048 leaves=1 root_min=0.35966708747635245
+SAVED root=137 roots=138/2048 leaves=1 root_min=0.35966708747635245
+SAVED root=139 roots=139/2048 leaves=1 root_min=0.35966708747635245
+WORK root=142
+WORK root=143
+WORK root=144
+WORK root=145
+WORK root=146
+SAVED root=138 roots=140/2048 leaves=1 root_min=0.35966708747635245
+SAVED root=140 roots=141/2048 leaves=1 root_min=0.35966708747635245
+SAVED root=141 roots=142/2048 leaves=1 root_min=0.35966708747635245
+SAVED root=142 roots=143/2048 leaves=1 root_min=0.35966708747635245
+SAVED root=143 roots=144/2048 leaves=1 root_min=0.35966708747635245
+SAVED root=144 roots=145/2048 leaves=1 root_min=0.35966708747635245
+WORK root=147
+WORK root=148
+WORK root=149
+WORK root=150
+WORK root=151
+WORK root=152
+SAVED root=145 roots=146/2048 leaves=1 root_min=0.35966708747635245
+SAVED root=146 roots=147/2048 leaves=1 root_min=0.35966708747635245
+SAVED root=147 roots=148/2048 leaves=1 root_min=0.35966708747635245
+SAVED root=148 roots=149/2048 leaves=1 root_min=0.35966708747635245
+SAVED root=149 roots=150/2048 leaves=1 root_min=0.35966708747635245
+WORK root=153
+WORK root=154
+WORK root=155
+WORK root=156
+WORK root=157
+SAVED root=150 roots=151/2048 leaves=1 root_min=0.35966708747635245
+SAVED root=151 roots=152/2048 leaves=1 root_min=0.35966708747635245
+SAVED root=152 roots=153/2048 leaves=1 root_min=0.35966708747635245
+SAVED root=153 roots=154/2048 leaves=1 root_min=0.35966708747635245
+SAVED root=154 roots=155/2048 leaves=1 root_min=0.35966708747635245
+WORK root=158
+WORK root=159
+WORK root=160
+WORK root=161
+WORK root=162
+SAVED root=155 roots=156/2048 leaves=1 root_min=0.35966708747635245
+SAVED root=156 roots=157/2048 leaves=1 root_min=0.35966708747635245
+SAVED root=157 roots=158/2048 leaves=1 root_min=0.35966708747635245
+SAVED root=158 roots=159/2048 leaves=1 root_min=0.35966708747635245
+SAVED root=159 roots=160/2048 leaves=1 root_min=0.35966708747635245
+SAVED root=160 roots=161/2048 leaves=1 root_min=0.35966708747635245
+WORK root=163
+WORK root=164
+WORK root=165
+WORK root=166
+WORK root=167
+WORK root=168
+SAVED root=161 roots=162/2048 leaves=1 root_min=0.35966708747635245
+SAVED root=162 roots=163/2048 leaves=1 root_min=0.35966708747635245
+SAVED root=163 roots=164/2048 leaves=1 root_min=0.35966708747635245
+SAVED root=164 roots=165/2048 leaves=1 root_min=0.35966708747635245
+SAVED root=165 roots=166/2048 leaves=1 root_min=0.35966708747635245
+WORK root=169
+WORK root=170
+WORK root=171
+WORK root=172
+WORK root=173
+SAVED root=166 roots=167/2048 leaves=1 root_min=0.35966708747635245
+SAVED root=167 roots=168/2048 leaves=1 root_min=0.35966708747635245
+SAVED root=168 roots=169/2048 leaves=1 root_min=0.35966708747635245
+SAVED root=169 roots=170/2048 leaves=1 root_min=0.35966708747635245
+SAVED root=170 roots=171/2048 leaves=1 root_min=0.35966708747635245
+SAVED root=171 roots=172/2048 leaves=1 root_min=0.35966708747635245
+WORK root=174
+WORK root=175
+WORK root=176
+WORK root=177
+WORK root=178
+WORK root=179
+SAVED root=172 roots=173/2048 leaves=1 root_min=0.35966708747635245
+SAVED root=173 roots=174/2048 leaves=1 root_min=0.35966708747635245
+SAVED root=174 roots=175/2048 leaves=1 root_min=0.35966708747635245
+SAVED root=175 roots=176/2048 leaves=1 root_min=0.35966708747635245
+WORK root=180
+WORK root=181
+WORK root=182
+WORK root=183
+SAVED root=176 roots=177/2048 leaves=1 root_min=0.35966708747635245
+SAVED root=177 roots=178/2048 leaves=1 root_min=0.35966708747635245
+SAVED root=178 roots=179/2048 leaves=1 root_min=0.35966708747635245
+SAVED root=179 roots=180/2048 leaves=1 root_min=0.35966708747635245
+WORK root=184
+WORK root=185
+WORK root=186
+WORK root=187
+SAVED root=180 roots=181/2048 leaves=1 root_min=0.35966708747635245
+SAVED root=181 roots=182/2048 leaves=1 root_min=0.35966708747635245
+SAVED root=182 roots=183/2048 leaves=1 root_min=0.35966708747635245
+SAVED root=183 roots=184/2048 leaves=1 root_min=0.35966708747635245
+SAVED root=184 roots=185/2048 leaves=1 root_min=0.35966708747635245
+SAVED root=185 roots=186/2048 leaves=1 root_min=0.35966708747635245
+WORK root=188
+WORK root=189
+WORK root=190
+WORK root=191
+WORK root=192
+WORK root=193
+SAVED root=186 roots=187/2048 leaves=1 root_min=0.35966708747635245
+SAVED root=187 roots=188/2048 leaves=1 root_min=0.35966708747635245
+SAVED root=188 roots=189/2048 leaves=1 root_min=0.35966708747635245
+SAVED root=189 roots=190/2048 leaves=1 root_min=0.35966708747635245
+SAVED root=190 roots=191/2048 leaves=1 root_min=0.35966708747635245
+SAVED root=191 roots=192/2048 leaves=1 root_min=0.35966708747635245
+WORK root=194
+WORK root=195
+WORK root=196
+WORK root=197
+WORK root=198
+WORK root=199
+SAVED root=192 roots=193/2048 leaves=1 root_min=0.35295234281706567
+SAVED root=193 roots=194/2048 leaves=1 root_min=0.35205775335312678
+SAVED root=194 roots=195/2048 leaves=1 root_min=0.35128300698438464
+SAVED root=195 roots=196/2048 leaves=1 root_min=0.35063802740145128
+SAVED root=196 roots=197/2048 leaves=1 root_min=0.35013171211874028
+SAVED root=197 roots=198/2048 leaves=1 root_min=0.34977172617908925
+WORK root=200
+WORK root=201
+WORK root=202
+WORK root=203
+WORK root=204
+WORK root=205
+SAVED root=198 roots=199/2048 leaves=1 root_min=0.34956431187487841
+SAVED root=199 roots=200/2048 leaves=1 root_min=0.3495141210708424
+SAVED root=200 roots=201/2048 leaves=1 root_min=0.34955962396715556
+SAVED root=201 roots=202/2048 leaves=1 root_min=0.3497033709515931
+SAVED root=202 roots=203/2048 leaves=1 root_min=0.35001329311091128
+SAVED root=203 roots=204/2048 leaves=1 root_min=0.35048731597764748
+WORK root=206
+WORK root=207
+WORK root=208
+WORK root=209
+WORK root=210
+WORK root=211
+SAVED root=204 roots=205/2048 leaves=1 root_min=0.35112135101752084
+SAVED root=205 roots=206/2048 leaves=1 root_min=0.3519170773231915
+SAVED root=206 roots=207/2048 leaves=1 root_min=0.35246270120884549
+SAVED root=207 roots=208/2048 leaves=1 root_min=0.35256158694593542
+SAVED root=208 roots=209/2048 leaves=1 root_min=0.35232030220680233
+SAVED root=209 roots=210/2048 leaves=1 root_min=0.35192665447861804
+WORK root=212
+WORK root=213
+WORK root=214
+WORK root=215
+WORK root=216
+WORK root=217
+SAVED root=210 roots=211/2048 leaves=1 root_min=0.35134378896578689
+SAVED root=211 roots=212/2048 leaves=1 root_min=0.35047206336114889
+SAVED root=212 roots=213/2048 leaves=1 root_min=0.34966434483273745
+SAVED root=213 roots=214/2048 leaves=1 root_min=0.34903213164391877
+SAVED root=214 roots=215/2048 leaves=1 root_min=0.34857847473667225
+SAVED root=215 roots=216/2048 leaves=1 root_min=0.34830405517235463
+SAVED root=216 roots=217/2048 leaves=1 root_min=0.34814323916907619
+WORK root=218
+WORK root=219
+WORK root=220
+WORK root=221
+WORK root=222
+WORK root=223
+WORK root=224
+SAVED root=217 roots=218/2048 leaves=1 root_min=0.34809538501585158
+SAVED root=218 roots=219/2048 leaves=1 root_min=0.34822356401325094
+SAVED root=219 roots=220/2048 leaves=1 root_min=0.34852161482219635
+SAVED root=220 roots=221/2048 leaves=1 root_min=0.34898513213139104
+SAVED root=221 roots=222/2048 leaves=1 root_min=0.34961058896883446
+SAVED root=222 roots=223/2048 leaves=1 root_min=0.35039043169692474
+WORK root=225
+WORK root=226
+WORK root=227
+WORK root=228
+WORK root=229
+WORK root=230
+SAVED root=223 roots=224/2048 leaves=1 root_min=0.35131426941714577
+SAVED root=224 roots=225/2048 leaves=1 root_min=0.35151746803896633
+SAVED root=225 roots=226/2048 leaves=1 root_min=0.35094538435435529
+SAVED root=226 roots=227/2048 leaves=1 root_min=0.35044582648582628
+SAVED root=227 roots=228/2048 leaves=1 root_min=0.35006583432945337
+SAVED root=228 roots=229/2048 leaves=1 root_min=0.34983069681284684
+SAVED root=229 roots=230/2048 leaves=1 root_min=0.34974405558940835
+WORK root=231
+WORK root=232
+WORK root=233
+WORK root=234
+WORK root=235
+WORK root=236
+WORK root=237
+SAVED root=230 roots=231/2048 leaves=1 root_min=0.34980761329434162
+SAVED root=231 roots=232/2048 leaves=1 root_min=0.35002163939378189
+SAVED root=232 roots=233/2048 leaves=1 root_min=0.35032127448992267
+SAVED root=233 roots=234/2048 leaves=1 root_min=0.35070538177530031
+SAVED root=234 roots=235/2048 leaves=1 root_min=0.35123775495833653
+WORK root=238
+WORK root=239
+WORK root=240
+WORK root=241
+WORK root=242
+SAVED root=235 roots=236/2048 leaves=1 root_min=0.35191344045858891
+SAVED root=236 roots=237/2048 leaves=1 root_min=0.35272806527960449
+SAVED root=237 roots=238/2048 leaves=1 root_min=0.35368035254065067
+SAVED root=238 roots=239/2048 leaves=1 root_min=0.35437464801408769
+SAVED root=239 roots=240/2048 leaves=1 root_min=0.35460156107828622
+SAVED root=240 roots=241/2048 leaves=1 root_min=0.35450803560283822
+WORK root=243
+WORK root=244
+WORK root=245
+WORK root=246
+WORK root=247
+WORK root=248
+SAVED root=241 roots=242/2048 leaves=1 root_min=0.35429271531412626
+SAVED root=242 roots=243/2048 leaves=1 root_min=0.35387020418971321
+SAVED root=243 roots=244/2048 leaves=1 root_min=0.35314893536483838
+SAVED root=244 roots=245/2048 leaves=1 root_min=0.35246836756386601
+SAVED root=245 roots=246/2048 leaves=1 root_min=0.35193320776342141
+WORK root=249
+WORK root=250
+WORK root=251
+WORK root=252
+WORK root=253
+SAVED root=246 roots=247/2048 leaves=1 root_min=0.35154356623546568
+SAVED root=247 roots=248/2048 leaves=1 root_min=0.35129772060400621
+SAVED root=248 roots=249/2048 leaves=1 root_min=0.35112895640816127
+SAVED root=249 roots=250/2048 leaves=1 root_min=0.35103552076464151
+SAVED root=250 roots=251/2048 leaves=1 root_min=0.35107952072320592
+WORK root=254
+WORK root=255
+WORK root=256
+WORK root=257
+WORK root=258
+SAVED root=251 roots=252/2048 leaves=1 root_min=0.3512572401416062
+SAVED root=252 roots=253/2048 leaves=1 root_min=0.35156499633043448
+SAVED root=253 roots=254/2048 leaves=1 root_min=0.3520005350863108
+SAVED root=254 roots=255/2048 leaves=1 root_min=0.35254032018457326
+SAVED root=255 roots=256/2048 leaves=1 root_min=0.35313056271993737
+SAVED root=256 roots=257/2048 leaves=1 root_min=0.3513527486732404
+SAVED root=257 roots=258/2048 leaves=1 root_min=0.3502929697928141
+WORK root=259
+WORK root=260
+WORK root=261
+WORK root=262
+WORK root=263
+WORK root=264
+WORK root=265
+SAVED root=258 roots=259/2048 leaves=1 root_min=0.34934711063399404
+SAVED root=259 roots=260/2048 leaves=1 root_min=0.34852710168238704
+SAVED root=260 roots=261/2048 leaves=1 root_min=0.34784363661676726
+SAVED root=261 roots=262/2048 leaves=1 root_min=0.34730593978905278
+SAVED root=262 roots=263/2048 leaves=1 root_min=0.34692156017309517
+WORK root=266
+WORK root=267
+WORK root=268
+WORK root=269
+WORK root=270
+SAVED root=263 roots=264/2048 leaves=1 root_min=0.3466961986816971
+SAVED root=264 roots=265/2048 leaves=1 root_min=0.34654921136835726
+SAVED root=265 roots=266/2048 leaves=1 root_min=0.34648441023330268
+SAVED root=266 roots=267/2048 leaves=1 root_min=0.34659140289812429
+SAVED root=267 roots=268/2048 leaves=1 root_min=0.34686907539794382
+SAVED root=268 roots=269/2048 leaves=1 root_min=0.34731420189695511
+SAVED root=269 roots=270/2048 leaves=1 root_min=0.34793019291206762
+WORK root=271
+WORK root=272
+WORK root=273
+WORK root=274
+WORK root=275
+WORK root=276
+WORK root=277
+SAVED root=270 roots=271/2048 leaves=1 root_min=0.34837554222299688
+SAVED root=271 roots=272/2048 leaves=1 root_min=0.3484872369609272
+SAVED root=272 roots=273/2048 leaves=1 root_min=0.34824922590383089
+SAVED root=273 roots=274/2048 leaves=1 root_min=0.34781756908446354
+SAVED root=274 roots=275/2048 leaves=1 root_min=0.34726791504617005
+SAVED root=275 roots=276/2048 leaves=1 root_min=0.34651867185214025
+WORK root=278
+WORK root=279
+WORK root=280
+WORK root=281
+WORK root=282
+WORK root=283
+SAVED root=276 roots=277/2048 leaves=1 root_min=0.34586395965777383
+SAVED root=277 roots=278/2048 leaves=1 root_min=0.34539678236138194
+SAVED root=278 roots=279/2048 leaves=1 root_min=0.34511930697886584
+SAVED root=279 roots=280/2048 leaves=1 root_min=0.34503100678160059
+SAVED root=280 roots=281/2048 leaves=1 root_min=0.34504486383516486
+WORK root=284
+WORK root=285
+WORK root=286
+WORK root=287
+WORK root=288
+SAVED root=281 roots=282/2048 leaves=1 root_min=0.34515910362765756
+SAVED root=282 roots=283/2048 leaves=1 root_min=0.34545590053579028
+SAVED root=283 roots=284/2048 leaves=1 root_min=0.34592762699690605
+SAVED root=284 roots=285/2048 leaves=1 root_min=0.34656857861730705
+SAVED root=285 roots=286/2048 leaves=1 root_min=0.34737397625697497
+SAVED root=286 roots=287/2048 leaves=1 root_min=0.34833435259259615
+WORK root=289
+WORK root=290
+WORK root=291
+WORK root=292
+WORK root=293
+WORK root=294
+SAVED root=287 roots=288/2048 leaves=1 root_min=0.34943695445633233
+SAVED root=288 roots=289/2048 leaves=1 root_min=0.34968465565438289
+SAVED root=289 roots=290/2048 leaves=1 root_min=0.34898938067137947
+SAVED root=290 roots=291/2048 leaves=1 root_min=0.34834911472294205
+SAVED root=291 roots=292/2048 leaves=1 root_min=0.34782951116602634
+WORK root=295
+WORK root=296
+WORK root=297
+WORK root=298
+WORK root=299
+SAVED root=292 roots=293/2048 leaves=1 root_min=0.34745558652157738
+SAVED root=293 roots=294/2048 leaves=1 root_min=0.34723160365216627
+SAVED root=294 roots=295/2048 leaves=1 root_min=0.34716015730058092
+SAVED root=295 roots=296/2048 leaves=1 root_min=0.347242130473018
+SAVED root=296 roots=297/2048 leaves=1 root_min=0.34739338169307238
+SAVED root=297 roots=298/2048 leaves=1 root_min=0.34761360450345635
+SAVED root=298 roots=299/2048 leaves=1 root_min=0.34798751229328162
+WORK root=300
+WORK root=301
+WORK root=302
+WORK root=303
+WORK root=304
+WORK root=305
+WORK root=306
+SAVED root=299 roots=300/2048 leaves=1 root_min=0.34851059370359028
+SAVED root=300 roots=301/2048 leaves=1 root_min=0.34917895659358517
+SAVED root=301 roots=302/2048 leaves=1 root_min=0.34999250383368963
+SAVED root=302 roots=303/2048 leaves=1 root_min=0.35062360622138927
+WORK root=307
+WORK root=308
+WORK root=309
+WORK root=310
+SAVED root=303 roots=304/2048 leaves=1 root_min=0.35089783013468917
+SAVED root=304 roots=305/2048 leaves=1 root_min=0.35084169682040445
+SAVED root=305 roots=306/2048 leaves=1 root_min=0.35062078275450637
+SAVED root=306 roots=307/2048 leaves=1 root_min=0.35025994180928799
+SAVED root=307 roots=308/2048 leaves=1 root_min=0.34968339584062913
+SAVED root=308 roots=309/2048 leaves=1 root_min=0.34917231696211637
+WORK root=311
+WORK root=312
+WORK root=313
+WORK root=314
+WORK root=315
+WORK root=316
+SAVED root=309 roots=310/2048 leaves=1 root_min=0.34881308234076402
+SAVED root=310 roots=311/2048 leaves=1 root_min=0.3486047386118632
+SAVED root=311 roots=312/2048 leaves=1 root_min=0.34854424709382043
+SAVED root=312 roots=313/2048 leaves=1 root_min=0.3485437490684517
+SAVED root=313 roots=314/2048 leaves=1 root_min=0.34860038497312168
+WORK root=317
+WORK root=318
+WORK root=319
+WORK root=320
+WORK root=321
+SAVED root=314 roots=315/2048 leaves=1 root_min=0.34879522821682307
+SAVED root=315 roots=316/2048 leaves=1 root_min=0.34912346974127456
+SAVED root=316 roots=317/2048 leaves=1 root_min=0.34958038098615596
+SAVED root=317 roots=318/2048 leaves=1 root_min=0.35016285915454204
+SAVED root=318 roots=319/2048 leaves=1 root_min=0.35084996994004686
+SAVED root=319 roots=320/2048 leaves=1 root_min=0.35156673402371608
+WORK root=322
+WORK root=323
+WORK root=324
+WORK root=325
+WORK root=326
+WORK root=327
+SAVED root=320 roots=321/2048 leaves=1 root_min=0.34922898789303702
+SAVED root=321 roots=322/2048 leaves=1 root_min=0.34801919834527056
+SAVED root=322 roots=323/2048 leaves=1 root_min=0.34692067366758439
+SAVED root=323 roots=324/2048 leaves=1 root_min=0.34594721707365139
+SAVED root=324 roots=325/2048 leaves=1 root_min=0.34511116410892895
+WORK root=328
+WORK root=329
+WORK root=330
+WORK root=331
+WORK root=332
+SAVED root=325 roots=326/2048 leaves=1 root_min=0.34442312572391087
+SAVED root=326 roots=327/2048 leaves=1 root_min=0.34389176820391926
+SAVED root=327 roots=328/2048 leaves=1 root_min=0.34352363708167977
+SAVED root=328 roots=329/2048 leaves=1 root_min=0.34321819650782304
+SAVED root=329 roots=330/2048 leaves=1 root_min=0.34298033104440862
+SAVED root=330 roots=331/2048 leaves=1 root_min=0.34292168437572579
+WORK root=333
+WORK root=334
+WORK root=335
+WORK root=336
+WORK root=337
+WORK root=338
+SAVED root=331 roots=332/2048 leaves=1 root_min=0.34304191374401605
+SAVED root=332 roots=333/2048 leaves=1 root_min=0.34333841136564824
+SAVED root=333 roots=334/2048 leaves=1 root_min=0.34381603746018807
+SAVED root=334 roots=335/2048 leaves=1 root_min=0.34418585735181551
+SAVED root=335 roots=336/2048 leaves=1 root_min=0.34430980593577371
+SAVED root=336 roots=337/2048 leaves=1 root_min=0.34406789460741205
+SAVED root=337 roots=338/2048 leaves=1 root_min=0.34359258949442401
+WORK root=339
+WORK root=340
+WORK root=341
+WORK root=342
+WORK root=343
+WORK root=344
+WORK root=345
+SAVED root=338 roots=339/2048 leaves=1 root_min=0.34305622387089257
+SAVED root=339 roots=340/2048 leaves=1 root_min=0.34239111970058872
+SAVED root=340 roots=341/2048 leaves=1 root_min=0.3418477490227595
+SAVED root=341 roots=342/2048 leaves=1 root_min=0.34150541513752014
+SAVED root=342 roots=343/2048 leaves=1 root_min=0.34136566351510478
+WORK root=346
+WORK root=347
+WORK root=348
+WORK root=349
+WORK root=350
+SAVED root=343 roots=344/2048 leaves=1 root_min=0.34142700213773292
+SAVED root=344 roots=345/2048 leaves=1 root_min=0.34158071703608633
+SAVED root=345 roots=346/2048 leaves=1 root_min=0.34182409581116702
+SAVED root=346 roots=347/2048 leaves=1 root_min=0.34225915862696998
+SAVED root=347 roots=348/2048 leaves=1 root_min=0.34287701310639768
+SAVED root=348 roots=349/2048 leaves=1 root_min=0.34367084254770314
+WORK root=351
+WORK root=352
+WORK root=353
+WORK root=354
+WORK root=355
+WORK root=356
+SAVED root=349 roots=350/2048 leaves=1 root_min=0.34463475785530673
+SAVED root=350 roots=351/2048 leaves=1 root_min=0.34575751047583203
+SAVED root=351 roots=352/2048 leaves=1 root_min=0.34702410150370044
+SAVED root=353 roots=353/2048 leaves=1 root_min=0.34651471708597614
+WORK root=357
+WORK root=358
+WORK root=359
+WORK root=360
+SAVED root=352 roots=354/2048 leaves=1 root_min=0.34731788094597382
+SAVED root=354 roots=355/2048 leaves=1 root_min=0.3457545850232126
+SAVED root=355 roots=356/2048 leaves=1 root_min=0.34511964258370897
+SAVED root=356 roots=357/2048 leaves=1 root_min=0.3446337076937982
+WORK root=361
+WORK root=362
+WORK root=363
+WORK root=364
+SAVED root=357 roots=358/2048 leaves=1 root_min=0.34430204267490783
+SAVED root=358 roots=359/2048 leaves=1 root_min=0.34412793963913901
+SAVED root=359 roots=360/2048 leaves=1 root_min=0.34411268107895088
+SAVED root=360 roots=361/2048 leaves=1 root_min=0.34415208084770776
+SAVED root=361 roots=362/2048 leaves=1 root_min=0.34424644943105098
+WORK root=365
+WORK root=366
+WORK root=367
+WORK root=368
+WORK root=369
+SAVED root=362 roots=363/2048 leaves=1 root_min=0.34450171985760702
+SAVED root=363 roots=364/2048 leaves=1 root_min=0.34491357935859729
+SAVED root=364 roots=365/2048 leaves=1 root_min=0.34547837118343894
+SAVED root=365 roots=366/2048 leaves=1 root_min=0.34619685973937409
+SAVED root=366 roots=367/2048 leaves=1 root_min=0.34679206830332565
+SAVED root=367 roots=368/2048 leaves=1 root_min=0.34711506331688846
+WORK root=370
+WORK root=371
+WORK root=372
+WORK root=373
+WORK root=374
+WORK root=375
+SAVED root=368 roots=369/2048 leaves=1 root_min=0.34709051320599371
+SAVED root=369 roots=370/2048 leaves=1 root_min=0.34685927613515188
+SAVED root=370 roots=371/2048 leaves=1 root_min=0.34654033339574919
+SAVED root=371 roots=372/2048 leaves=1 root_min=0.34607023829861083
+SAVED root=372 roots=373/2048 leaves=1 root_min=0.34568688271381137
+SAVED root=373 roots=374/2048 leaves=1 root_min=0.34546300846579536
+WORK root=376
+WORK root=377
+WORK root=378
+WORK root=379
+WORK root=380
+WORK root=381
+SAVED root=374 roots=375/2048 leaves=1 root_min=0.3453968746429481
+SAVED root=375 roots=376/2048 leaves=1 root_min=0.34548438572161566
+SAVED root=376 roots=377/2048 leaves=1 root_min=0.34561624255534046
+SAVED root=377 roots=378/2048 leaves=1 root_min=0.34578869756186875
+SAVED root=378 roots=379/2048 leaves=1 root_min=0.3461025605277549
+WORK root=382
+WORK root=383
+WORK root=384
+WORK root=385
+WORK root=386
+SAVED root=379 roots=380/2048 leaves=1 root_min=0.34655216290818713
+SAVED root=380 roots=381/2048 leaves=1 root_min=0.34713191998296983
+SAVED root=381 roots=382/2048 leaves=1 root_min=0.34783803284139514
+SAVED root=382 roots=383/2048 leaves=1 root_min=0.34865140767261826
+SAVED root=383 roots=384/2048 leaves=1 root_min=0.34947996218037219
+WORK root=387
+WORK root=388
+WORK root=389
+WORK root=390
+WORK root=391
+SAVED root=384 roots=385/2048 leaves=1 root_min=0.34672832169919143
+SAVED root=385 roots=386/2048 leaves=1 root_min=0.34537856201115308
+SAVED root=386 roots=387/2048 leaves=1 root_min=0.34413935473025803
+SAVED root=387 roots=388/2048 leaves=1 root_min=0.34302629156317677
+SAVED root=388 roots=389/2048 leaves=1 root_min=0.34205325000346853
+SAVED root=389 roots=390/2048 leaves=1 root_min=0.34123211313358326
+WORK root=392
+WORK root=393
+WORK root=394
+WORK root=395
+WORK root=396
+WORK root=397
+SAVED root=390 roots=391/2048 leaves=1 root_min=0.34057253672748122
+SAVED root=391 roots=392/2048 leaves=1 root_min=0.34008177091781522
+SAVED root=392 roots=393/2048 leaves=1 root_min=0.33963862330349048
+SAVED root=393 roots=394/2048 leaves=1 root_min=0.33924892450719235
+SAVED root=394 roots=395/2048 leaves=1 root_min=0.33904684233100746
+SAVED root=395 roots=396/2048 leaves=1 root_min=0.33903268047523105
+WORK root=398
+WORK root=399
+WORK root=400
+WORK root=401
+WORK root=402
+WORK root=403
+SAVED root=396 roots=397/2048 leaves=1 root_min=0.33920428400220581
+SAVED root=397 roots=398/2048 leaves=1 root_min=0.33956779191298403
+SAVED root=398 roots=399/2048 leaves=1 root_min=0.33987639328678065
+SAVED root=399 roots=400/2048 leaves=1 root_min=0.34001186820796658
+SAVED root=400 roots=401/2048 leaves=1 root_min=0.3397612242402801
+SAVED root=401 roots=402/2048 leaves=1 root_min=0.33923817946709822
+WORK root=404
+WORK root=405
+WORK root=406
+WORK root=407
+WORK root=408
+WORK root=409
+SAVED root=402 roots=403/2048 leaves=1 root_min=0.33870250904904065
+SAVED root=403 roots=404/2048 leaves=1 root_min=0.33809799892009035
+SAVED root=404 roots=405/2048 leaves=1 root_min=0.33764039732902917
+SAVED root=405 roots=406/2048 leaves=1 root_min=0.33739816449081472
+SAVED root=406 roots=407/2048 leaves=1 root_min=0.33737239936748487
+SAVED root=407 roots=408/2048 leaves=1 root_min=0.33756080536274707
+WORK root=410
+WORK root=411
+WORK root=412
+WORK root=413
+WORK root=414
+WORK root=415
+SAVED root=408 roots=409/2048 leaves=1 root_min=0.33783253933132973
+SAVED root=409 roots=410/2048 leaves=1 root_min=0.33818408626424334
+SAVED root=410 roots=411/2048 leaves=1 root_min=0.338738037841469
+SAVED root=411 roots=412/2048 leaves=1 root_min=0.33948436809463001
+SAVED root=412 roots=413/2048 leaves=1 root_min=0.34041527788340659
+WORK root=416
+WORK root=417
+WORK root=418
+WORK root=419
+WORK root=420
+SAVED root=413 roots=414/2048 leaves=1 root_min=0.34152386908506893
+SAVED root=414 roots=415/2048 leaves=1 root_min=0.34279719857531105
+SAVED root=415 roots=416/2048 leaves=1 root_min=0.3442180934058322
+SAVED root=416 roots=417/2048 leaves=1 root_min=0.34455993399206364
+SAVED root=417 roots=418/2048 leaves=1 root_min=0.34366033913501859
+WORK root=421
+WORK root=422
+WORK root=423
+WORK root=424
+WORK root=425
+SAVED root=418 roots=419/2048 leaves=1 root_min=0.34279554232722809
+SAVED root=419 roots=420/2048 leaves=1 root_min=0.34206177594637788
+SAVED root=420 roots=421/2048 leaves=1 root_min=0.34148218353637505
+SAVED root=421 roots=422/2048 leaves=1 root_min=0.34106290181744514
+SAVED root=422 roots=423/2048 leaves=1 root_min=0.34080777995882722
+WORK root=426
+WORK root=427
+WORK root=428
+WORK root=429
+WORK root=430
+SAVED root=423 roots=424/2048 leaves=1 root_min=0.34071834499482145
+SAVED root=424 roots=425/2048 leaves=1 root_min=0.34066961398949025
+SAVED root=425 roots=426/2048 leaves=1 root_min=0.34066235878039602
+SAVED root=426 roots=427/2048 leaves=1 root_min=0.34082415943150196
+SAVED root=427 roots=428/2048 leaves=1 root_min=0.34115072951556968
+SAVED root=428 roots=429/2048 leaves=1 root_min=0.34163848111731354
+WORK root=431
+WORK root=432
+WORK root=433
+WORK root=434
+WORK root=435
+WORK root=436
+SAVED root=429 roots=430/2048 leaves=1 root_min=0.34228883568172802
+SAVED root=430 roots=431/2048 leaves=1 root_min=0.3428651793411166
+SAVED root=431 roots=432/2048 leaves=1 root_min=0.3432385462628324
+SAVED root=432 roots=433/2048 leaves=1 root_min=0.34324256812426801
+WORK root=437
+WORK root=438
+WORK root=439
+WORK root=440
+SAVED root=433 roots=434/2048 leaves=1 root_min=0.3429982936041055
+SAVED root=434 roots=435/2048 leaves=1 root_min=0.34270945815158976
+SAVED root=435 roots=436/2048 leaves=1 root_min=0.34232286714423954
+SAVED root=436 roots=437/2048 leaves=1 root_min=0.34204200571698917
+WORK root=441
+WORK root=442
+WORK root=443
+WORK root=444
+SAVED root=437 roots=438/2048 leaves=1 root_min=0.34192877962961354
+SAVED root=438 roots=439/2048 leaves=1 root_min=0.34198084089748243
+SAVED root=439 roots=440/2048 leaves=1 root_min=0.34219320620964666
+SAVED root=440 roots=441/2048 leaves=1 root_min=0.34243470177983726
+SAVED root=441 roots=442/2048 leaves=1 root_min=0.34270084432411835
+SAVED root=442 roots=443/2048 leaves=1 root_min=0.34311293613264204
+WORK root=445
+WORK root=446
+WORK root=447
+WORK root=448
+WORK root=449
+WORK root=450
+SAVED root=443 roots=444/2048 leaves=1 root_min=0.34366460995131987
+SAVED root=444 roots=445/2048 leaves=1 root_min=0.34434955741323514
+SAVED root=445 roots=446/2048 leaves=1 root_min=0.34516340181077054
+SAVED root=446 roots=447/2048 leaves=1 root_min=0.34608832483203072
+SAVED root=447 roots=448/2048 leaves=1 root_min=0.34701788871155809
+SAVED root=448 roots=449/2048 leaves=1 root_min=0.34391930122672398
+WORK root=451
+WORK root=452
+WORK root=453
+WORK root=454
+WORK root=455
+WORK root=456
+SAVED root=449 roots=450/2048 leaves=1 root_min=0.3424364507566946
+SAVED root=450 roots=451/2048 leaves=1 root_min=0.34106469662191052
+SAVED root=451 roots=452/2048 leaves=1 root_min=0.33982136817435649
+SAVED root=452 roots=453/2048 leaves=1 root_min=0.3387218204649407
+SAVED root=453 roots=454/2048 leaves=1 root_min=0.33777913137349713
+WORK root=457
+WORK root=458
+WORK root=459
+WORK root=460
+WORK root=461
+SAVED root=454 roots=455/2048 leaves=1 root_min=0.33700385664782018
+SAVED root=455 roots=456/2048 leaves=1 root_min=0.33640385008153073
+SAVED root=456 roots=457/2048 leaves=1 root_min=0.33583647362956692
+SAVED root=457 roots=458/2048 leaves=1 root_min=0.3353084138855123
+SAVED root=458 roots=459/2048 leaves=1 root_min=0.33497695958732643
+WORK root=462
+WORK root=463
+WORK root=464
+WORK root=465
+WORK root=466
+SAVED root=459 roots=460/2048 leaves=1 root_min=0.33484297333322965
+SAVED root=460 roots=461/2048 leaves=1 root_min=0.33490463112342295
+SAVED root=461 roots=462/2048 leaves=1 root_min=0.33516924440326057
+SAVED root=462 roots=463/2048 leaves=1 root_min=0.33542546273786961
+SAVED root=463 roots=464/2048 leaves=1 root_min=0.33557164640056336
+SAVED root=464 roots=465/2048 leaves=1 root_min=0.33530856768716394
+SAVED root=465 roots=466/2048 leaves=1 root_min=0.33473432777643264
+WORK root=467
+WORK root=468
+WORK root=469
+WORK root=470
+WORK root=471
+WORK root=472
+WORK root=473
+SAVED root=466 roots=467/2048 leaves=1 root_min=0.33419045733513664
+SAVED root=468 roots=468/2048 leaves=1 root_min=0.33324165560194996
+SAVED root=469 roots=469/2048 leaves=1 root_min=0.33308293026282587
+SAVED root=470 roots=470/2048 leaves=1 root_min=0.33315525422332759
+SAVED root=471 roots=471/2048 leaves=1 root_min=0.33345563926752786
+WORK root=474
+WORK root=475
+WORK root=476
+WORK root=477
+WORK root=478
+SAVED root=467 roots=472/2048 leaves=1 root_min=0.33363065234184364
+SAVED root=472 roots=473/2048 leaves=1 root_min=0.33383057871288341
+SAVED root=473 roots=474/2048 leaves=1 root_min=0.33427585569452578
+SAVED root=474 roots=475/2048 leaves=1 root_min=0.33493537754815206
+SAVED root=475 roots=476/2048 leaves=1 root_min=0.33579807102719228
+WORK root=479
+WORK root=480
+WORK root=481
+WORK root=482
+WORK root=483
+SAVED root=476 roots=477/2048 leaves=1 root_min=0.33685524899569763
+SAVED root=477 roots=478/2048 leaves=1 root_min=0.33809907856631949
+SAVED root=478 roots=479/2048 leaves=1 root_min=0.33951497772449724
+SAVED root=479 roots=480/2048 leaves=1 root_min=0.34108363998704527
+SAVED root=480 roots=481/2048 leaves=1 root_min=0.34147587167468185
+WORK root=484
+WORK root=485
+WORK root=486
+WORK root=487
+WORK root=488
+SAVED root=481 roots=482/2048 leaves=1 root_min=0.34048912928146169
+SAVED root=482 roots=483/2048 leaves=1 root_min=0.3395313308687003
+SAVED root=483 roots=484/2048 leaves=1 root_min=0.33871122615779831
+SAVED root=484 roots=485/2048 leaves=1 root_min=0.33805168775297934
+SAVED root=485 roots=486/2048 leaves=1 root_min=0.33755963364037406
+SAVED root=486 roots=487/2048 leaves=1 root_min=0.3372393636744011
+SAVED root=487 roots=488/2048 leaves=1 root_min=0.33709253022791291
+WORK root=489
+WORK root=490
+WORK root=491
+WORK root=492
+WORK root=493
+WORK root=494
+WORK root=495
+SAVED root=488 roots=489/2048 leaves=1 root_min=0.33697257622888288
+SAVED root=489 roots=490/2048 leaves=1 root_min=0.33688061091636134
+SAVED root=490 roots=491/2048 leaves=1 root_min=0.33696639434046582
+SAVED root=491 roots=492/2048 leaves=1 root_min=0.33722553277282219
+SAVED root=492 roots=493/2048 leaves=1 root_min=0.33765438456086183
+WORK root=496
+WORK root=497
+WORK root=498
+WORK root=499
+WORK root=500
+SAVED root=493 roots=494/2048 leaves=1 root_min=0.33825488829756362
+SAVED root=494 roots=495/2048 leaves=1 root_min=0.33882418160147998
+SAVED root=495 roots=496/2048 leaves=1 root_min=0.33924975408976488
+SAVED root=496 roots=497/2048 leaves=1 root_min=0.33928084765948319
+SAVED root=497 roots=498/2048 leaves=1 root_min=0.33902182061459329
+SAVED root=498 roots=499/2048 leaves=1 root_min=0.33875543488927562
+WORK root=501
+WORK root=502
+WORK root=503
+WORK root=504
+WORK root=505
+WORK root=506
+SAVED root=499 roots=500/2048 leaves=1 root_min=0.33843740190402477
+SAVED root=500 roots=501/2048 leaves=1 root_min=0.33824249384495519
+SAVED root=501 roots=502/2048 leaves=1 root_min=0.33822359069531238
+SAVED root=502 roots=503/2048 leaves=1 root_min=0.3383778639223668
+SAVED root=503 roots=504/2048 leaves=1 root_min=0.33869955913740674
+WORK root=507
+WORK root=508
+WORK root=509
+WORK root=510
+WORK root=511
+SAVED root=504 roots=505/2048 leaves=1 root_min=0.33903507985445896
+SAVED root=505 roots=506/2048 leaves=1 root_min=0.33937932195186521
+SAVED root=506 roots=507/2048 leaves=1 root_min=0.33987486089573099
+SAVED root=507 roots=508/2048 leaves=1 root_min=0.34051474716693952
+SAVED root=508 roots=509/2048 leaves=1 root_min=0.3412920451470236
+WORK root=512
+WORK root=513
+WORK root=514
+WORK root=515
+WORK root=516
+SAVED root=509 roots=510/2048 leaves=1 root_min=0.34220189163245701
+SAVED root=510 roots=511/2048 leaves=1 root_min=0.3432273170531388
+SAVED root=511 roots=512/2048 leaves=1 root_min=0.34424937757959029
+SAVED root=512 roots=513/2048 leaves=1 root_min=0.34083385823568157
+SAVED root=513 roots=514/2048 leaves=1 root_min=0.33922262984031759
+SAVED root=514 roots=515/2048 leaves=1 root_min=0.33772390395355051
+WORK root=517
+WORK root=518
+WORK root=519
+WORK root=520
+WORK root=521
+WORK root=522
+SAVED root=515 roots=516/2048 leaves=1 root_min=0.33635672124599758
+SAVED root=516 roots=517/2048 leaves=1 root_min=0.33513787526052147
+SAVED root=517 roots=518/2048 leaves=1 root_min=0.33408158702926749
+SAVED root=518 roots=519/2048 leaves=1 root_min=0.33319924840371873
+SAVED root=519 roots=520/2048 leaves=1 root_min=0.33249924129609487
+SAVED root=520 roots=521/2048 leaves=1 root_min=0.3318166444379852
+SAVED root=521 roots=522/2048 leaves=1 root_min=0.33115893295427834
+SAVED root=522 roots=523/2048 leaves=1 root_min=0.33070721592743468
+WORK root=523
+WORK root=524
+WORK root=525
+WORK root=526
+WORK root=527
+WORK root=528
+WORK root=529
+WORK root=530
+SAVED root=523 roots=524/2048 leaves=1 root_min=0.33046285022943156
+SAVED root=524 roots=525/2048 leaves=1 root_min=0.33042424562223172
+SAVED root=525 roots=526/2048 leaves=1 root_min=0.33059982131024246
+SAVED root=526 roots=527/2048 leaves=1 root_min=0.33080924356887087
+WORK root=531
+WORK root=532
+WORK root=533
+WORK root=534
+SAVED root=527 roots=528/2048 leaves=1 root_min=0.33096525048319736
+SAVED root=528 roots=529/2048 leaves=1 root_min=0.33068661072826555
+SAVED root=529 roots=530/2048 leaves=1 root_min=0.33005794207193762
+SAVED root=530 roots=531/2048 leaves=1 root_min=0.32949902467771519
+SAVED root=531 roots=532/2048 leaves=1 root_min=0.32897244758660449
+SAVED root=532 roots=533/2048 leaves=1 root_min=0.3286397940411675
+WORK root=535
+WORK root=536
+WORK root=537
+WORK root=538
+WORK root=539
+WORK root=540
+SAVED root=533 roots=534/2048 leaves=1 root_min=0.32855278308676283
+SAVED root=534 roots=535/2048 leaves=1 root_min=0.32871196680837916
+SAVED root=535 roots=536/2048 leaves=1 root_min=0.32911374828558093
+SAVED root=536 roots=537/2048 leaves=1 root_min=0.3295813288647686
+SAVED root=537 roots=538/2048 leaves=1 root_min=0.33010986939685671
+SAVED root=538 roots=539/2048 leaves=1 root_min=0.33086537789258746
+WORK root=541
+WORK root=542
+WORK root=543
+WORK root=544
+WORK root=545
+WORK root=546
+SAVED root=539 roots=540/2048 leaves=1 root_min=0.33183578871295927
+SAVED root=540 roots=541/2048 leaves=1 root_min=0.33301159760104926
+SAVED root=541 roots=542/2048 leaves=1 root_min=0.33438409280581388
+SAVED root=542 roots=543/2048 leaves=1 root_min=0.33593708626300761
+SAVED root=543 roots=544/2048 leaves=1 root_min=0.33764915467992485
+SAVED root=544 roots=545/2048 leaves=1 root_min=0.33809444449918424
+WORK root=547
+WORK root=548
+WORK root=549
+WORK root=550
+WORK root=551
+WORK root=552
+SAVED root=545 roots=546/2048 leaves=1 root_min=0.33702852389860571
+SAVED root=546 roots=547/2048 leaves=1 root_min=0.33598718162931673
+SAVED root=547 roots=548/2048 leaves=1 root_min=0.33509075477655553
+SAVED root=548 roots=549/2048 leaves=1 root_min=0.334362175581148
+SAVED root=549 roots=550/2048 leaves=1 root_min=0.33380907211817645
+WORK root=553
+WORK root=554
+WORK root=555
+WORK root=556
+WORK root=557
+SAVED root=550 roots=551/2048 leaves=1 root_min=0.33343611106501769
+SAVED root=551 roots=552/2048 leaves=1 root_min=0.33324497370837952
+SAVED root=552 roots=553/2048 leaves=1 root_min=0.33306670323721899
+SAVED root=553 roots=554/2048 leaves=1 root_min=0.33290263981483403
+SAVED root=554 roots=555/2048 leaves=1 root_min=0.33292535414825064
+SAVED root=555 roots=556/2048 leaves=1 root_min=0.33313023305452172
+WORK root=558
+WORK root=559
+WORK root=560
+WORK root=561
+WORK root=562
+WORK root=563
+SAVED root=556 roots=557/2048 leaves=1 root_min=0.33351348463615021
+SAVED root=557 roots=558/2048 leaves=1 root_min=0.33407746486992251
+SAVED root=558 roots=559/2048 leaves=1 root_min=0.3346485976110456
+SAVED root=559 roots=560/2048 leaves=1 root_min=0.3351284891687768
+SAVED root=560 roots=561/2048 leaves=1 root_min=0.33518609455586046
+WORK root=564
+WORK root=565
+WORK root=566
+WORK root=567
+WORK root=568
+SAVED root=561 roots=562/2048 leaves=1 root_min=0.33491115114431635
+SAVED root=562 roots=563/2048 leaves=1 root_min=0.33466195666622434
+SAVED root=563 roots=564/2048 leaves=1 root_min=0.33440221920627311
+SAVED root=564 roots=565/2048 leaves=1 root_min=0.33428183868740868
+SAVED root=565 roots=566/2048 leaves=1 root_min=0.33434590107099271
+SAVED root=566 roots=567/2048 leaves=1 root_min=0.33459119096056267
+WORK root=569
+WORK root=570
+WORK root=571
+WORK root=572
+WORK root=573
+WORK root=574
+SAVED root=567 roots=568/2048 leaves=1 root_min=0.33501126681979682
+SAVED root=568 roots=569/2048 leaves=1 root_min=0.33542945621847431
+SAVED root=569 roots=570/2048 leaves=1 root_min=0.33584012689123055
+SAVED root=570 roots=571/2048 leaves=1 root_min=0.33640795726869432
+SAVED root=571 roots=572/2048 leaves=1 root_min=0.33712550293521448
+SAVED root=572 roots=573/2048 leaves=1 root_min=0.33798527302899906
+WORK root=575
+WORK root=576
+WORK root=577
+WORK root=578
+WORK root=579
+WORK root=580
+SAVED root=573 roots=574/2048 leaves=1 root_min=0.33898199140902618
+SAVED root=574 roots=575/2048 leaves=1 root_min=0.34009920293997775
+SAVED root=575 roots=576/2048 leaves=1 root_min=0.34120665627368096
+SAVED root=576 roots=577/2048 leaves=1 root_min=0.337483971186119
+SAVED root=577 roots=578/2048 leaves=1 root_min=0.33574746290229651
+SAVED root=578 roots=579/2048 leaves=1 root_min=0.33412548210509091
+WORK root=581
+WORK root=582
+WORK root=583
+WORK root=584
+WORK root=585
+WORK root=586
+SAVED root=579 roots=580/2048 leaves=1 root_min=0.33263877391264557
+SAVED root=580 roots=581/2048 leaves=1 root_min=0.33130555065654083
+SAVED root=581 roots=582/2048 leaves=1 root_min=0.33014114378435211
+SAVED root=582 roots=583/2048 leaves=1 root_min=0.32915773556623618
+SAVED root=583 roots=584/2048 leaves=1 root_min=0.32836417774301457
+WORK root=587
+WORK root=588
+WORK root=589
+WORK root=590
+WORK root=591
+SAVED root=584 roots=585/2048 leaves=1 root_min=0.32757236118188227
+SAVED root=585 roots=586/2048 leaves=1 root_min=0.32679049687126666
+SAVED root=586 roots=587/2048 leaves=1 root_min=0.32622431725783507
+SAVED root=587 roots=588/2048 leaves=1 root_min=0.32587562366178391
+SAVED root=588 roots=589/2048 leaves=1 root_min=0.32574297637903149
+SAVED root=589 roots=590/2048 leaves=1 root_min=0.32583586691513483
+SAVED root=590 roots=591/2048 leaves=1 root_min=0.32600195916765862
+WORK root=592
+WORK root=593
+WORK root=594
+WORK root=595
+WORK root=596
+WORK root=597
+WORK root=598
+SAVED root=591 roots=592/2048 leaves=1 root_min=0.32616683566586319
+SAVED root=592 roots=593/2048 leaves=1 root_min=0.3258697892648269
+SAVED root=593 roots=594/2048 leaves=1 root_min=0.32518345637511326
+SAVED root=594 roots=595/2048 leaves=1 root_min=0.32460383480159283
+SAVED root=595 roots=596/2048 leaves=1 root_min=0.32410174378722334
+SAVED root=596 roots=597/2048 leaves=1 root_min=0.32381625862010538
+WORK root=599
+WORK root=600
+WORK root=601
+WORK root=602
+WORK root=603
+WORK root=604
+SAVED root=597 roots=598/2048 leaves=1 root_min=0.32379222830241383
+SAVED root=598 roots=599/2048 leaves=1 root_min=0.32403005518966377
+SAVED root=599 roots=600/2048 leaves=1 root_min=0.32452559666569869
+SAVED root=600 roots=601/2048 leaves=1 root_min=0.32507803991848427
+SAVED root=601 roots=602/2048 leaves=1 root_min=0.32568198976073581
+WORK root=605
+WORK root=606
+WORK root=607
+WORK root=608
+WORK root=609
+SAVED root=602 roots=603/2048 leaves=1 root_min=0.32652639770089792
+SAVED root=603 roots=604/2048 leaves=1 root_min=0.32759823687003164
+SAVED root=604 roots=605/2048 leaves=1 root_min=0.32888724033661021
+SAVED root=605 roots=606/2048 leaves=1 root_min=0.33038386013606413
+SAVED root=606 roots=607/2048 leaves=1 root_min=0.3320703169475846
+SAVED root=607 roots=608/2048 leaves=1 root_min=0.33392306783709158
+WORK root=610
+WORK root=611
+WORK root=612
+WORK root=613
+WORK root=614
+WORK root=615
+SAVED root=608 roots=609/2048 leaves=1 root_min=0.33442443580242642
+SAVED root=609 roots=610/2048 leaves=1 root_min=0.3332865005687734
+SAVED root=610 roots=611/2048 leaves=1 root_min=0.33216962586135712
+SAVED root=611 roots=612/2048 leaves=1 root_min=0.33120529432315216
+SAVED root=612 roots=613/2048 leaves=1 root_min=0.33041678561024557
+SAVED root=613 roots=614/2048 leaves=1 root_min=0.32981238258756607
+WORK root=616
+WORK root=617
+WORK root=618
+WORK root=619
+WORK root=620
+WORK root=621
+SAVED root=614 roots=615/2048 leaves=1 root_min=0.32939705042858902
+SAVED root=615 roots=616/2048 leaves=1 root_min=0.32917241781288892
+SAVED root=616 roots=617/2048 leaves=1 root_min=0.32894623655519251
+SAVED root=617 roots=618/2048 leaves=1 root_min=0.32871998011916603
+SAVED root=618 roots=619/2048 leaves=1 root_min=0.3286897577925304
+WORK root=622
+WORK root=623
+WORK root=624
+WORK root=625
+WORK root=626
+SAVED root=619 roots=620/2048 leaves=1 root_min=0.32885063613087456
+SAVED root=620 roots=621/2048 leaves=1 root_min=0.32919859243548244
+SAVED root=621 roots=622/2048 leaves=1 root_min=0.3297363269117487
+SAVED root=622 roots=623/2048 leaves=1 root_min=0.33031644925363235
+SAVED root=623 roots=624/2048 leaves=1 root_min=0.33085309115150519
+SAVED root=624 roots=625/2048 leaves=1 root_min=0.33093730815119698
+SAVED root=625 roots=626/2048 leaves=1 root_min=0.33064561151333149
+WORK root=627
+WORK root=628
+WORK root=629
+WORK root=630
+WORK root=631
+WORK root=632
+WORK root=633
+SAVED root=626 roots=627/2048 leaves=1 root_min=0.33040986281728224
+SAVED root=627 roots=628/2048 leaves=1 root_min=0.33020113985794164
+SAVED root=628 roots=629/2048 leaves=1 root_min=0.33014713320160161
+SAVED root=629 roots=630/2048 leaves=1 root_min=0.33028599851530771
+WORK root=634
+WORK root=635
+WORK root=636
+WORK root=637
+SAVED root=630 roots=631/2048 leaves=1 root_min=0.33061420625535382
+SAVED root=631 roots=632/2048 leaves=1 root_min=0.33112469000767025
+SAVED root=632 roots=633/2048 leaves=1 root_min=0.33161694342542125
+SAVED root=633 roots=634/2048 leaves=1 root_min=0.33208488571136574
+SAVED root=634 roots=635/2048 leaves=1 root_min=0.33271619600806562
+SAVED root=635 roots=636/2048 leaves=1 root_min=0.33350300236963593
+WORK root=638
+WORK root=639
+WORK root=640
+WORK root=641
+WORK root=642
+WORK root=643
+SAVED root=636 roots=637/2048 leaves=1 root_min=0.33443731331495785
+SAVED root=637 roots=638/2048 leaves=1 root_min=0.3355135013884285
+SAVED root=638 roots=639/2048 leaves=1 root_min=0.33671535690154869
+SAVED root=639 roots=640/2048 leaves=1 root_min=0.33790200727760289
+SAVED root=640 roots=641/2048 leaves=1 root_min=0.33386910215480436
+SAVED root=641 roots=642/2048 leaves=1 root_min=0.33200911981916015
+WORK root=644
+WORK root=645
+WORK root=646
+WORK root=647
+WORK root=648
+WORK root=649
+SAVED root=642 roots=643/2048 leaves=1 root_min=0.33026615052629105
+SAVED root=643 roots=644/2048 leaves=1 root_min=0.32866265337690403
+SAVED root=644 roots=645/2048 leaves=1 root_min=0.32721825551112127
+SAVED root=645 roots=646/2048 leaves=1 root_min=0.32594938074637891
+SAVED root=646 roots=647/2048 leaves=1 root_min=0.32486896951185795
+SAVED root=647 roots=648/2048 leaves=1 root_min=0.3239862971157037
+WORK root=650
+WORK root=651
+WORK root=652
+WORK root=653
+WORK root=654
+WORK root=655
+SAVED root=648 roots=649/2048 leaves=1 root_min=0.32308907817058952
+SAVED root=649 roots=650/2048 leaves=1 root_min=0.32218621665804364
+SAVED root=650 roots=651/2048 leaves=1 root_min=0.32150898079844592
+SAVED root=651 roots=652/2048 leaves=1 root_min=0.32105957627678772
+SAVED root=652 roots=653/2048 leaves=1 root_min=0.3208366376618435
+SAVED root=653 roots=654/2048 leaves=1 root_min=0.32085071540764265
+WORK root=656
+WORK root=657
+WORK root=658
+WORK root=659
+WORK root=660
+WORK root=661
+SAVED root=654 roots=655/2048 leaves=1 root_min=0.3209754391024201
+SAVED root=655 roots=656/2048 leaves=1 root_min=0.32114815255254148
+SAVED root=656 roots=657/2048 leaves=1 root_min=0.32082995583131446
+SAVED root=657 roots=658/2048 leaves=1 root_min=0.32008257870078044
+SAVED root=658 roots=659/2048 leaves=1 root_min=0.31947728853011609
+WORK root=662
+WORK root=663
+WORK root=664
+WORK root=665
+WORK root=666
+SAVED root=659 roots=660/2048 leaves=1 root_min=0.31899272639291243
+SAVED root=660 roots=661/2048 leaves=1 root_min=0.31874729193305495
+SAVED root=661 roots=662/2048 leaves=1 root_min=0.3187795783374911
+SAVED root=662 roots=663/2048 leaves=1 root_min=0.31908990197320919
+SAVED root=663 roots=664/2048 leaves=1 root_min=0.31967362393926041
+WORK root=667
+WORK root=668
+WORK root=669
+WORK root=670
+WORK root=671
+SAVED root=664 roots=665/2048 leaves=1 root_min=0.32030509733567414
+SAVED root=665 roots=666/2048 leaves=1 root_min=0.32097842885827804
+SAVED root=666 roots=667/2048 leaves=1 root_min=0.32190642898503097
+SAVED root=667 roots=668/2048 leaves=1 root_min=0.32307512154085982
+SAVED root=668 roots=669/2048 leaves=1 root_min=0.32447351960233595
+WORK root=672
+WORK root=673
+WORK root=674
+WORK root=675
+WORK root=676
+SAVED root=669 roots=670/2048 leaves=1 root_min=0.32609127179385489
+SAVED root=670 roots=671/2048 leaves=1 root_min=0.3279090071465699
+SAVED root=671 roots=672/2048 leaves=1 root_min=0.32990104312154955
+SAVED root=672 roots=673/2048 leaves=1 root_min=0.33046189552421235
+SAVED root=673 roots=674/2048 leaves=1 root_min=0.32925864032508367
+WORK root=677
+WORK root=678
+WORK root=679
+WORK root=680
+WORK root=681
+SAVED root=674 roots=675/2048 leaves=1 root_min=0.32807327495390015
+SAVED root=675 roots=676/2048 leaves=1 root_min=0.3270483933095939
+SAVED root=676 roots=677/2048 leaves=1 root_min=0.32620788887744534
+SAVED root=677 roots=678/2048 leaves=1 root_min=0.32556065599244599
+SAVED root=678 roots=679/2048 leaves=1 root_min=0.32511190094812531
+SAVED root=679 roots=680/2048 leaves=1 root_min=0.32486312804356221
+SAVED root=680 roots=681/2048 leaves=1 root_min=0.32459782400255349
+WORK root=682
+WORK root=683
+WORK root=684
+WORK root=685
+WORK root=686
+WORK root=687
+WORK root=688
+SAVED root=681 roots=682/2048 leaves=1 root_min=0.32431750096898904
+SAVED root=682 roots=683/2048 leaves=1 root_min=0.32424263617855981
+SAVED root=683 roots=684/2048 leaves=1 root_min=0.32436787975925263
+SAVED root=684 roots=685/2048 leaves=1 root_min=0.32468890733048428
+SAVED root=685 roots=686/2048 leaves=1 root_min=0.32520870879399649
+SAVED root=686 roots=687/2048 leaves=1 root_min=0.32580391007216336
+WORK root=689
+WORK root=690
+WORK root=691
+WORK root=692
+WORK root=693
+WORK root=694
+SAVED root=687 roots=688/2048 leaves=1 root_min=0.32640009201343068
+SAVED root=688 roots=689/2048 leaves=1 root_min=0.3265115362433274
+SAVED root=689 roots=690/2048 leaves=1 root_min=0.32620245398368075
+SAVED root=690 roots=691/2048 leaves=1 root_min=0.32597742506027882
+SAVED root=691 roots=692/2048 leaves=1 root_min=0.32581446505442491
+SAVED root=692 roots=693/2048 leaves=1 root_min=0.32582091471300811
+WORK root=695
+WORK root=696
+WORK root=697
+WORK root=698
+WORK root=699
+WORK root=700
+SAVED root=693 roots=694/2048 leaves=1 root_min=0.3260286127416977
+SAVED root=694 roots=695/2048 leaves=1 root_min=0.32643377451033062
+SAVED root=695 roots=696/2048 leaves=1 root_min=0.32702875612573457
+SAVED root=696 roots=697/2048 leaves=1 root_min=0.32758834995150704
+SAVED root=697 roots=698/2048 leaves=1 root_min=0.3281060990799054
+SAVED root=698 roots=699/2048 leaves=1 root_min=0.32879366607149818
+WORK root=701
+WORK root=702
+WORK root=703
+WORK root=704
+WORK root=705
+WORK root=706
+SAVED root=699 roots=700/2048 leaves=1 root_min=0.3296428045620694
+SAVED root=700 roots=701/2048 leaves=1 root_min=0.33064506417412887
+SAVED root=701 roots=702/2048 leaves=1 root_min=0.33179451975727403
+SAVED root=702 roots=703/2048 leaves=1 root_min=0.33307498603785568
+SAVED root=703 roots=704/2048 leaves=1 root_min=0.3343352213653531
+SAVED root=704 roots=705/2048 leaves=1 root_min=0.32997969575161112
+WORK root=707
+WORK root=708
+WORK root=709
+WORK root=710
+WORK root=711
+WORK root=712
+SAVED root=705 roots=706/2048 leaves=1 root_min=0.32799694376080868
+SAVED root=706 roots=707/2048 leaves=1 root_min=0.3261340444007832
+SAVED root=707 roots=708/2048 leaves=1 root_min=0.32441519494265669
+SAVED root=708 roots=709/2048 leaves=1 root_min=0.32286144678770923
+SAVED root=709 roots=710/2048 leaves=1 root_min=0.32149031000909278
+SAVED root=710 roots=711/2048 leaves=1 root_min=0.32031546115422987
+WORK root=713
+WORK root=714
+WORK root=715
+WORK root=716
+WORK root=717
+WORK root=718
+SAVED root=711 roots=712/2048 leaves=1 root_min=0.31934656126372851
+SAVED root=712 roots=713/2048 leaves=1 root_min=0.3183460596646826
+SAVED root=713 roots=714/2048 leaves=1 root_min=0.31732351693935262
+SAVED root=714 roots=715/2048 leaves=1 root_min=0.31653676841061262
+SAVED root=715 roots=716/2048 leaves=1 root_min=0.31598839041310112
+SAVED root=716 roots=717/2048 leaves=1 root_min=0.3156770173380305
+WORK root=719
+WORK root=720
+WORK root=721
+WORK root=722
+WORK root=723
+WORK root=724
+SAVED root=717 roots=718/2048 leaves=1 root_min=0.31561426318637908
+SAVED root=718 roots=719/2048 leaves=1 root_min=0.3156984259029666
+SAVED root=719 roots=720/2048 leaves=1 root_min=0.31587784751920267
+SAVED root=720 roots=721/2048 leaves=1 root_min=0.31553573598030416
+SAVED root=722 roots=722/2048 leaves=1 root_min=0.31408813654861278
+WORK root=725
+WORK root=726
+WORK root=727
+WORK root=728
+WORK root=729
+SAVED root=721 roots=723/2048 leaves=1 root_min=0.31472368282390401
+SAVED root=723 roots=724/2048 leaves=1 root_min=0.31361535068474133
+SAVED root=724 roots=725/2048 leaves=1 root_min=0.31340428101790907
+SAVED root=725 roots=726/2048 leaves=1 root_min=0.31348768920056286
+SAVED root=726 roots=727/2048 leaves=1 root_min=0.31386586161984231
+SAVED root=727 roots=728/2048 leaves=1 root_min=0.31453370309428996
+WORK root=730
+WORK root=731
+WORK root=732
+WORK root=733
+WORK root=734
+WORK root=735
+SAVED root=728 roots=729/2048 leaves=1 root_min=0.31523980769113646
+SAVED root=729 roots=730/2048 leaves=1 root_min=0.31597783706932658
+SAVED root=730 roots=731/2048 leaves=1 root_min=0.31698546337343414
+SAVED root=731 roots=732/2048 leaves=1 root_min=0.31824775632709035
+SAVED root=732 roots=733/2048 leaves=1 root_min=0.31975304326402521
+SAVED root=733 roots=734/2048 leaves=1 root_min=0.32149019471868268
+WORK root=736
+WORK root=737
+WORK root=738
+WORK root=739
+WORK root=740
+WORK root=741
+SAVED root=734 roots=735/2048 leaves=1 root_min=0.32343823420527851
+SAVED root=735 roots=736/2048 leaves=1 root_min=0.32556930378417237
+SAVED root=736 roots=737/2048 leaves=1 root_min=0.32619348120234326
+SAVED root=737 roots=738/2048 leaves=1 root_min=0.32493138019300272
+SAVED root=738 roots=739/2048 leaves=1 root_min=0.32368392227859777
+SAVED root=739 roots=740/2048 leaves=1 root_min=0.32260514072393598
+WORK root=742
+WORK root=743
+WORK root=744
+WORK root=745
+WORK root=746
+WORK root=747
+SAVED root=740 roots=741/2048 leaves=1 root_min=0.32171980535656752
+SAVED root=741 roots=742/2048 leaves=1 root_min=0.32103738793642489
+SAVED root=742 roots=743/2048 leaves=1 root_min=0.32056328628347608
+SAVED root=743 roots=744/2048 leaves=1 root_min=0.32029881460582743
+SAVED root=744 roots=745/2048 leaves=1 root_min=0.32000212263293715
+SAVED root=745 roots=746/2048 leaves=1 root_min=0.31967466505348591
+WORK root=748
+WORK root=749
+WORK root=750
+WORK root=751
+WORK root=752
+WORK root=753
+SAVED root=746 roots=747/2048 leaves=1 root_min=0.31956222559169595
+SAVED root=747 roots=748/2048 leaves=1 root_min=0.3196589414158445
+SAVED root=748 roots=749/2048 leaves=1 root_min=0.31996012104978
+SAVED root=749 roots=750/2048 leaves=1 root_min=0.32046900318400789
+SAVED root=750 roots=751/2048 leaves=1 root_min=0.32108473549204436
+WORK root=754
+WORK root=755
+WORK root=756
+WORK root=757
+WORK root=758
+SAVED root=751 roots=752/2048 leaves=1 root_min=0.32174365425858015
+SAVED root=752 roots=753/2048 leaves=1 root_min=0.32188338668586325
+SAVED root=753 roots=754/2048 leaves=1 root_min=0.32155641958793441
+SAVED root=754 roots=755/2048 leaves=1 root_min=0.32134011188643047
+SAVED root=755 roots=756/2048 leaves=1 root_min=0.32121912736089664
+SAVED root=756 roots=757/2048 leaves=1 root_min=0.32128173289785356
+WORK root=759
+WORK root=760
+WORK root=761
+WORK root=762
+WORK root=763
+WORK root=764
+SAVED root=757 roots=758/2048 leaves=1 root_min=0.321553883022626
+SAVED root=758 roots=759/2048 leaves=1 root_min=0.32203158824906153
+SAVED root=759 roots=760/2048 leaves=1 root_min=0.32270666425668282
+SAVED root=760 roots=761/2048 leaves=1 root_min=0.32332821661313105
+SAVED root=761 roots=762/2048 leaves=1 root_min=0.32388948185458455
+WORK root=765
+WORK root=766
+WORK root=767
+WORK root=768
+WORK root=769
+SAVED root=762 roots=763/2048 leaves=1 root_min=0.32462719075220908
+SAVED root=763 roots=764/2048 leaves=1 root_min=0.32553276531349273
+SAVED root=764 roots=765/2048 leaves=1 root_min=0.326597328066286
+SAVED root=765 roots=766/2048 leaves=1 root_min=0.32781470471402163
+SAVED root=766 roots=767/2048 leaves=1 root_min=0.32916854944464635
+SAVED root=767 roots=768/2048 leaves=1 root_min=0.3304971098263953
+WORK root=770
+WORK root=771
+WORK root=772
+WORK root=773
+WORK root=774
+WORK root=775
+SAVED root=768 roots=769/2048 leaves=1 root_min=0.32579875344980835
+SAVED root=769 roots=770/2048 leaves=1 root_min=0.323692941912193
+SAVED root=770 roots=771/2048 leaves=1 root_min=0.32171010337340278
+SAVED root=771 roots=772/2048 leaves=1 root_min=0.31987621118742215
+SAVED root=772 roots=773/2048 leaves=1 root_min=0.31821376249840905
+WORK root=776
+WORK root=777
+WORK root=778
+WORK root=779
+WORK root=780
+SAVED root=773 roots=774/2048 leaves=1 root_min=0.31674135756408039
+SAVED root=774 roots=775/2048 leaves=1 root_min=0.31547339492420334
+SAVED root=775 roots=776/2048 leaves=1 root_min=0.31441988923972153
+SAVED root=776 roots=777/2048 leaves=1 root_min=0.31331681650648552
+SAVED root=777 roots=778/2048 leaves=1 root_min=0.31217436151698597
+WORK root=781
+WORK root=782
+WORK root=783
+WORK root=784
+WORK root=785
+SAVED root=778 roots=779/2048 leaves=1 root_min=0.31127809004806617
+SAVED root=779 roots=780/2048 leaves=1 root_min=0.31063091927246833
+SAVED root=780 roots=781/2048 leaves=1 root_min=0.31023140643863717
+SAVED root=782 roots=782/2048 leaves=1 root_min=0.31013570398107321
+WORK root=786
+WORK root=787
+WORK root=788
+WORK root=789
+SAVED root=781 roots=783/2048 leaves=1 root_min=0.31009224928305662
+SAVED root=783 roots=784/2048 leaves=1 root_min=0.31032058646324062
+SAVED root=784 roots=785/2048 leaves=1 root_min=0.30995167908495624
+SAVED root=785 roots=786/2048 leaves=1 root_min=0.30907097222269553
+WORK root=790
+WORK root=791
+WORK root=792
+WORK root=793
+SAVED root=786 roots=787/2048 leaves=1 root_min=0.30840073878099494
+SAVED root=787 roots=788/2048 leaves=1 root_min=0.30793480508497145
+SAVED root=788 roots=789/2048 leaves=1 root_min=0.30775344508361924
+SAVED root=789 roots=790/2048 leaves=1 root_min=0.30788386534769385
+SAVED root=790 roots=791/2048 leaves=1 root_min=0.30832637393838402
+SAVED root=791 roots=792/2048 leaves=1 root_min=0.30907545301727435
+WORK root=794
+WORK root=795
+WORK root=796
+WORK root=797
+WORK root=798
+WORK root=799
+SAVED root=792 roots=793/2048 leaves=1 root_min=0.30985289742180389
+SAVED root=793 roots=794/2048 leaves=1 root_min=0.31065197468082395
+SAVED root=794 roots=795/2048 leaves=1 root_min=0.31173632399711348
+SAVED root=795 roots=796/2048 leaves=1 root_min=0.31309004070844054
+SAVED root=796 roots=797/2048 leaves=1 root_min=0.31470079476757173
+SAVED root=797 roots=798/2048 leaves=1 root_min=0.31655669826765709
+WORK root=800
+WORK root=801
+WORK root=802
+WORK root=803
+WORK root=804
+WORK root=805
+SAVED root=798 roots=799/2048 leaves=1 root_min=0.31863514276660698
+SAVED root=799 roots=800/2048 leaves=1 root_min=0.32090604378178755
+SAVED root=800 roots=801/2048 leaves=1 root_min=0.32159788392345534
+SAVED root=801 roots=802/2048 leaves=1 root_min=0.32028339425638674
+SAVED root=802 roots=803/2048 leaves=1 root_min=0.3189798403373682
+SAVED root=803 roots=804/2048 leaves=1 root_min=0.31785336424731275
+WORK root=806
+WORK root=807
+WORK root=808
+WORK root=809
+WORK root=810
+WORK root=811
+SAVED root=804 roots=805/2048 leaves=1 root_min=0.31692988690339069
+SAVED root=805 roots=806/2048 leaves=1 root_min=0.31621943083891402
+SAVED root=806 roots=807/2048 leaves=1 root_min=0.31572754120570012
+SAVED root=807 roots=808/2048 leaves=1 root_min=0.31545527963792713
+SAVED root=808 roots=809/2048 leaves=1 root_min=0.31513427129436344
+SAVED root=809 roots=810/2048 leaves=1 root_min=0.3147658118121538
+WORK root=812
+WORK root=813
+WORK root=814
+WORK root=815
+WORK root=816
+WORK root=817
+SAVED root=810 roots=811/2048 leaves=1 root_min=0.31462205011657407
+SAVED root=811 roots=812/2048 leaves=1 root_min=0.31469650919402586
+SAVED root=812 roots=813/2048 leaves=1 root_min=0.31498406749551783
+SAVED root=813 roots=814/2048 leaves=1 root_min=0.31548818195907191
+SAVED root=814 roots=815/2048 leaves=1 root_min=0.31612954666319509
+SAVED root=815 roots=816/2048 leaves=1 root_min=0.31685486632493742
+WORK root=818
+WORK root=819
+WORK root=820
+WORK root=821
+WORK root=822
+WORK root=823
+SAVED root=816 roots=817/2048 leaves=1 root_min=0.317024367483416
+SAVED root=817 roots=818/2048 leaves=1 root_min=0.31667910612274808
+SAVED root=818 roots=819/2048 leaves=1 root_min=0.31647006912254383
+SAVED root=819 roots=820/2048 leaves=1 root_min=0.31638838771461142
+SAVED root=820 roots=821/2048 leaves=1 root_min=0.3165040805827154
+SAVED root=821 roots=822/2048 leaves=1 root_min=0.31683751343003608
+SAVED root=822 roots=823/2048 leaves=1 root_min=0.31738453684102474
+WORK root=824
+WORK root=825
+WORK root=826
+WORK root=827
+WORK root=828
+WORK root=829
+WORK root=830
+SAVED root=823 roots=824/2048 leaves=1 root_min=0.31813645597060258
+SAVED root=824 roots=825/2048 leaves=1 root_min=0.31881557356411055
+SAVED root=825 roots=826/2048 leaves=1 root_min=0.31941488978354132
+SAVED root=826 roots=827/2048 leaves=1 root_min=0.32019740923605466
+SAVED root=827 roots=828/2048 leaves=1 root_min=0.3211542575866555
+SAVED root=828 roots=829/2048 leaves=1 root_min=0.32227615424676492
+SAVED root=829 roots=830/2048 leaves=1 root_min=0.32355672162897375
+WORK root=831
+WORK root=832
+WORK root=833
+WORK root=834
+WORK root=835
+WORK root=836
+WORK root=837
+SAVED root=830 roots=831/2048 leaves=1 root_min=0.32497929584441154
+SAVED root=831 roots=832/2048 leaves=1 root_min=0.3263710917221615
+SAVED root=832 roots=833/2048 leaves=1 root_min=0.32130232586851321
+SAVED root=833 roots=834/2048 leaves=1 root_min=0.31907221930694107
+SAVED root=834 roots=835/2048 leaves=1 root_min=0.31696843637503097
+WORK root=838
+WORK root=839
+WORK root=840
+WORK root=841
+WORK root=842
+SAVED root=835 roots=836/2048 leaves=1 root_min=0.31501877781644455
+SAVED root=836 roots=837/2048 leaves=1 root_min=0.31324721918379428
+SAVED root=837 roots=838/2048 leaves=1 root_min=0.31167346356621889
+WORK root=843
+WORK root=844
+WORK root=845
+SAVED root=838 roots=839/2048 leaves=1 root_min=0.31031262348849287
+SAVED root=839 roots=840/2048 leaves=1 root_min=0.30917503862705131
+SAVED root=840 roots=841/2048 leaves=1 root_min=0.30796886352505348
+SAVED root=841 roots=842/2048 leaves=1 root_min=0.3067048768038918
+SAVED root=842 roots=843/2048 leaves=1 root_min=0.30569768691490407
+WORK root=846
+WORK root=847
+WORK root=848
+WORK root=849
+WORK root=850
+SAVED root=843 roots=844/2048 leaves=1 root_min=0.30495052401795286
+SAVED root=844 roots=845/2048 leaves=1 root_min=0.30446178457411371
+SAVED root=845 roots=846/2048 leaves=1 root_min=0.30424528465728379
+SAVED root=847 roots=847/2048 leaves=1 root_min=0.30443598411609241
+WORK root=851
+WORK root=852
+WORK root=853
+WORK root=854
+SAVED root=846 roots=848/2048 leaves=1 root_min=0.30424703416166626
+SAVED root=848 roots=849/2048 leaves=1 root_min=0.30403719900222509
+SAVED root=849 roots=850/2048 leaves=1 root_min=0.30308342117093401
+SAVED root=850 roots=851/2048 leaves=1 root_min=0.3023740560697048
+SAVED root=851 roots=852/2048 leaves=1 root_min=0.30191062121200918
+WORK root=855
+WORK root=856
+WORK root=857
+WORK root=858
+WORK root=859
+SAVED root=852 roots=853/2048 leaves=1 root_min=0.30175507779324828
+SAVED root=853 roots=854/2048 leaves=1 root_min=0.30192923097320923
+SAVED root=854 roots=855/2048 leaves=1 root_min=0.30243346053681841
+SAVED root=855 roots=856/2048 leaves=1 root_min=0.30326185560759722
+WORK root=860
+WORK root=861
+WORK root=862
+WORK root=863
+SAVED root=856 roots=857/2048 leaves=1 root_min=0.30410824308944473
+SAVED root=857 roots=858/2048 leaves=1 root_min=0.30496554736693471
+SAVED root=858 roots=859/2048 leaves=1 root_min=0.30612460013145004
+SAVED root=859 roots=860/2048 leaves=1 root_min=0.30756848676057369
+SAVED root=860 roots=861/2048 leaves=1 root_min=0.30928424448576397
+WORK root=864
+WORK root=865
+WORK root=866
+WORK root=867
+WORK root=868
+SAVED root=861 roots=862/2048 leaves=1 root_min=0.31125924241186675
+SAVED root=862 roots=863/2048 leaves=1 root_min=0.31346920144767726
+SAVED root=863 roots=864/2048 leaves=1 root_min=0.31588174395618951
+SAVED root=864 roots=865/2048 leaves=1 root_min=0.31664616117836708
+WORK root=869
+WORK root=870
+WORK root=871
+WORK root=872
+SAVED root=865 roots=866/2048 leaves=1 root_min=0.31528590773091519
+SAVED root=866 roots=867/2048 leaves=1 root_min=0.31393204848949002
+SAVED root=867 roots=868/2048 leaves=1 root_min=0.31276384204624391
+SAVED root=868 roots=869/2048 leaves=1 root_min=0.31180866428160392
+SAVED root=869 roots=870/2048 leaves=1 root_min=0.31107706781799271
+SAVED root=870 roots=871/2048 leaves=1 root_min=0.31057470445585134
+WORK root=873
+WORK root=874
+WORK root=875
+WORK root=876
+WORK root=877
+WORK root=878
+SAVED root=871 roots=872/2048 leaves=1 root_min=0.3103023215949387
+SAVED root=872 roots=873/2048 leaves=1 root_min=0.30996369667909673
+SAVED root=874 roots=874/2048 leaves=1 root_min=0.30939050494913634
+SAVED root=875 roots=875/2048 leaves=1 root_min=0.30944844416473211
+SAVED root=876 roots=876/2048 leaves=1 root_min=0.30972805841461104
+WORK root=879
+WORK root=880
+WORK root=881
+WORK root=882
+WORK root=883
+SAVED root=873 roots=877/2048 leaves=1 root_min=0.30955985538148156
+SAVED root=877 roots=878/2048 leaves=1 root_min=0.31023300051427027
+SAVED root=878 roots=879/2048 leaves=1 root_min=0.31090495874850277
+SAVED root=879 roots=880/2048 leaves=1 root_min=0.31170088604448765
+SAVED root=880 roots=881/2048 leaves=1 root_min=0.31190206161787426
+SAVED root=881 roots=882/2048 leaves=1 root_min=0.31153815922725497
+WORK root=884
+WORK root=885
+WORK root=886
+WORK root=887
+WORK root=888
+WORK root=889
+SAVED root=882 roots=883/2048 leaves=1 root_min=0.31133537862948252
+SAVED root=883 roots=884/2048 leaves=1 root_min=0.31129122437387263
+SAVED root=884 roots=885/2048 leaves=1 root_min=0.31145792320198179
+SAVED root=885 roots=886/2048 leaves=1 root_min=0.31185043707609461
+SAVED root=886 roots=887/2048 leaves=1 root_min=0.31246449908193619
+SAVED root=887 roots=888/2048 leaves=1 root_min=0.31329092910933182
+WORK root=890
+WORK root=891
+WORK root=892
+WORK root=893
+WORK root=894
+WORK root=895
+SAVED root=888 roots=889/2048 leaves=1 root_min=0.31402396431734481
+SAVED root=889 roots=890/2048 leaves=1 root_min=0.31465644254460989
+SAVED root=890 roots=891/2048 leaves=1 root_min=0.31547899012591152
+SAVED root=891 roots=892/2048 leaves=1 root_min=0.31648246642555633
+SAVED root=892 roots=893/2048 leaves=1 root_min=0.31765720540726577
+SAVED root=893 roots=894/2048 leaves=1 root_min=0.31899667149631955
+WORK root=896
+WORK root=897
+WORK root=898
+WORK root=899
+WORK root=900
+WORK root=901
+SAVED root=894 roots=895/2048 leaves=1 root_min=0.32048374575928262
+SAVED root=895 roots=896/2048 leaves=1 root_min=0.3219337004029193
+SAVED root=896 roots=897/2048 leaves=1 root_min=0.31645928467464435
+SAVED root=897 roots=898/2048 leaves=1 root_min=0.31410270537956098
+SAVED root=898 roots=899/2048 leaves=1 root_min=0.31187599664457977
+SAVED root=899 roots=900/2048 leaves=1 root_min=0.30980885142623221
+WORK root=902
+WORK root=903
+WORK root=904
+WORK root=905
+WORK root=906
+WORK root=907
+SAVED root=900 roots=901/2048 leaves=1 root_min=0.30792676709273403
+SAVED root=901 roots=902/2048 leaves=1 root_min=0.3062505699258336
+SAVED root=902 roots=903/2048 leaves=1 root_min=0.30479608300197514
+SAVED root=903 roots=904/2048 leaves=1 root_min=0.30357394387869385
+WORK root=908
+WORK root=909
+WORK root=910
+WORK root=911
+SAVED root=904 roots=905/2048 leaves=1 root_min=0.30226297255199297
+SAVED root=905 roots=906/2048 leaves=1 root_min=0.30087451125410264
+SAVED root=906 roots=907/2048 leaves=1 root_min=0.29975369339377761
+SAVED root=907 roots=908/2048 leaves=1 root_min=0.29890403450762909
+WORK root=912
+WORK root=913
+WORK root=914
+WORK root=915
+SAVED root=908 roots=909/2048 leaves=1 root_min=0.29832367542907512
+SAVED root=909 roots=910/2048 leaves=1 root_min=0.29802759925864897
+SAVED root=910 roots=911/2048 leaves=1 root_min=0.29798583514205512
+SAVED root=911 roots=912/2048 leaves=1 root_min=0.2981772795965697
+SAVED root=912 roots=913/2048 leaves=1 root_min=0.29774525113624373
+SAVED root=913 roots=914/2048 leaves=1 root_min=0.29671344335557814
+WORK root=916
+WORK root=917
+WORK root=918
+WORK root=919
+WORK root=920
+WORK root=921
+SAVED root=914 roots=915/2048 leaves=1 root_min=0.29595997963879939
+SAVED root=915 roots=916/2048 leaves=1 root_min=0.29549488279000002
+SAVED root=916 roots=917/2048 leaves=1 root_min=0.29536217045592572
+SAVED root=917 roots=918/2048 leaves=1 root_min=0.29557765671227409
+WORK root=922
+WORK root=923
+WORK root=924
+WORK root=925
+SAVED root=918 roots=919/2048 leaves=1 root_min=0.29614173093286039
+SAVED root=919 roots=920/2048 leaves=1 root_min=0.29704833971309452
+SAVED root=920 roots=921/2048 leaves=1 root_min=0.2979620281732076
+SAVED root=921 roots=922/2048 leaves=1 root_min=0.29887543077621648
+SAVED root=922 roots=923/2048 leaves=1 root_min=0.30010793727158702
+SAVED root=923 roots=924/2048 leaves=1 root_min=0.30164157153353832
+WORK root=926
+WORK root=927
+WORK root=928
+WORK root=929
+WORK root=930
+WORK root=931
+SAVED root=924 roots=925/2048 leaves=1 root_min=0.30346276112461418
+SAVED root=925 roots=926/2048 leaves=1 root_min=0.30555814473751775
+SAVED root=926 roots=927/2048 leaves=1 root_min=0.30790172152424222
+SAVED root=927 roots=928/2048 leaves=1 root_min=0.31045873795390566
+SAVED root=928 roots=929/2048 leaves=1 root_min=0.31130132272924271
+SAVED root=929 roots=930/2048 leaves=1 root_min=0.30990228228314121
+SAVED root=930 roots=931/2048 leaves=1 root_min=0.3085038753924057
+WORK root=932
+WORK root=933
+WORK root=934
+WORK root=935
+WORK root=936
+WORK root=937
+WORK root=938
+SAVED root=931 roots=932/2048 leaves=1 root_min=0.30729983527938709
+SAVED root=932 roots=933/2048 leaves=1 root_min=0.30631934514115755
+SAVED root=933 roots=934/2048 leaves=1 root_min=0.30557347189952688
+SAVED root=934 roots=935/2048 leaves=1 root_min=0.30506793516477271
+SAVED root=935 roots=936/2048 leaves=1 root_min=0.30480310504777075
+WORK root=939
+WORK root=940
+WORK root=941
+WORK root=942
+WORK root=943
+SAVED root=936 roots=937/2048 leaves=1 root_min=0.30445342918412976
+SAVED root=937 roots=938/2048 leaves=1 root_min=0.30401953884684629
+SAVED root=938 roots=939/2048 leaves=1 root_min=0.30383004508499512
+SAVED root=939 roots=940/2048 leaves=1 root_min=0.30387689918020522
+SAVED root=940 roots=941/2048 leaves=1 root_min=0.30415392833281718
+SAVED root=941 roots=942/2048 leaves=1 root_min=0.30466496552554312
+WORK root=944
+WORK root=945
+WORK root=946
+WORK root=947
+WORK root=948
+WORK root=949
+SAVED root=942 roots=943/2048 leaves=1 root_min=0.30537250702460916
+SAVED root=943 roots=944/2048 leaves=1 root_min=0.30624388634710181
+SAVED root=944 roots=945/2048 leaves=1 root_min=0.30647909858283329
+SAVED root=945 roots=946/2048 leaves=1 root_min=0.30609625393169682
+SAVED root=946 roots=947/2048 leaves=1 root_min=0.30589869414400361
+SAVED root=947 roots=948/2048 leaves=1 root_min=0.30589084557494395
+WORK root=950
+WORK root=951
+WORK root=952
+WORK root=953
+WORK root=954
+WORK root=955
+SAVED root=948 roots=949/2048 leaves=1 root_min=0.30610765838327852
+SAVED root=949 roots=950/2048 leaves=1 root_min=0.30655810166180797
+SAVED root=950 roots=951/2048 leaves=1 root_min=0.30723771020610202
+SAVED root=951 roots=952/2048 leaves=1 root_min=0.30813708144822682
+SAVED root=952 roots=953/2048 leaves=1 root_min=0.30892095689942989
+WORK root=956
+WORK root=957
+WORK root=958
+WORK root=959
+WORK root=960
+SAVED root=953 roots=954/2048 leaves=1 root_min=0.309582093337195
+SAVED root=954 roots=955/2048 leaves=1 root_min=0.31044025441078826
+SAVED root=955 roots=956/2048 leaves=1 root_min=0.31148605991051981
+SAVED root=956 roots=957/2048 leaves=1 root_min=0.31270947087579631
+SAVED root=957 roots=958/2048 leaves=1 root_min=0.3141038406395254
+SAVED root=958 roots=959/2048 leaves=1 root_min=0.31565147287255169
+SAVED root=959 roots=960/2048 leaves=1 root_min=0.31715437222335585
+WORK root=961
+WORK root=962
+WORK root=963
+WORK root=964
+WORK root=965
+WORK root=966
+WORK root=967
+SAVED root=960 roots=961/2048 leaves=1 root_min=0.31123050804950719
+SAVED root=961 roots=962/2048 leaves=1 root_min=0.30874430015364918
+SAVED root=962 roots=963/2048 leaves=1 root_min=0.30639168514206333
+SAVED root=963 roots=964/2048 leaves=1 root_min=0.30420432703337352
+SAVED root=964 roots=965/2048 leaves=1 root_min=0.30220929898087057
+WORK root=968
+WORK root=969
+WORK root=970
+WORK root=971
+WORK root=972
+SAVED root=965 roots=966/2048 leaves=1 root_min=0.30042857768002512
+SAVED root=966 roots=967/2048 leaves=1 root_min=0.29887869640357945
+SAVED root=967 roots=968/2048 leaves=1 root_min=0.29757056282636651
+SAVED root=968 roots=969/2048 leaves=1 root_min=0.29615195415713752
+SAVED root=969 roots=970/2048 leaves=1 root_min=0.29463474426869629
+SAVED root=970 roots=971/2048 leaves=1 root_min=0.29339627030041371
+WORK root=973
+WORK root=974
+WORK root=975
+WORK root=976
+WORK root=977
+WORK root=978
+SAVED root=971 roots=972/2048 leaves=1 root_min=0.29244030411224115
+SAVED root=972 roots=973/2048 leaves=1 root_min=0.29176461947704341
+SAVED root=973 roots=974/2048 leaves=1 root_min=0.29138542968171621
+SAVED root=974 roots=975/2048 leaves=1 root_min=0.29129752015082133
+SAVED root=975 roots=976/2048 leaves=1 root_min=0.29148966604980087
+SAVED root=976 roots=977/2048 leaves=1 root_min=0.29102061927224854
+SAVED root=977 roots=978/2048 leaves=1 root_min=0.28990392520935948
+WORK root=979
+WORK root=980
+WORK root=981
+WORK root=982
+WORK root=983
+WORK root=984
+WORK root=985
+SAVED root=978 roots=979/2048 leaves=1 root_min=0.28910131095672637
+SAVED root=979 roots=980/2048 leaves=1 root_min=0.288630907763613
+SAVED root=980 roots=981/2048 leaves=1 root_min=0.28851786206800184
+SAVED root=981 roots=982/2048 leaves=1 root_min=0.2887731729641817
+SAVED root=982 roots=983/2048 leaves=1 root_min=0.28939689910795385
+SAVED root=983 roots=984/2048 leaves=1 root_min=0.29038135103378537
+WORK root=986
+WORK root=987
+WORK root=988
+WORK root=989
+WORK root=990
+WORK root=991
+SAVED root=984 roots=985/2048 leaves=1 root_min=0.29136136261590628
+SAVED root=985 roots=986/2048 leaves=1 root_min=0.29232933612605994
+SAVED root=986 roots=987/2048 leaves=1 root_min=0.29363474900150421
+SAVED root=987 roots=988/2048 leaves=1 root_min=0.29525849451633901
+SAVED root=988 roots=989/2048 leaves=1 root_min=0.29718641426906067
+SAVED root=989 roots=990/2048 leaves=1 root_min=0.29940442756798191
+WORK root=992
+WORK root=993
+WORK root=994
+WORK root=995
+WORK root=996
+WORK root=997
+SAVED root=990 roots=991/2048 leaves=1 root_min=0.30188474765136081
+SAVED root=991 roots=992/2048 leaves=1 root_min=0.30459014504412318
+SAVED root=992 roots=993/2048 leaves=1 root_min=0.30551728818528423
+SAVED root=993 roots=994/2048 leaves=1 root_min=0.30408698831194991
+SAVED root=994 roots=995/2048 leaves=1 root_min=0.30264992510490379
+WORK root=998
+WORK root=999
+WORK root=1000
+WORK root=1001
+WORK root=1002
+SAVED root=995 roots=996/2048 leaves=1 root_min=0.30141604173231051
+SAVED root=996 roots=997/2048 leaves=1 root_min=0.30041675340827734
+SAVED root=997 roots=998/2048 leaves=1 root_min=0.29966362955392722
+SAVED root=998 roots=999/2048 leaves=1 root_min=0.29916241902429386
+SAVED root=999 roots=1000/2048 leaves=1 root_min=0.29891304790077833
+SAVED root=1000 roots=1001/2048 leaves=1 root_min=0.29855896488786959
+WORK root=1003
+WORK root=1004
+WORK root=1005
+WORK root=1006
+WORK root=1007
+WORK root=1008
+SAVED root=1001 roots=1002/2048 leaves=1 root_min=0.29810026396340528
+SAVED root=1002 roots=1003/2048 leaves=1 root_min=0.29789598007614598
+SAVED root=1003 roots=1004/2048 leaves=1 root_min=0.2979370752034976
+SAVED root=1004 roots=1005/2048 leaves=1 root_min=0.29821674906980311
+SAVED root=1005 roots=1006/2048 leaves=1 root_min=0.29873900467634651
+SAVED root=1006 roots=1007/2048 leaves=1 root_min=0.29948729617964559
+WORK root=1009
+WORK root=1010
+WORK root=1011
+WORK root=1012
+WORK root=1013
+WORK root=1014
+SAVED root=1007 roots=1008/2048 leaves=1 root_min=0.30043973008096791
+SAVED root=1008 roots=1009/2048 leaves=1 root_min=0.30071181456837281
+SAVED root=1009 roots=1010/2048 leaves=1 root_min=0.30030843241898003
+SAVED root=1010 roots=1011/2048 leaves=1 root_min=0.30011560428963707
+SAVED root=1011 roots=1012/2048 leaves=1 root_min=0.30014381513819821
+WORK root=1015
+WORK root=1016
+WORK root=1017
+WORK root=1018
+WORK root=1019
+SAVED root=1012 roots=1013/2048 leaves=1 root_min=0.30040992301787783
+SAVED root=1013 roots=1014/2048 leaves=1 root_min=0.30091824413799301
+SAVED root=1014 roots=1015/2048 leaves=1 root_min=0.30166373219329456
+SAVED root=1015 roots=1016/2048 leaves=1 root_min=0.3026351315321143
+SAVED root=1016 roots=1017/2048 leaves=1 root_min=0.30346720622583412
+SAVED root=1017 roots=1018/2048 leaves=1 root_min=0.30415272427107315
+WORK root=1020
+WORK root=1021
+WORK root=1022
+WORK root=1023
+WORK root=1024
+WORK root=1025
+SAVED root=1018 roots=1019/2048 leaves=1 root_min=0.30504230071305288
+SAVED root=1019 roots=1020/2048 leaves=1 root_min=0.30612634107546732
+SAVED root=1021 roots=1021/2048 leaves=1 root_min=0.30883989599225881
+SAVED root=1022 roots=1022/2048 leaves=1 root_min=0.31044431634104352
+WORK root=1026
+WORK root=1027
+WORK root=1028
+WORK root=1029
+SAVED root=1020 roots=1023/2048 leaves=1 root_min=0.30739444180350983
+SAVED root=1023 roots=1024/2048 leaves=1 root_min=0.31199465274318783
+SAVED root=1024 roots=1025/2048 leaves=1 root_min=0.30492907082341558
+SAVED root=1025 roots=1026/2048 leaves=1 root_min=0.30231479885998969
+SAVED root=1026 roots=1027/2048 leaves=1 root_min=0.29984025201983056
+SAVED root=1027 roots=1028/2048 leaves=1 root_min=0.2975392921233404
+WORK root=1030
+WORK root=1031
+WORK root=1032
+WORK root=1033
+WORK root=1034
+WORK root=1035
+SAVED root=1028 roots=1029/2048 leaves=1 root_min=0.29544085588270597
+SAVED root=1029 roots=1030/2048 leaves=1 root_min=0.2935684018250293
+SAVED root=1030 roots=1031/2048 leaves=1 root_min=0.29193952928686207
+SAVED root=1031 roots=1032/2048 leaves=1 root_min=0.29056577556493635
+SAVED root=1032 roots=1033/2048 leaves=1 root_min=0.28906363248893074
+SAVED root=1033 roots=1034/2048 leaves=1 root_min=0.28744554288976321
+WORK root=1036
+WORK root=1037
+WORK root=1038
+WORK root=1039
+WORK root=1040
+WORK root=1041
+SAVED root=1034 roots=1035/2048 leaves=1 root_min=0.28612179880643474
+SAVED root=1035 roots=1036/2048 leaves=1 root_min=0.28509663433217458
+SAVED root=1036 roots=1037/2048 leaves=1 root_min=0.2843674065207944
+SAVED root=1037 roots=1038/2048 leaves=1 root_min=0.28395164367376258
+SAVED root=1038 roots=1039/2048 leaves=1 root_min=0.28384449526111077
+SAVED root=1039 roots=1040/2048 leaves=1 root_min=0.28403426600056059
+SAVED root=1040 roots=1041/2048 leaves=1 root_min=0.28351298308057349
+WORK root=1042
+WORK root=1043
+WORK root=1044
+WORK root=1045
+WORK root=1046
+WORK root=1047
+WORK root=1048
+SAVED root=1041 roots=1042/2048 leaves=1 root_min=0.28229796284101871
+SAVED root=1042 roots=1043/2048 leaves=1 root_min=0.28141699815396992
+SAVED root=1043 roots=1044/2048 leaves=1 root_min=0.28089003169870208
+SAVED root=1044 roots=1045/2048 leaves=1 root_min=0.28074384597803181
+SAVED root=1045 roots=1046/2048 leaves=1 root_min=0.28099033248118177
+WORK root=1049
+WORK root=1050
+WORK root=1051
+WORK root=1052
+WORK root=1053
+SAVED root=1046 roots=1047/2048 leaves=1 root_min=0.28163022658227399
+SAVED root=1047 roots=1048/2048 leaves=1 root_min=0.28265527455676404
+SAVED root=1048 roots=1049/2048 leaves=1 root_min=0.28366764405944883
+SAVED root=1049 roots=1050/2048 leaves=1 root_min=0.28466092015510114
+SAVED root=1050 roots=1051/2048 leaves=1 root_min=0.28601486506263074
+SAVED root=1051 roots=1052/2048 leaves=1 root_min=0.28770895730244861
+WORK root=1054
+WORK root=1055
+WORK root=1056
+WORK root=1057
+WORK root=1058
+WORK root=1059
+SAVED root=1052 roots=1053/2048 leaves=1 root_min=0.28972832452736624
+SAVED root=1053 roots=1054/2048 leaves=1 root_min=0.29205799620746664
+SAVED root=1054 roots=1055/2048 leaves=1 root_min=0.29466821310473523
+SAVED root=1055 roots=1056/2048 leaves=1 root_min=0.29751912169765582
+SAVED root=1056 roots=1057/2048 leaves=1 root_min=0.29854208289522416
+WORK root=1060
+WORK root=1061
+WORK root=1062
+WORK root=1063
+WORK root=1064
+SAVED root=1057 roots=1058/2048 leaves=1 root_min=0.2971048343067868
+SAVED root=1058 roots=1059/2048 leaves=1 root_min=0.2956557878236189
+SAVED root=1059 roots=1060/2048 leaves=1 root_min=0.29442109719072374
+SAVED root=1060 roots=1061/2048 leaves=1 root_min=0.29343487425060855
+SAVED root=1061 roots=1062/2048 leaves=1 root_min=0.29270912695924844
+SAVED root=1062 roots=1063/2048 leaves=1 root_min=0.29224961691505152
+WORK root=1065
+WORK root=1066
+WORK root=1067
+WORK root=1068
+WORK root=1069
+WORK root=1070
+SAVED root=1063 roots=1064/2048 leaves=1 root_min=0.29205584199148488
+SAVED root=1064 roots=1065/2048 leaves=1 root_min=0.29173971667109944
+SAVED root=1065 roots=1066/2048 leaves=1 root_min=0.29130047111819313
+SAVED root=1066 roots=1067/2048 leaves=1 root_min=0.29112806561625548
+SAVED root=1067 roots=1068/2048 leaves=1 root_min=0.29121240932358561
+WORK root=1071
+WORK root=1072
+WORK root=1073
+WORK root=1074
+WORK root=1075
+SAVED root=1068 roots=1069/2048 leaves=1 root_min=0.29154615586614452
+SAVED root=1069 roots=1070/2048 leaves=1 root_min=0.29213354482016862
+SAVED root=1070 roots=1071/2048 leaves=1 root_min=0.29295726233132868
+SAVED root=1071 roots=1072/2048 leaves=1 root_min=0.29399380946079334
+SAVED root=1072 roots=1073/2048 leaves=1 root_min=0.29429562355778227
+WORK root=1076
+WORK root=1077
+WORK root=1078
+WORK root=1079
+WORK root=1080
+SAVED root=1073 roots=1074/2048 leaves=1 root_min=0.29387039361200279
+SAVED root=1074 roots=1075/2048 leaves=1 root_min=0.29366440773561647
+SAVED root=1075 roots=1076/2048 leaves=1 root_min=0.29368934555243276
+SAVED root=1076 roots=1077/2048 leaves=1 root_min=0.29396292793972467
+SAVED root=1077 roots=1078/2048 leaves=1 root_min=0.29448971174362815
+SAVED root=1078 roots=1079/2048 leaves=1 root_min=0.29526485761505217
+WORK root=1081
+WORK root=1082
+WORK root=1083
+WORK root=1084
+WORK root=1085
+WORK root=1086
+SAVED root=1079 roots=1080/2048 leaves=1 root_min=0.29627614002111952
+SAVED root=1080 roots=1081/2048 leaves=1 root_min=0.29712459055491947
+SAVED root=1081 roots=1082/2048 leaves=1 root_min=0.29780435301592412
+SAVED root=1082 roots=1083/2048 leaves=1 root_min=0.29869733770964257
+SAVED root=1083 roots=1084/2048 leaves=1 root_min=0.29979351078222494
+SAVED root=1084 roots=1085/2048 leaves=1 root_min=0.30108187835413414
+SAVED root=1085 roots=1086/2048 leaves=1 root_min=0.30255559656648856
+WORK root=1087
+WORK root=1088
+WORK root=1089
+WORK root=1090
+WORK root=1091
+WORK root=1092
+WORK root=1093
+SAVED root=1086 roots=1087/2048 leaves=1 root_min=0.30419542785639125
+SAVED root=1087 roots=1088/2048 leaves=1 root_min=0.30577259316515287
+SAVED root=1088 roots=1089/2048 leaves=1 root_min=0.29744816720877632
+SAVED root=1089 roots=1090/2048 leaves=1 root_min=0.29470536446507245
+SAVED root=1090 roots=1091/2048 leaves=1 root_min=0.29211033274910936
+SAVED root=1091 roots=1092/2048 leaves=1 root_min=0.28969946484267106
+SAVED root=1092 roots=1093/2048 leaves=1 root_min=0.28750397734067656
+WORK root=1094
+WORK root=1095
+WORK root=1096
+WORK root=1097
+WORK root=1098
+WORK root=1099
+WORK root=1100
+SAVED root=1093 roots=1094/2048 leaves=1 root_min=0.28554928858234935
+SAVED root=1094 roots=1095/2048 leaves=1 root_min=0.28385458002319175
+SAVED root=1095 roots=1096/2048 leaves=1 root_min=0.28243254706567089
+SAVED root=1096 roots=1097/2048 leaves=1 root_min=0.28086848204623011
+SAVED root=1097 roots=1098/2048 leaves=1 root_min=0.27917553918036508
+SAVED root=1098 roots=1099/2048 leaves=1 root_min=0.27779767891301083
+WORK root=1101
+WORK root=1102
+WORK root=1103
+WORK root=1104
+WORK root=1105
+WORK root=1106
+SAVED root=1099 roots=1100/2048 leaves=1 root_min=0.27673993845219697
+SAVED root=1100 roots=1101/2048 leaves=1 root_min=0.27599927323030593
+SAVED root=1101 roots=1102/2048 leaves=1 root_min=0.27559470976896683
+SAVED root=1102 roots=1103/2048 leaves=1 root_min=0.27549534718476604
+SAVED root=1103 roots=1104/2048 leaves=1 root_min=0.27567737152763527
+SAVED root=1104 roots=1105/2048 leaves=1 root_min=0.27508939550442779
+WORK root=1107
+WORK root=1108
+WORK root=1109
+WORK root=1110
+WORK root=1111
+WORK root=1112
+SAVED root=1105 roots=1106/2048 leaves=1 root_min=0.27375993294835826
+SAVED root=1106 roots=1107/2048 leaves=1 root_min=0.27276929599770133
+SAVED root=1107 roots=1108/2048 leaves=1 root_min=0.27213166309888337
+SAVED root=1108 roots=1109/2048 leaves=1 root_min=0.2718970682308478
+SAVED root=1109 roots=1110/2048 leaves=1 root_min=0.27208501539664243
+WORK root=1113
+WORK root=1114
+WORK root=1115
+WORK root=1116
+WORK root=1117
+SAVED root=1110 roots=1111/2048 leaves=1 root_min=0.27269646099929351
+SAVED root=1111 roots=1112/2048 leaves=1 root_min=0.2737236713133086
+SAVED root=1112 roots=1113/2048 leaves=1 root_min=0.27473544357615653
+SAVED root=1113 roots=1114/2048 leaves=1 root_min=0.27572598234842749
+SAVED root=1114 roots=1115/2048 leaves=1 root_min=0.27710572649497145
+SAVED root=1115 roots=1116/2048 leaves=1 root_min=0.27885230002136768
+SAVED root=1116 roots=1117/2048 leaves=1 root_min=0.28094988128074577
+WORK root=1118
+WORK root=1119
+WORK root=1120
+WORK root=1121
+WORK root=1122
+WORK root=1123
+WORK root=1124
+SAVED root=1117 roots=1118/2048 leaves=1 root_min=0.28338232194132712
+SAVED root=1118 roots=1119/2048 leaves=1 root_min=0.28611758976585289
+SAVED root=1119 roots=1120/2048 leaves=1 root_min=0.28911296460416658
+SAVED root=1120 roots=1121/2048 leaves=1 root_min=0.29024523696891957
+SAVED root=1121 roots=1122/2048 leaves=1 root_min=0.2888278669199969
+WORK root=1125
+WORK root=1126
+WORK root=1127
+WORK root=1128
+WORK root=1129
+SAVED root=1122 roots=1123/2048 leaves=1 root_min=0.28739566967371494
+SAVED root=1123 roots=1124/2048 leaves=1 root_min=0.28619090981345741
+SAVED root=1124 roots=1125/2048 leaves=1 root_min=0.2852510460957377
+SAVED root=1125 roots=1126/2048 leaves=1 root_min=0.28458851649172978
+SAVED root=1126 roots=1127/2048 leaves=1 root_min=0.28420915054192353
+WORK root=1130
+WORK root=1131
+WORK root=1132
+WORK root=1133
+WORK root=1134
+SAVED root=1127 roots=1128/2048 leaves=1 root_min=0.28411211798087521
+SAVED root=1128 roots=1129/2048 leaves=1 root_min=0.28387749617473657
+SAVED root=1129 roots=1130/2048 leaves=1 root_min=0.283503336268358
+SAVED root=1130 roots=1131/2048 leaves=1 root_min=0.28341094712411624
+SAVED root=1131 roots=1132/2048 leaves=1 root_min=0.28358918453361542
+WORK root=1135
+WORK root=1136
+WORK root=1137
+WORK root=1138
+WORK root=1139
+SAVED root=1132 roots=1133/2048 leaves=1 root_min=0.2840303448838199
+SAVED root=1133 roots=1134/2048 leaves=1 root_min=0.28473906810144595
+SAVED root=1134 roots=1135/2048 leaves=1 root_min=0.28567465746175236
+SAVED root=1135 roots=1136/2048 leaves=1 root_min=0.28679689793960988
+SAVED root=1136 roots=1137/2048 leaves=1 root_min=0.28712360210093291
+SAVED root=1137 roots=1138/2048 leaves=1 root_min=0.28667517585284036
+WORK root=1140
+WORK root=1141
+WORK root=1142
+WORK root=1143
+WORK root=1144
+WORK root=1145
+SAVED root=1138 roots=1139/2048 leaves=1 root_min=0.28643813547076291
+SAVED root=1139 roots=1140/2048 leaves=1 root_min=0.28642016089931144
+SAVED root=1140 roots=1141/2048 leaves=1 root_min=0.28665940626816466
+SAVED root=1141 roots=1142/2048 leaves=1 root_min=0.28716634032987909
+SAVED root=1142 roots=1143/2048 leaves=1 root_min=0.28793545993707725
+WORK root=1146
+WORK root=1147
+WORK root=1148
+WORK root=1149
+WORK root=1150
+SAVED root=1143 roots=1144/2048 leaves=1 root_min=0.28895443634210538
+SAVED root=1144 roots=1145/2048 leaves=1 root_min=0.2897890584776367
+SAVED root=1145 roots=1146/2048 leaves=1 root_min=0.29043401850185341
+SAVED root=1146 roots=1147/2048 leaves=1 root_min=0.2913032994304684
+SAVED root=1147 roots=1148/2048 leaves=1 root_min=0.29238607226056013
+SAVED root=1148 roots=1149/2048 leaves=1 root_min=0.29367039596582345
+WORK root=1151
+WORK root=1152
+WORK root=1153
+WORK root=1154
+WORK root=1155
+WORK root=1156
+SAVED root=1149 roots=1150/2048 leaves=1 root_min=0.29514912333036825
+SAVED root=1150 roots=1151/2048 leaves=1 root_min=0.29680192881589829
+SAVED root=1151 roots=1152/2048 leaves=1 root_min=0.29838339489444421
+SAVED root=1152 roots=1153/2048 leaves=1 root_min=0.28931531418293982
+SAVED root=1153 roots=1154/2048 leaves=1 root_min=0.28643587610653465
+WORK root=1157
+WORK root=1158
+WORK root=1159
+WORK root=1160
+WORK root=1161
+SAVED root=1154 roots=1155/2048 leaves=1 root_min=0.28371169882624947
+SAVED root=1155 roots=1156/2048 leaves=1 root_min=0.28118197737635331
+SAVED root=1156 roots=1157/2048 leaves=1 root_min=0.27888048232540696
+SAVED root=1157 roots=1158/2048 leaves=1 root_min=0.27683486019864523
+SAVED root=1158 roots=1159/2048 leaves=1 root_min=0.27506612955568133
+SAVED root=1159 roots=1160/2048 leaves=1 root_min=0.27358837825034371
+WORK root=1162
+WORK root=1163
+WORK root=1164
+WORK root=1165
+WORK root=1166
+WORK root=1167
+SAVED root=1160 roots=1161/2048 leaves=1 root_min=0.27195412034994371
+SAVED root=1161 roots=1162/2048 leaves=1 root_min=0.27017735199009613
+SAVED root=1162 roots=1163/2048 leaves=1 root_min=0.26873770658060131
+SAVED root=1163 roots=1164/2048 leaves=1 root_min=0.26764120400825836
+SAVED root=1164 roots=1165/2048 leaves=1 root_min=0.2668843366268307
+SAVED root=1165 roots=1166/2048 leaves=1 root_min=0.26648787086424985
+SAVED root=1166 roots=1167/2048 leaves=1 root_min=0.26639272672033287
+WORK root=1168
+WORK root=1169
+WORK root=1170
+WORK root=1171
+WORK root=1172
+WORK root=1173
+WORK root=1174
+SAVED root=1167 roots=1168/2048 leaves=1 root_min=0.26656241885742271
+SAVED root=1168 roots=1169/2048 leaves=1 root_min=0.2659006544171757
+SAVED root=1169 roots=1170/2048 leaves=1 root_min=0.26444658920340225
+SAVED root=1170 roots=1171/2048 leaves=1 root_min=0.26333713198341768
+SAVED root=1172 roots=1172/2048 leaves=1 root_min=0.26224968309206653
+WORK root=1175
+WORK root=1176
+WORK root=1177
+WORK root=1178
+WORK root=1179
+SAVED root=1171 roots=1173/2048 leaves=1 root_min=0.26257985698007524
+SAVED root=1173 roots=1174/2048 leaves=1 root_min=0.26237425877310933
+SAVED root=1174 roots=1175/2048 leaves=1 root_min=0.26295473474011744
+SAVED root=1175 roots=1176/2048 leaves=1 root_min=0.26398282177612054
+SAVED root=1176 roots=1177/2048 leaves=1 root_min=0.26499555592078405
+WORK root=1180
+WORK root=1181
+WORK root=1182
+WORK root=1183
+WORK root=1184
+SAVED root=1177 roots=1178/2048 leaves=1 root_min=0.26598418519016304
+SAVED root=1178 roots=1179/2048 leaves=1 root_min=0.26739250315810326
+SAVED root=1179 roots=1180/2048 leaves=1 root_min=0.26919592220117133
+SAVED root=1180 roots=1181/2048 leaves=1 root_min=0.27137753296894629
+SAVED root=1181 roots=1182/2048 leaves=1 root_min=0.27391983207813164
+WORK root=1185
+WORK root=1186
+WORK root=1187
+WORK root=1188
+WORK root=1189
+SAVED root=1182 roots=1183/2048 leaves=1 root_min=0.27678824149684944
+SAVED root=1183 roots=1184/2048 leaves=1 root_min=0.27993688948266071
+SAVED root=1184 roots=1185/2048 leaves=1 root_min=0.28119021123190968
+SAVED root=1185 roots=1186/2048 leaves=1 root_min=0.27980584216320109
+WORK root=1190
+WORK root=1191
+WORK root=1192
+WORK root=1193
+SAVED root=1186 roots=1187/2048 leaves=1 root_min=0.27840070848991794
+SAVED root=1187 roots=1188/2048 leaves=1 root_min=0.2772354246406461
+SAVED root=1188 roots=1189/2048 leaves=1 root_min=0.27635172771083771
+SAVED root=1189 roots=1190/2048 leaves=1 root_min=0.27576256327708748
+SAVED root=1190 roots=1191/2048 leaves=1 root_min=0.27547389677346679
+SAVED root=1191 roots=1192/2048 leaves=1 root_min=0.27548462042827071
+WORK root=1194
+WORK root=1195
+WORK root=1196
+WORK root=1197
+WORK root=1198
+WORK root=1199
+SAVED root=1192 roots=1193/2048 leaves=1 root_min=0.27534129575241217
+SAVED root=1193 roots=1194/2048 leaves=1 root_min=0.27504062260156059
+SAVED root=1194 roots=1195/2048 leaves=1 root_min=0.27503698631314655
+SAVED root=1195 roots=1196/2048 leaves=1 root_min=0.2753180916118998
+WORK root=1200
+WORK root=1201
+WORK root=1202
+WORK root=1203
+SAVED root=1196 roots=1197/2048 leaves=1 root_min=0.27587596355745059
+SAVED root=1197 roots=1198/2048 leaves=1 root_min=0.27671578736614139
+SAVED root=1198 roots=1199/2048 leaves=1 root_min=0.27777238916534802
+SAVED root=1199 roots=1200/2048 leaves=1 root_min=0.27898667000700872
+SAVED root=1200 roots=1201/2048 leaves=1 root_min=0.27934193395160611
+WORK root=1204
+WORK root=1205
+WORK root=1206
+WORK root=1207
+WORK root=1208
+SAVED root=1201 roots=1202/2048 leaves=1 root_min=0.27887135827357351
+SAVED root=1202 roots=1203/2048 leaves=1 root_min=0.2786034257291603
+SAVED root=1203 roots=1204/2048 leaves=1 root_min=0.27854199348166159
+SAVED root=1205 roots=1205/2048 leaves=1 root_min=0.27923416948630259
+WORK root=1209
+WORK root=1210
+WORK root=1211
+WORK root=1212
+SAVED root=1204 roots=1206/2048 leaves=1 root_min=0.27874672663173261
+SAVED root=1206 roots=1207/2048 leaves=1 root_min=0.27999799427758304
+SAVED root=1207 roots=1208/2048 leaves=1 root_min=0.28102448305817851
+SAVED root=1208 roots=1209/2048 leaves=1 root_min=0.28184567225008772
+WORK root=1213
+WORK root=1214
+WORK root=1215
+WORK root=1216
+SAVED root=1209 roots=1210/2048 leaves=1 root_min=0.28245278728170353
+SAVED root=1210 roots=1211/2048 leaves=1 root_min=0.28329513702006964
+SAVED root=1211 roots=1212/2048 leaves=1 root_min=0.28436092150735254
+SAVED root=1212 roots=1213/2048 leaves=1 root_min=0.28563704889257058
+SAVED root=1213 roots=1214/2048 leaves=1 root_min=0.28711599394386633
+SAVED root=1214 roots=1215/2048 leaves=1 root_min=0.28877608829104751
+WORK root=1217
+WORK root=1218
+WORK root=1219
+WORK root=1220
+WORK root=1221
+WORK root=1222
+SAVED root=1215 roots=1216/2048 leaves=1 root_min=0.29035224835362855
+SAVED root=1216 roots=1217/2048 leaves=1 root_min=0.28040817196950318
+SAVED root=1217 roots=1218/2048 leaves=1 root_min=0.27738199684363574
+SAVED root=1218 roots=1219/2048 leaves=1 root_min=0.27451789496429124
+SAVED root=1219 roots=1220/2048 leaves=1 root_min=0.27185819193383987
+WORK root=1223
+WORK root=1224
+WORK root=1225
+WORK root=1226
+WORK root=1227
+SAVED root=1220 roots=1221/2048 leaves=1 root_min=0.26943954691618743
+SAVED root=1221 roots=1222/2048 leaves=1 root_min=0.26729216568129588
+SAVED root=1222 roots=1223/2048 leaves=1 root_min=0.2654392223238079
+SAVED root=1223 roots=1224/2048 leaves=1 root_min=0.26389649405591498
+SAVED root=1224 roots=1225/2048 leaves=1 root_min=0.26218199200523001
+SAVED root=1225 roots=1226/2048 leaves=1 root_min=0.26031072657767351
+WORK root=1228
+WORK root=1229
+WORK root=1230
+WORK root=1231
+WORK root=1232
+WORK root=1233
+SAVED root=1226 roots=1227/2048 leaves=1 root_min=0.25880026680169643
+SAVED root=1227 roots=1228/2048 leaves=1 root_min=0.25765784752042309
+SAVED root=1228 roots=1229/2048 leaves=1 root_min=0.25687940964560374
+SAVED root=1229 roots=1230/2048 leaves=1 root_min=0.25648775620555664
+SAVED root=1230 roots=1231/2048 leaves=1 root_min=0.25639096942995176
+SAVED root=1231 roots=1232/2048 leaves=1 root_min=0.25654474474468902
+WORK root=1234
+WORK root=1235
+WORK root=1236
+WORK root=1237
+WORK root=1238
+WORK root=1239
+SAVED root=1232 roots=1233/2048 leaves=1 root_min=0.25580025621625957
+SAVED root=1233 roots=1234/2048 leaves=1 root_min=0.25420927267327209
+SAVED root=1234 roots=1235/2048 leaves=1 root_min=0.252969845451538
+SAVED root=1235 roots=1236/2048 leaves=1 root_min=0.25208172667899298
+SAVED root=1236 roots=1237/2048 leaves=1 root_min=0.2516469358743057
+SAVED root=1237 roots=1238/2048 leaves=1 root_min=0.25170200113730645
+WORK root=1240
+WORK root=1241
+WORK root=1242
+WORK root=1243
+WORK root=1244
+WORK root=1245
+SAVED root=1238 roots=1239/2048 leaves=1 root_min=0.25224824086097986
+SAVED root=1239 roots=1240/2048 leaves=1 root_min=0.25327670372965938
+SAVED root=1240 roots=1241/2048 leaves=1 root_min=0.25429065683461399
+SAVED root=1241 roots=1242/2048 leaves=1 root_min=0.25527927340779732
+SAVED root=1242 roots=1243/2048 leaves=1 root_min=0.25671991553741491
+SAVED root=1243 roots=1244/2048 leaves=1 root_min=0.25858587161829694
+WORK root=1246
+WORK root=1247
+WORK root=1248
+WORK root=1249
+WORK root=1250
+WORK root=1251
+SAVED root=1244 roots=1245/2048 leaves=1 root_min=0.26085897069789965
+SAVED root=1245 roots=1246/2048 leaves=1 root_min=0.26352012500135302
+SAVED root=1246 roots=1247/2048 leaves=1 root_min=0.26653186574838272
+SAVED root=1247 roots=1248/2048 leaves=1 root_min=0.26984481745895739
+SAVED root=1248 roots=1249/2048 leaves=1 root_min=0.27123330107129767
+SAVED root=1249 roots=1250/2048 leaves=1 root_min=0.26989748822837833
+WORK root=1252
+WORK root=1253
+WORK root=1254
+WORK root=1255
+WORK root=1256
+WORK root=1257
+SAVED root=1250 roots=1251/2048 leaves=1 root_min=0.26853144245044169
+SAVED root=1251 roots=1252/2048 leaves=1 root_min=0.26741677515008921
+SAVED root=1252 roots=1253/2048 leaves=1 root_min=0.26660071389106055
+SAVED root=1253 roots=1254/2048 leaves=1 root_min=0.26609681036870148
+SAVED root=1254 roots=1255/2048 leaves=1 root_min=0.26591125381391284
+SAVED root=1255 roots=1256/2048 leaves=1 root_min=0.2660427267632699
+WORK root=1258
+WORK root=1259
+WORK root=1260
+WORK root=1261
+WORK root=1262
+WORK root=1263
+SAVED root=1256 roots=1257/2048 leaves=1 root_min=0.2660024185298776
+SAVED root=1257 roots=1258/2048 leaves=1 root_min=0.26578546982283091
+SAVED root=1258 roots=1259/2048 leaves=1 root_min=0.26588126285388047
+SAVED root=1259 roots=1260/2048 leaves=1 root_min=0.26627622355567371
+SAVED root=1260 roots=1261/2048 leaves=1 root_min=0.2669622207286324
+WORK root=1264
+WORK root=1265
+WORK root=1266
+WORK root=1267
+WORK root=1268
+SAVED root=1261 roots=1262/2048 leaves=1 root_min=0.26794516355403625
+SAVED root=1262 roots=1263/2048 leaves=1 root_min=0.269132061038168
+SAVED root=1263 roots=1264/2048 leaves=1 root_min=0.27044798613813364
+SAVED root=1264 roots=1265/2048 leaves=1 root_min=0.27083573615813561
+SAVED root=1265 roots=1266/2048 leaves=1 root_min=0.27034432880529702
+SAVED root=1266 roots=1267/2048 leaves=1 root_min=0.27004557204596746
+WORK root=1269
+WORK root=1270
+WORK root=1271
+WORK root=1272
+WORK root=1273
+WORK root=1274
+SAVED root=1267 roots=1268/2048 leaves=1 root_min=0.26993976150266674
+SAVED root=1268 roots=1269/2048 leaves=1 root_min=0.27010953154783751
+SAVED root=1269 roots=1270/2048 leaves=1 root_min=0.27057773041809979
+SAVED root=1270 roots=1271/2048 leaves=1 root_min=0.27133700724824472
+SAVED root=1271 roots=1272/2048 leaves=1 root_min=0.27237200429689989
+SAVED root=1272 roots=1273/2048 leaves=1 root_min=0.27317843122574814
+WORK root=1275
+WORK root=1276
+WORK root=1277
+WORK root=1278
+WORK root=1279
+WORK root=1280
+SAVED root=1273 roots=1274/2048 leaves=1 root_min=0.27374493366320335
+SAVED root=1274 roots=1275/2048 leaves=1 root_min=0.27455675994197254
+SAVED root=1275 roots=1276/2048 leaves=1 root_min=0.27560154405326959
+SAVED root=1276 roots=1277/2048 leaves=1 root_min=0.27686478514516599
+SAVED root=1277 roots=1278/2048 leaves=1 root_min=0.27833848708744785
+SAVED root=1278 roots=1279/2048 leaves=1 root_min=0.27999931164813485
+WORK root=1281
+WORK root=1282
+WORK root=1283
+WORK root=1284
+WORK root=1285
+WORK root=1286
+SAVED root=1279 roots=1280/2048 leaves=1 root_min=0.2815587850475188
+SAVED root=1280 roots=1281/2048 leaves=1 root_min=0.27057274560533928
+SAVED root=1281 roots=1282/2048 leaves=1 root_min=0.26738718787344762
+SAVED root=1282 roots=1283/2048 leaves=1 root_min=0.26436963841859101
+SAVED root=1283 roots=1284/2048 leaves=1 root_min=0.26156595586236908
+SAVED root=1284 roots=1285/2048 leaves=1 root_min=0.25901610299222594
+WORK root=1287
+WORK root=1288
+WORK root=1289
+WORK root=1290
+WORK root=1291
+WORK root=1292
+SAVED root=1285 roots=1286/2048 leaves=1 root_min=0.25675326099649298
+SAVED root=1286 roots=1287/2048 leaves=1 root_min=0.25480316600918118
+SAVED root=1287 roots=1288/2048 leaves=1 root_min=0.25318367025067895
+SAVED root=1288 roots=1289/2048 leaves=1 root_min=0.25137641624241003
+SAVED root=1289 roots=1290/2048 leaves=1 root_min=0.24939766138675135
+WORK root=1293
+WORK root=1294
+WORK root=1295
+WORK root=1296
+WORK root=1297
+SAVED root=1290 roots=1291/2048 leaves=1 root_min=0.24780547498561184
+SAVED root=1291 roots=1292/2048 leaves=1 root_min=0.24660861839464371
+SAVED root=1292 roots=1293/2048 leaves=1 root_min=0.24580235653904747
+SAVED root=1293 roots=1294/2048 leaves=1 root_min=0.24541190312999678
+SAVED root=1294 roots=1295/2048 leaves=1 root_min=0.24530810115720586
+SAVED root=1295 roots=1296/2048 leaves=1 root_min=0.24543975906345733
+WORK root=1298
+WORK root=1299
+WORK root=1300
+WORK root=1301
+WORK root=1302
+WORK root=1303
+SAVED root=1296 roots=1297/2048 leaves=1 root_min=0.24460153848066485
+SAVED root=1297 roots=1298/2048 leaves=1 root_min=0.24285848655584014
+SAVED root=1298 roots=1299/2048 leaves=1 root_min=0.24147537053602725
+SAVED root=1299 roots=1300/2048 leaves=1 root_min=0.24044236117711643
+SAVED root=1300 roots=1301/2048 leaves=1 root_min=0.23989154848164995
+SAVED root=1301 roots=1302/2048 leaves=1 root_min=0.23986934549057609
+WORK root=1304
+WORK root=1305
+WORK root=1306
+WORK root=1307
+WORK root=1308
+WORK root=1309
+SAVED root=1302 roots=1303/2048 leaves=1 root_min=0.2403772125396072
+SAVED root=1303 roots=1304/2048 leaves=1 root_min=0.24140540513731262
+SAVED root=1304 roots=1305/2048 leaves=1 root_min=0.24242033632563148
+SAVED root=1306 roots=1306/2048 leaves=1 root_min=0.24489086474005711
+SAVED root=1307 roots=1307/2048 leaves=1 root_min=0.24682695538934657
+WORK root=1310
+WORK root=1311
+WORK root=1312
+WORK root=1313
+WORK root=1314
+SAVED root=1305 roots=1308/2048 leaves=1 root_min=0.24341267831182389
+SAVED root=1308 roots=1309/2048 leaves=1 root_min=0.24920129066496138
+SAVED root=1309 roots=1310/2048 leaves=1 root_min=0.25199289123832874
+SAVED root=1310 roots=1311/2048 leaves=1 root_min=0.25516094912011811
+SAVED root=1311 roots=1312/2048 leaves=1 root_min=0.2586521399919296
+SAVED root=1312 roots=1313/2048 leaves=1 root_min=0.26019299836143439
+WORK root=1315
+WORK root=1316
+WORK root=1317
+WORK root=1318
+WORK root=1319
+WORK root=1320
+SAVED root=1313 roots=1314/2048 leaves=1 root_min=0.25892446941253194
+SAVED root=1314 roots=1315/2048 leaves=1 root_min=0.25761187023579846
+SAVED root=1315 roots=1316/2048 leaves=1 root_min=0.25656096733447864
+SAVED root=1316 roots=1317/2048 leaves=1 root_min=0.25582607503286781
+SAVED root=1317 roots=1318/2048 leaves=1 root_min=0.25542148012274118
+SAVED root=1318 roots=1319/2048 leaves=1 root_min=0.25535371289634701
+WORK root=1321
+WORK root=1322
+WORK root=1323
+WORK root=1324
+WORK root=1325
+WORK root=1326
+SAVED root=1319 roots=1320/2048 leaves=1 root_min=0.25562133982313517
+SAVED root=1320 roots=1321/2048 leaves=1 root_min=0.25569813545086839
+SAVED root=1321 roots=1322/2048 leaves=1 root_min=0.2555774289703453
+SAVED root=1322 roots=1323/2048 leaves=1 root_min=0.25578572976063352
+SAVED root=1323 roots=1324/2048 leaves=1 root_min=0.25630801632253619
+SAVED root=1324 roots=1325/2048 leaves=1 root_min=0.25713615983867544
+SAVED root=1325 roots=1326/2048 leaves=1 root_min=0.25827701815212956
+WORK root=1327
+WORK root=1328
+WORK root=1329
+WORK root=1330
+WORK root=1331
+WORK root=1332
+WORK root=1333
+SAVED root=1326 roots=1327/2048 leaves=1 root_min=0.25960743854138524
+SAVED root=1327 roots=1328/2048 leaves=1 root_min=0.26103458472776475
+SAVED root=1328 roots=1329/2048 leaves=1 root_min=0.26145941017485869
+SAVED root=1329 roots=1330/2048 leaves=1 root_min=0.26094889111429964
+SAVED root=1330 roots=1331/2048 leaves=1 root_min=0.26061931097247992
+SAVED root=1331 roots=1332/2048 leaves=1 root_min=0.26046783000155166
+WORK root=1334
+WORK root=1335
+WORK root=1336
+WORK root=1337
+WORK root=1338
+WORK root=1339
+SAVED root=1332 roots=1333/2048 leaves=1 root_min=0.26060196086467391
+SAVED root=1333 roots=1334/2048 leaves=1 root_min=0.26105114538797869
+SAVED root=1334 roots=1335/2048 leaves=1 root_min=0.26180675887439214
+SAVED root=1335 roots=1336/2048 leaves=1 root_min=0.2628514901347479
+SAVED root=1336 roots=1337/2048 leaves=1 root_min=0.26364079697833542
+SAVED root=1337 roots=1338/2048 leaves=1 root_min=0.2641647534848881
+WORK root=1340
+WORK root=1341
+WORK root=1342
+WORK root=1343
+WORK root=1344
+WORK root=1345
+SAVED root=1338 roots=1339/2048 leaves=1 root_min=0.26494211671980783
+SAVED root=1339 roots=1340/2048 leaves=1 root_min=0.26596143724917526
+SAVED root=1340 roots=1341/2048 leaves=1 root_min=0.26720647092136995
+SAVED root=1341 roots=1342/2048 leaves=1 root_min=0.26866863202756597
+SAVED root=1342 roots=1343/2048 leaves=1 root_min=0.27032247283399702
+SAVED root=1343 roots=1344/2048 leaves=1 root_min=0.27185155005148798
+WORK root=1346
+WORK root=1347
+WORK root=1348
+WORK root=1349
+WORK root=1350
+WORK root=1351
+SAVED root=1344 roots=1345/2048 leaves=1 root_min=0.25961127854867849
+SAVED root=1345 roots=1346/2048 leaves=1 root_min=0.25625035340849123
+SAVED root=1346 roots=1347/2048 leaves=1 root_min=0.253062170041773
+SAVED root=1347 roots=1348/2048 leaves=1 root_min=0.25009662101675828
+SAVED root=1348 roots=1349/2048 leaves=1 root_min=0.24739749737118061
+SAVED root=1349 roots=1350/2048 leaves=1 root_min=0.24500149092463192
+WORK root=1352
+WORK root=1353
+WORK root=1354
+WORK root=1355
+WORK root=1356
+WORK root=1357
+SAVED root=1350 roots=1351/2048 leaves=1 root_min=0.24293743262272444
+SAVED root=1351 roots=1352/2048 leaves=1 root_min=0.24122576557753389
+SAVED root=1352 roots=1353/2048 leaves=1 root_min=0.23930977803865439
+SAVED root=1353 roots=1354/2048 leaves=1 root_min=0.23720729613836883
+SAVED root=1354 roots=1355/2048 leaves=1 root_min=0.23551981365286845
+SAVED root=1355 roots=1356/2048 leaves=1 root_min=0.23425805358997431
+WORK root=1358
+WORK root=1359
+WORK root=1360
+WORK root=1361
+WORK root=1362
+WORK root=1363
+SAVED root=1356 roots=1357/2048 leaves=1 root_min=0.23341643069172308
+SAVED root=1357 roots=1358/2048 leaves=1 root_min=0.23302211112922916
+SAVED root=1358 roots=1359/2048 leaves=1 root_min=0.23290553987691531
+SAVED root=1359 roots=1360/2048 leaves=1 root_min=0.23300724217666624
+SAVED root=1360 roots=1361/2048 leaves=1 root_min=0.23206149682862037
+SAVED root=1361 roots=1362/2048 leaves=1 root_min=0.23014735066236319
+WORK root=1364
+WORK root=1365
+WORK root=1366
+WORK root=1367
+WORK root=1368
+WORK root=1369
+SAVED root=1362 roots=1363/2048 leaves=1 root_min=0.22860339634536964
+SAVED root=1363 roots=1364/2048 leaves=1 root_min=0.22740765236839844
+SAVED root=1364 roots=1365/2048 leaves=1 root_min=0.22672627902150122
+SAVED root=1365 roots=1366/2048 leaves=1 root_min=0.22661696077304994
+SAVED root=1366 roots=1367/2048 leaves=1 root_min=0.2270812784621854
+WORK root=1370
+WORK root=1371
+WORK root=1372
+WORK root=1373
+WORK root=1374
+SAVED root=1367 roots=1368/2048 leaves=1 root_min=0.2281085271361033
+SAVED root=1368 roots=1369/2048 leaves=1 root_min=0.2291260388792884
+SAVED root=1369 roots=1370/2048 leaves=1 root_min=0.23012634323482672
+SAVED root=1371 roots=1371/2048 leaves=1 root_min=0.23366625354406717
+SAVED root=1372 roots=1372/2048 leaves=1 root_min=0.23615490239836273
+SAVED root=1373 roots=1373/2048 leaves=1 root_min=0.23909222726303492
+WORK root=1375
+WORK root=1376
+WORK root=1377
+WORK root=1378
+WORK root=1379
+WORK root=1380
+SAVED root=1370 roots=1374/2048 leaves=1 root_min=0.23164958066510027
+SAVED root=1374 roots=1375/2048 leaves=1 root_min=0.24243347689370565
+SAVED root=1375 roots=1376/2048 leaves=1 root_min=0.2461207984337484
+SAVED root=1376 roots=1377/2048 leaves=1 root_min=0.2478354082696162
+SAVED root=1377 roots=1378/2048 leaves=1 root_min=0.24665708499763178
+SAVED root=1378 roots=1379/2048 leaves=1 root_min=0.2454153065109656
+WORK root=1381
+WORK root=1382
+WORK root=1383
+WORK root=1384
+WORK root=1385
+WORK root=1386
+SAVED root=1379 roots=1380/2048 leaves=1 root_min=0.24444385083359382
+SAVED root=1380 roots=1381/2048 leaves=1 root_min=0.24380624048015243
+SAVED root=1381 roots=1382/2048 leaves=1 root_min=0.24351767200452601
+SAVED root=1382 roots=1383/2048 leaves=1 root_min=0.24358517815747355
+SAVED root=1383 roots=1384/2048 leaves=1 root_min=0.24400734206129904
+SAVED root=1384 roots=1385/2048 leaves=1 root_min=0.24421829437451309
+WORK root=1387
+WORK root=1388
+WORK root=1389
+WORK root=1390
+WORK root=1391
+WORK root=1392
+SAVED root=1385 roots=1386/2048 leaves=1 root_min=0.24420924373019859
+SAVED root=1386 roots=1387/2048 leaves=1 root_min=0.24454618019692509
+SAVED root=1387 roots=1388/2048 leaves=1 root_min=0.24521240754092627
+SAVED root=1388 roots=1389/2048 leaves=1 root_min=0.24620002348697717
+SAVED root=1389 roots=1390/2048 leaves=1 root_min=0.2475160806281349
+SAVED root=1390 roots=1391/2048 leaves=1 root_min=0.24900745664215551
+WORK root=1393
+WORK root=1394
+WORK root=1395
+WORK root=1396
+WORK root=1397
+WORK root=1398
+SAVED root=1391 roots=1392/2048 leaves=1 root_min=0.25055727441920839
+SAVED root=1392 roots=1393/2048 leaves=1 root_min=0.2510246123372728
+SAVED root=1393 roots=1394/2048 leaves=1 root_min=0.25049729205940685
+SAVED root=1394 roots=1395/2048 leaves=1 root_min=0.25013684666511715
+SAVED root=1395 roots=1396/2048 leaves=1 root_min=0.24993803003187925
+WORK root=1399
+WORK root=1400
+WORK root=1401
+WORK root=1402
+WORK root=1403
+SAVED root=1396 roots=1397/2048 leaves=1 root_min=0.25003569422648708
+SAVED root=1397 roots=1398/2048 leaves=1 root_min=0.25046621698901039
+SAVED root=1398 roots=1399/2048 leaves=1 root_min=0.25121937517995346
+SAVED root=1399 roots=1400/2048 leaves=1 root_min=0.25227550261566534
+SAVED root=1400 roots=1401/2048 leaves=1 root_min=0.25304670822025477
+SAVED root=1401 roots=1402/2048 leaves=1 root_min=0.25352493756135708
+SAVED root=1402 roots=1403/2048 leaves=1 root_min=0.25426362092538313
+WORK root=1404
+WORK root=1405
+WORK root=1406
+WORK root=1407
+WORK root=1408
+WORK root=1409
+WORK root=1410
+SAVED root=1403 roots=1404/2048 leaves=1 root_min=0.25525256860454187
+SAVED root=1404 roots=1405/2048 leaves=1 root_min=0.25647334974999869
+SAVED root=1405 roots=1406/2048 leaves=1 root_min=0.25791663310100466
+SAVED root=1406 roots=1407/2048 leaves=1 root_min=0.25955424831010587
+SAVED root=1407 roots=1408/2048 leaves=1 root_min=0.2610361311280272
+WORK root=1411
+WORK root=1412
+WORK root=1413
+WORK root=1414
+WORK root=1415
+SAVED root=1408 roots=1409/2048 leaves=1 root_min=0.24726412719013807
+SAVED root=1409 roots=1410/2048 leaves=1 root_min=0.24370730722181716
+SAVED root=1410 roots=1411/2048 leaves=1 root_min=0.2403262300082184
+SAVED root=1411 roots=1412/2048 leaves=1 root_min=0.23717545698848691
+SAVED root=1412 roots=1413/2048 leaves=1 root_min=0.23430328622159413
+SAVED root=1413 roots=1414/2048 leaves=1 root_min=0.23175062815921044
+WORK root=1416
+WORK root=1417
+WORK root=1418
+WORK root=1419
+WORK root=1420
+WORK root=1421
+SAVED root=1414 roots=1415/2048 leaves=1 root_min=0.22955013004901992
+SAVED root=1415 roots=1416/2048 leaves=1 root_min=0.22772554153624353
+SAVED root=1416 roots=1417/2048 leaves=1 root_min=0.22567974121631396
+SAVED root=1417 roots=1418/2048 leaves=2 root_min=0.2638836989206641
+SAVED root=1418 roots=1419/2048 leaves=2 root_min=0.26159680782323025
+SAVED root=1419 roots=1420/2048 leaves=2 root_min=0.25988059755950654
+WORK root=1422
+WORK root=1423
+WORK root=1424
+WORK root=1425
+WORK root=1426
+WORK root=1427
+SAVED root=1420 roots=1421/2048 leaves=2 root_min=0.2587393109863792
+SAVED root=1421 roots=1422/2048 leaves=2 root_min=0.25819164006346285
+SAVED root=1422 roots=1423/2048 leaves=2 root_min=0.25809291784372795
+SAVED root=1423 roots=1424/2048 leaves=2 root_min=0.25838385946359788
+SAVED root=1424 roots=1425/2048 leaves=2 root_min=0.25721335651876942
+SAVED root=1425 roots=1426/2048 leaves=2 root_min=0.25466333628859472
+WORK root=1428
+WORK root=1429
+WORK root=1430
+WORK root=1431
+WORK root=1432
+WORK root=1433
+SAVED root=1426 roots=1427/2048 leaves=2 root_min=0.25265958608806421
+SAVED root=1427 roots=1428/2048 leaves=2 root_min=0.25120018058443472
+SAVED root=1428 roots=1429/2048 leaves=2 root_min=0.25043709626338345
+SAVED root=1429 roots=1430/2048 leaves=2 root_min=0.25042451606976879
+SAVED root=1430 roots=1431/2048 leaves=2 root_min=0.2511645751296715
+SAVED root=1431 roots=1432/2048 leaves=2 root_min=0.25264451161178836
+WORK root=1434
+WORK root=1435
+WORK root=1436
+WORK root=1437
+WORK root=1438
+WORK root=1439
+SAVED root=1432 roots=1433/2048 leaves=2 root_min=0.2540428023415498
+SAVED root=1433 roots=1434/2048 leaves=2 root_min=0.25535252717458312
+SAVED root=1434 roots=1435/2048 leaves=2 root_min=0.25735645182395167
+SAVED root=1435 roots=1436/2048 leaves=2 root_min=0.26002959403092762
+SAVED root=1436 roots=1437/2048 leaves=2 root_min=0.26334672327464625
+WORK root=1440
+WORK root=1441
+WORK root=1442
+WORK root=1443
+WORK root=1444
+SAVED root=1437 roots=1438/2048 leaves=2 root_min=0.26727459301704298
+SAVED root=1438 roots=1439/2048 leaves=1 root_min=0.2280296649037325
+SAVED root=1439 roots=1440/2048 leaves=1 root_min=0.23193668764531594
+SAVED root=1440 roots=1441/2048 leaves=1 root_min=0.2338522290280578
+SAVED root=1441 roots=1442/2048 leaves=1 root_min=0.23279268266784636
+SAVED root=1442 roots=1443/2048 leaves=1 root_min=0.23164298893839191
+WORK root=1445
+WORK root=1446
+WORK root=1447
+WORK root=1448
+WORK root=1449
+WORK root=1450
+SAVED root=1443 roots=1444/2048 leaves=1 root_min=0.23076986663023352
+SAVED root=1444 roots=1445/2048 leaves=1 root_min=0.23024888198992555
+SAVED root=1445 roots=1446/2048 leaves=1 root_min=0.23009638726154802
+SAVED root=1446 roots=1447/2048 leaves=1 root_min=0.23032014741283896
+SAVED root=1447 roots=1448/2048 leaves=1 root_min=0.23091895529498885
+WORK root=1451
+WORK root=1452
+WORK root=1453
+WORK root=1454
+WORK root=1455
+SAVED root=1448 roots=1449/2048 leaves=1 root_min=0.23128489738307834
+SAVED root=1449 roots=1450/2048 leaves=1 root_min=0.23140667935878956
+SAVED root=1450 roots=1451/2048 leaves=1 root_min=0.23189235329183039
+SAVED root=1451 roots=1452/2048 leaves=1 root_min=0.23272323186241578
+SAVED root=1452 roots=1453/2048 leaves=1 root_min=0.23389196349382724
+SAVED root=1453 roots=1454/2048 leaves=1 root_min=0.23540429074926317
+SAVED root=1454 roots=1455/2048 leaves=1 root_min=0.23707915575189092
+WORK root=1456
+WORK root=1457
+WORK root=1458
+WORK root=1459
+WORK root=1460
+WORK root=1461
+WORK root=1462
+SAVED root=1455 roots=1456/2048 leaves=1 root_min=0.23876553902015268
+SAVED root=1456 roots=1457/2048 leaves=1 root_min=0.2392819241143096
+SAVED root=1457 roots=1458/2048 leaves=1 root_min=0.23874098214868233
+SAVED root=1458 roots=1459/2048 leaves=1 root_min=0.23834960198994276
+SAVED root=1459 roots=1460/2048 leaves=1 root_min=0.23810141037205351
+SAVED root=1460 roots=1461/2048 leaves=1 root_min=0.23816175679861568
+WORK root=1463
+WORK root=1464
+WORK root=1465
+WORK root=1466
+WORK root=1467
+WORK root=1468
+SAVED root=1461 roots=1462/2048 leaves=1 root_min=0.23857432819258295
+SAVED root=1462 roots=1463/2048 leaves=1 root_min=0.23932687109397677
+SAVED root=1463 roots=1464/2048 leaves=1 root_min=0.24039683672277834
+SAVED root=1464 roots=1465/2048 leaves=1 root_min=0.24114943198860234
+SAVED root=1465 roots=1466/2048 leaves=1 root_min=0.24157797700986028
+WORK root=1469
+WORK root=1470
+WORK root=1471
+WORK root=1472
+WORK root=1473
+SAVED root=1466 roots=1467/2048 leaves=1 root_min=0.24227473205556549
+SAVED root=1467 roots=1468/2048 leaves=1 root_min=0.24322804187513025
+SAVED root=1468 roots=1469/2048 leaves=1 root_min=0.24441774078761697
+SAVED root=1469 roots=1470/2048 leaves=1 root_min=0.24583354045883521
+SAVED root=1470 roots=1471/2048 leaves=1 root_min=0.24744366774835169
+SAVED root=1471 roots=1472/2048 leaves=1 root_min=0.24885740706302256
+WORK root=1474
+WORK root=1475
+WORK root=1476
+WORK root=1477
+WORK root=1478
+WORK root=1479
+SAVED root=1472 roots=1473/2048 leaves=1 root_min=0.233181598586643
+SAVED root=1473 roots=1474/2048 leaves=1 root_min=0.22940188990783694
+SAVED root=1474 roots=1475/2048 leaves=1 root_min=0.22579829275277175
+SAVED root=1475 roots=1476/2048 leaves=2 root_min=0.26715599926384581
+SAVED root=1476 roots=1477/2048 leaves=2 root_min=0.26337806985314738
+SAVED root=1477 roots=1478/2048 leaves=2 root_min=0.2600527448415158
+WORK root=1480
+WORK root=1481
+WORK root=1482
+WORK root=1483
+WORK root=1484
+WORK root=1485
+SAVED root=1478 roots=1479/2048 leaves=2 root_min=0.257213779829228
+SAVED root=1479 roots=1480/2048 leaves=2 root_min=0.25488347997211142
+SAVED root=1480 roots=1481/2048 leaves=2 root_min=0.25217209579320465
+SAVED root=1481 roots=1482/2048 leaves=2 root_min=0.24910631188803095
+SAVED root=1482 roots=1483/2048 leaves=2 root_min=0.24663313296899947
+SAVED root=1483 roots=1484/2048 leaves=2 root_min=0.2447755306706712
+WORK root=1486
+WORK root=1487
+WORK root=1488
+WORK root=1489
+WORK root=1490
+WORK root=1491
+SAVED root=1484 roots=1485/2048 leaves=2 root_min=0.24353791476544162
+SAVED root=1485 roots=1486/2048 leaves=2 root_min=0.24293831333702653
+SAVED root=1486 roots=1487/2048 leaves=2 root_min=0.24279906592087003
+SAVED root=1487 roots=1488/2048 leaves=2 root_min=0.2430503623030083
+SAVED root=1488 roots=1489/2048 leaves=2 root_min=0.24171742646885785
+SAVED root=1489 roots=1490/2048 leaves=2 root_min=0.23889584008597969
+WORK root=1492
+WORK root=1493
+WORK root=1494
+WORK root=1495
+WORK root=1496
+WORK root=1497
+SAVED root=1490 roots=1491/2048 leaves=2 root_min=0.2366523975479557
+SAVED root=1491 roots=1492/2048 leaves=2 root_min=0.23497406284352712
+SAVED root=1493 roots=1493/2048 leaves=2 root_min=0.233934233216545
+SAVED root=1494 roots=1494/2048 leaves=2 root_min=0.23464045470569206
+SAVED root=1495 roots=1495/2048 leaves=2 root_min=0.23615053852949219
+WORK root=1498
+WORK root=1499
+WORK root=1500
+WORK root=1501
+WORK root=1502
+SAVED root=1492 roots=1496/2048 leaves=2 root_min=0.23404618074702221
+SAVED root=1496 roots=1497/2048 leaves=2 root_min=0.23757688363378271
+SAVED root=1497 roots=1498/2048 leaves=2 root_min=0.23891331179834602
+SAVED root=1498 roots=1499/2048 leaves=2 root_min=0.24100559390793286
+SAVED root=1499 roots=1500/2048 leaves=2 root_min=0.24381803092131771
+WORK root=1503
+WORK root=1504
+WORK root=1505
+WORK root=1506
+WORK root=1507
+SAVED root=1500 roots=1501/2048 leaves=2 root_min=0.24732523202038048
+SAVED root=1501 roots=1502/2048 leaves=2 root_min=0.25148958987755377
+SAVED root=1502 roots=1503/2048 leaves=2 root_min=0.2562507816978945
+SAVED root=1503 roots=1504/2048 leaves=2 root_min=0.26153265794042868
+SAVED root=1504 roots=1505/2048 leaves=2 root_min=0.26405140047052816
+SAVED root=1505 roots=1506/2048 leaves=2 root_min=0.26248041164004909
+SAVED root=1506 roots=1507/2048 leaves=2 root_min=0.26069952836787313
+WORK root=1508
+WORK root=1509
+WORK root=1510
+WORK root=1511
+WORK root=1512
+WORK root=1513
+WORK root=1514
+SAVED root=1507 roots=1508/2048 leaves=2 root_min=0.25928155940626452
+SAVED root=1508 roots=1509/2048 leaves=2 root_min=0.25835290625315854
+SAVED root=1509 roots=1510/2048 leaves=2 root_min=0.25793558121170085
+SAVED root=1510 roots=1511/2048 leaves=2 root_min=0.25803991024085382
+SAVED root=1511 roots=1512/2048 leaves=2 root_min=0.25866412141315154
+SAVED root=1512 roots=1513/2048 leaves=2 root_min=0.258912705375693
+WORK root=1515
+WORK root=1516
+WORK root=1517
+WORK root=1518
+WORK root=1519
+WORK root=1520
+SAVED root=1513 roots=1514/2048 leaves=2 root_min=0.25877023814562161
+SAVED root=1514 roots=1515/2048 leaves=2 root_min=0.25913330068119345
+SAVED root=1515 roots=1516/2048 leaves=2 root_min=0.25999361744970295
+SAVED root=1516 roots=1517/2048 leaves=2 root_min=0.26134503149015553
+SAVED root=1517 roots=1518/2048 leaves=2 root_min=0.26317936765907773
+SAVED root=1518 roots=1519/2048 leaves=2 root_min=0.2653374132806583
+WORK root=1521
+WORK root=1522
+WORK root=1523
+WORK root=1524
+WORK root=1525
+WORK root=1526
+SAVED root=1519 roots=1520/2048 leaves=1 root_min=0.22531834152897201
+SAVED root=1520 roots=1521/2048 leaves=1 root_min=0.22589175897656011
+SAVED root=1521 roots=1522/2048 leaves=1 root_min=0.22534166853510235
+SAVED root=1522 roots=1523/2048 leaves=2 root_min=0.26692711911900135
+SAVED root=1523 roots=1524/2048 leaves=2 root_min=0.26664963921659612
+SAVED root=1524 roots=1525/2048 leaves=2 root_min=0.26681991754460732
+WORK root=1527
+WORK root=1528
+WORK root=1529
+WORK root=1530
+WORK root=1531
+WORK root=1532
+SAVED root=1525 roots=1526/2048 leaves=2 root_min=0.26747954173955724
+SAVED root=1526 roots=1527/2048 leaves=1 root_min=0.22579273309176057
+SAVED root=1528 roots=1528/2048 leaves=1 root_min=0.22761493599200583
+SAVED root=1529 roots=1529/2048 leaves=1 root_min=0.22798946152092331
+SAVED root=1530 roots=1530/2048 leaves=1 root_min=0.22864269562299772
+SAVED root=1531 roots=1531/2048 leaves=1 root_min=0.22955504433330792
+WORK root=1533
+WORK root=1534
+WORK root=1535
+WORK root=1536
+WORK root=1537
+WORK root=1538
+SAVED root=1527 roots=1532/2048 leaves=1 root_min=0.22688037774587066
+SAVED root=1532 roots=1533/2048 leaves=1 root_min=0.23070610099228112
+SAVED root=1533 roots=1534/2048 leaves=1 root_min=0.23208432260748479
+SAVED root=1534 roots=1535/2048 leaves=1 root_min=0.23365303953911282
+SAVED root=1535 roots=1536/2048 leaves=1 root_min=0.23497201607354434
+SAVED root=1536 roots=1537/2048 leaves=2 root_min=0.26582256871921134
+WORK root=1539
+WORK root=1540
+WORK root=1541
+WORK root=1542
+WORK root=1543
+WORK root=1544
+SAVED root=1537 roots=1538/2048 leaves=2 root_min=0.26066571408351091
+SAVED root=1538 roots=1539/2048 leaves=2 root_min=0.25580153677143069
+SAVED root=1539 roots=1540/2048 leaves=2 root_min=0.25130252878534554
+SAVED root=1540 roots=1541/2048 leaves=2 root_min=0.2472309583346094
+SAVED root=1541 roots=1542/2048 leaves=2 root_min=0.24363795919678832
+WORK root=1545
+WORK root=1546
+WORK root=1547
+WORK root=1548
+WORK root=1549
+SAVED root=1542 roots=1543/2048 leaves=2 root_min=0.24056285605287986
+SAVED root=1543 roots=1544/2048 leaves=2 root_min=0.23803267565370256
+SAVED root=1544 roots=1545/2048 leaves=2 root_min=0.23508280549373195
+SAVED root=1545 roots=1546/2048 leaves=2 root_min=0.23174310175652413
+SAVED root=1546 roots=1547/2048 leaves=2 root_min=0.22904498523867184
+WORK root=1550
+WORK root=1551
+WORK root=1552
+WORK root=1553
+WORK root=1554
+SAVED root=1547 roots=1548/2048 leaves=2 root_min=0.22701589616090978
+SAVED root=1548 roots=1549/2048 leaves=2 root_min=0.22566036376224963
+SAVED root=1549 roots=1550/2048 leaves=3 root_min=0.23435428449209278
+SAVED root=1550 roots=1551/2048 leaves=3 root_min=0.23418958836399767
+SAVED root=1551 roots=1552/2048 leaves=3 root_min=0.23441566884032317
+SAVED root=1552 roots=1553/2048 leaves=3 root_min=0.23298925236187029
+WORK root=1555
+WORK root=1556
+WORK root=1557
+WORK root=1558
+WORK root=1559
+WORK root=1560
+SAVED root=1553 roots=1554/2048 leaves=3 root_min=0.23001309627920907
+SAVED root=1554 roots=1555/2048 leaves=3 root_min=0.22763336942835749
+SAVED root=1555 roots=1556/2048 leaves=3 root_min=0.22582961310718824
+SAVED root=1556 roots=1557/2048 leaves=4 root_min=0.24123023211084438
+SAVED root=1557 roots=1558/2048 leaves=4 root_min=0.2411958873598794
+WORK root=1561
+WORK root=1562
+WORK root=1563
+WORK root=1564
+WORK root=1565
+SAVED root=1558 roots=1559/2048 leaves=3 root_min=0.22532323985663488
+SAVED root=1559 roots=1560/2048 leaves=3 root_min=0.22684953180688172
+SAVED root=1560 roots=1561/2048 leaves=3 root_min=0.22829279526327795
+SAVED root=1561 roots=1562/2048 leaves=3 root_min=0.22964724584328272
+SAVED root=1562 roots=1563/2048 leaves=3 root_min=0.2317924672119665
+WORK root=1566
+WORK root=1567
+WORK root=1568
+WORK root=1569
+WORK root=1570
+SAVED root=1563 roots=1564/2048 leaves=3 root_min=0.23468602675520667
+SAVED root=1564 roots=1565/2048 leaves=2 root_min=0.22846258883227621
+SAVED root=1565 roots=1566/2048 leaves=2 root_min=0.23290998903296301
+SAVED root=1566 roots=1567/2048 leaves=2 root_min=0.23799859166945919
+SAVED root=1567 roots=1568/2048 leaves=2 root_min=0.24364370542361519
+WORK root=1571
+WORK root=1572
+WORK root=1573
+WORK root=1574
+WORK root=1575
+SAVED root=1568 roots=1569/2048 leaves=2 root_min=0.2464911824687786
+SAVED root=1569 roots=1570/2048 leaves=2 root_min=0.24514366795249304
+SAVED root=1570 roots=1571/2048 leaves=2 root_min=0.24351065353069518
+SAVED root=1571 roots=1572/2048 leaves=2 root_min=0.2422345156738398
+SAVED root=1572 roots=1573/2048 leaves=2 root_min=0.24147540218694263
+SAVED root=1573 roots=1574/2048 leaves=2 root_min=0.24125803643370003
+WORK root=1576
+WORK root=1577
+WORK root=1578
+WORK root=1579
+WORK root=1580
+WORK root=1581
+SAVED root=1574 roots=1575/2048 leaves=2 root_min=0.24159464013830062
+SAVED root=1575 roots=1576/2048 leaves=2 root_min=0.2424843488737945
+SAVED root=1576 roots=1577/2048 leaves=2 root_min=0.24295550718266673
+SAVED root=1577 roots=1578/2048 leaves=2 root_min=0.24298750954706277
+SAVED root=1578 roots=1579/2048 leaves=2 root_min=0.24355346722698945
+SAVED root=1579 roots=1580/2048 leaves=2 root_min=0.24464394090816716
+WORK root=1582
+WORK root=1583
+WORK root=1584
+WORK root=1585
+WORK root=1586
+WORK root=1587
+SAVED root=1580 roots=1581/2048 leaves=2 root_min=0.2462537779876256
+SAVED root=1581 roots=1582/2048 leaves=2 root_min=0.24837003747288044
+SAVED root=1582 roots=1583/2048 leaves=2 root_min=0.25081172671700119
+SAVED root=1583 roots=1584/2048 leaves=2 root_min=0.25339522496425765
+SAVED root=1584 roots=1585/2048 leaves=2 root_min=0.25418057296765773
+WORK root=1588
+WORK root=1589
+WORK root=1590
+WORK root=1591
+WORK root=1592
+SAVED root=1585 roots=1586/2048 leaves=2 root_min=0.25328400091651593
+SAVED root=1586 roots=1587/2048 leaves=2 root_min=0.25267138692223345
+SAVED root=1587 roots=1588/2048 leaves=2 root_min=0.25234766028227018
+SAVED root=1588 roots=1589/2048 leaves=2 root_min=0.25249532265451086
+SAVED root=1589 roots=1590/2048 leaves=2 root_min=0.25316281468248236
+WORK root=1593
+WORK root=1594
+WORK root=1595
+WORK root=1596
+WORK root=1597
+SAVED root=1590 roots=1591/2048 leaves=2 root_min=0.2543353706421787
+SAVED root=1591 roots=1592/2048 leaves=2 root_min=0.25598345143236978
+SAVED root=1592 roots=1593/2048 leaves=2 root_min=0.25708235868782492
+SAVED root=1593 roots=1594/2048 leaves=2 root_min=0.25762826064266897
+SAVED root=1594 roots=1595/2048 leaves=2 root_min=0.25859883820278501
+WORK root=1598
+WORK root=1599
+WORK root=1600
+WORK root=1601
+WORK root=1602
+SAVED root=1595 roots=1596/2048 leaves=2 root_min=0.25996615777955756
+SAVED root=1596 roots=1597/2048 leaves=2 root_min=0.26171547921999111
+SAVED root=1597 roots=1598/2048 leaves=2 root_min=0.26382349350512518
+SAVED root=1598 roots=1599/2048 leaves=2 root_min=0.2662310107955389
+SAVED root=1599 roots=1600/2048 leaves=2 root_min=0.2682024348693961
+SAVED root=1600 roots=1601/2048 leaves=2 root_min=0.24802817038489594
+SAVED root=1601 roots=1602/2048 leaves=2 root_min=0.24247359932416873
+WORK root=1603
+WORK root=1604
+WORK root=1605
+WORK root=1606
+WORK root=1607
+WORK root=1608
+WORK root=1609
+SAVED root=1602 roots=1603/2048 leaves=2 root_min=0.23721294950653027
+SAVED root=1603 roots=1604/2048 leaves=2 root_min=0.23232796414668599
+SAVED root=1604 roots=1605/2048 leaves=2 root_min=0.22788973221747261
+SAVED root=1605 roots=1606/2048 leaves=3 root_min=0.23427550888218907
+SAVED root=1606 roots=1607/2048 leaves=3 root_min=0.23105887845039785
+WORK root=1610
+WORK root=1611
+WORK root=1612
+WORK root=1613
+WORK root=1614
+SAVED root=1607 roots=1608/2048 leaves=3 root_min=0.22840733889379689
+SAVED root=1608 roots=1609/2048 leaves=3 root_min=0.22531582664716066
+SAVED root=1609 roots=1610/2048 leaves=4 root_min=0.24044762455208918
+SAVED root=1610 roots=1611/2048 leaves=4 root_min=0.2369226841635077
+SAVED root=1611 roots=1612/2048 leaves=4 root_min=0.23423945171712346
+WORK root=1615
+WORK root=1616
+WORK root=1617
+WORK root=1618
+WORK root=1619
+SAVED root=1612 roots=1613/2048 leaves=4 root_min=0.23240666021761358
+SAVED root=1613 roots=1614/2048 leaves=4 root_min=0.23143794691619024
+SAVED root=1614 roots=1615/2048 leaves=4 root_min=0.23116432202476528
+SAVED root=1615 roots=1616/2048 leaves=4 root_min=0.231517705072325
+SAVED root=1616 roots=1617/2048 leaves=4 root_min=0.22963279542374754
+SAVED root=1617 roots=1618/2048 leaves=4 root_min=0.22561816122404493
+WORK root=1620
+WORK root=1621
+WORK root=1622
+WORK root=1623
+WORK root=1624
+WORK root=1625
+SAVED root=1618 roots=1619/2048 leaves=5 root_min=0.22833460605951744
+SAVED root=1619 roots=1620/2048 leaves=5 root_min=0.22610725125441822
+SAVED root=1620 roots=1621/2048 leaves=6 root_min=0.23061800725326848
+SAVED root=1621 roots=1622/2048 leaves=6 root_min=0.23052224213812955
+SAVED root=1622 roots=1623/2048 leaves=5 root_min=0.2257222409003759
+WORK root=1626
+WORK root=1627
+WORK root=1628
+WORK root=1629
+WORK root=1630
+SAVED root=1623 roots=1624/2048 leaves=5 root_min=0.22774822278264722
+SAVED root=1624 roots=1625/2048 leaves=5 root_min=0.2295979740851386
+SAVED root=1625 roots=1626/2048 leaves=4 root_min=0.22524353694041854
+SAVED root=1626 roots=1627/2048 leaves=4 root_min=0.22797843378070076
+SAVED root=1627 roots=1628/2048 leaves=4 root_min=0.23170210139859843
+SAVED root=1628 roots=1629/2048 leaves=4 root_min=0.23639172468406922
+WORK root=1631
+WORK root=1632
+WORK root=1633
+WORK root=1634
+WORK root=1635
+WORK root=1636
+SAVED root=1629 roots=1630/2048 leaves=4 root_min=0.24199396748448615
+SAVED root=1630 roots=1631/2048 leaves=3 root_min=0.22755948089807004
+SAVED root=1631 roots=1632/2048 leaves=3 root_min=0.23341322743103482
+SAVED root=1632 roots=1633/2048 leaves=2 root_min=0.22537552898927765
+SAVED root=1633 roots=1634/2048 leaves=3 root_min=0.23524377671029634
+SAVED root=1634 roots=1635/2048 leaves=3 root_min=0.23370219381488394
+WORK root=1637
+WORK root=1638
+WORK root=1639
+WORK root=1640
+WORK root=1641
+WORK root=1642
+SAVED root=1635 roots=1636/2048 leaves=3 root_min=0.23251084765088648
+SAVED root=1636 roots=1637/2048 leaves=3 root_min=0.23185132931967706
+SAVED root=1637 roots=1638/2048 leaves=3 root_min=0.23175005461127618
+SAVED root=1638 roots=1639/2048 leaves=3 root_min=0.2322204823801472
+SAVED root=1639 roots=1640/2048 leaves=3 root_min=0.23326242182386253
+SAVED root=1640 roots=1641/2048 leaves=3 root_min=0.23386292149981902
+WORK root=1643
+WORK root=1644
+WORK root=1645
+WORK root=1646
+WORK root=1647
+WORK root=1648
+SAVED root=1641 roots=1642/2048 leaves=3 root_min=0.23399826305278126
+SAVED root=1642 roots=1643/2048 leaves=3 root_min=0.23468317676335765
+SAVED root=1643 roots=1644/2048 leaves=2 root_min=0.22629190665452525
+SAVED root=1644 roots=1645/2048 leaves=2 root_min=0.22821334681075767
+SAVED root=1645 roots=1646/2048 leaves=2 root_min=0.23067514133768208
+SAVED root=1646 roots=1647/2048 leaves=2 root_min=0.23346136293056091
+WORK root=1649
+WORK root=1650
+WORK root=1651
+WORK root=1652
+WORK root=1653
+WORK root=1654
+SAVED root=1647 roots=1648/2048 leaves=2 root_min=0.23633410240017
+SAVED root=1648 roots=1649/2048 leaves=2 root_min=0.2372336718697689
+SAVED root=1649 roots=1650/2048 leaves=2 root_min=0.23631144061753478
+SAVED root=1650 roots=1651/2048 leaves=2 root_min=0.23565816614196772
+SAVED root=1651 roots=1652/2048 leaves=2 root_min=0.23528433649768726
+SAVED root=1652 roots=1653/2048 leaves=2 root_min=0.23541031378632965
+WORK root=1655
+WORK root=1656
+WORK root=1657
+WORK root=1658
+WORK root=1659
+WORK root=1660
+SAVED root=1653 roots=1654/2048 leaves=2 root_min=0.23609198420167915
+SAVED root=1654 roots=1655/2048 leaves=2 root_min=0.23731060576679885
+SAVED root=1655 roots=1656/2048 leaves=2 root_min=0.23903088962756502
+SAVED root=1656 roots=1657/2048 leaves=2 root_min=0.24012838253848895
+SAVED root=1657 roots=1658/2048 leaves=2 root_min=0.24060031005538418
+SAVED root=1658 roots=1659/2048 leaves=2 root_min=0.24151873462166201
+WORK root=1661
+WORK root=1662
+WORK root=1663
+WORK root=1664
+WORK root=1665
+WORK root=1666
+SAVED root=1659 roots=1660/2048 leaves=2 root_min=0.24283823176226826
+SAVED root=1660 roots=1661/2048 leaves=2 root_min=0.24454624238178124
+SAVED root=1661 roots=1662/2048 leaves=2 root_min=0.24661555838768118
+SAVED root=1662 roots=1663/2048 leaves=2 root_min=0.24897165342652255
+SAVED root=1663 roots=1664/2048 leaves=2 root_min=0.25075371166182925
+SAVED root=1664 roots=1665/2048 leaves=2 root_min=0.22614836239948893
+WORK root=1667
+WORK root=1668
+WORK root=1669
+WORK root=1670
+WORK root=1671
+WORK root=1672
+SAVED root=1665 roots=1666/2048 leaves=3 root_min=0.2319095249558914
+SAVED root=1666 roots=1667/2048 leaves=3 root_min=0.22641410404682366
+SAVED root=1667 roots=1668/2048 leaves=4 root_min=0.24331361248195432
+SAVED root=1668 roots=1669/2048 leaves=4 root_min=0.23766443865596154
+SAVED root=1669 roots=1670/2048 leaves=4 root_min=0.23269417242281487
+SAVED root=1670 roots=1671/2048 leaves=4 root_min=0.22844974975747789
+WORK root=1673
+WORK root=1674
+WORK root=1675
+WORK root=1676
+WORK root=1677
+WORK root=1678
+SAVED root=1671 roots=1672/2048 leaves=5 root_min=0.23139514495107305
+SAVED root=1672 roots=1673/2048 leaves=5 root_min=0.22733036195935924
+SAVED root=1673 roots=1674/2048 leaves=6 root_min=0.22892122766525086
+SAVED root=1674 roots=1675/2048 leaves=6 root_min=0.2251973396316157
+SAVED root=1675 roots=1676/2048 leaves=7 root_min=0.22846811303830222
+SAVED root=1676 roots=1677/2048 leaves=7 root_min=0.22657922407689274
+WORK root=1679
+WORK root=1680
+WORK root=1681
+WORK root=1682
+WORK root=1683
+WORK root=1684
+SAVED root=1677 roots=1678/2048 leaves=7 root_min=0.22557719669826504
+SAVED root=1678 roots=1679/2048 leaves=7 root_min=0.22512497821870436
+SAVED root=1679 roots=1680/2048 leaves=9 root_min=0.22561690611243923
+SAVED root=1681 roots=1681/2048 leaves=10 root_min=0.22538468043056309
+SAVED root=1682 roots=1682/2048 leaves=12 root_min=0.22965190475998304
+WORK root=1685
+WORK root=1686
+WORK root=1687
+WORK root=1688
+WORK root=1689
+SAVED root=1680 roots=1683/2048 leaves=10 root_min=0.22842595105628954
+SAVED root=1683 roots=1684/2048 leaves=12 root_min=0.22778042855112446
+SAVED root=1684 roots=1685/2048 leaves=12 root_min=0.22671228150736983
+SAVED root=1685 roots=1686/2048 leaves=12 root_min=0.22646150192966163
+SAVED root=1686 roots=1687/2048 leaves=12 root_min=0.22664226464430787
+SAVED root=1687 roots=1688/2048 leaves=12 root_min=0.22760595361204111
+WORK root=1690
+WORK root=1691
+WORK root=1692
+WORK root=1693
+WORK root=1694
+WORK root=1695
+SAVED root=1688 roots=1689/2048 leaves=12 root_min=0.2289882193772243
+SAVED root=1689 roots=1690/2048 leaves=12 root_min=0.23005965185020377
+SAVED root=1690 roots=1691/2048 leaves=11 root_min=0.22623686305491708
+SAVED root=1691 roots=1692/2048 leaves=9 root_min=0.22545623428674133
+SAVED root=1692 roots=1693/2048 leaves=8 root_min=0.22572578854164449
+SAVED root=1693 roots=1694/2048 leaves=6 root_min=0.22783532556218533
+WORK root=1696
+WORK root=1697
+WORK root=1698
+WORK root=1699
+WORK root=1700
+WORK root=1701
+SAVED root=1694 roots=1695/2048 leaves=5 root_min=0.22964040204291314
+SAVED root=1695 roots=1696/2048 leaves=4 root_min=0.23039977537820128
+SAVED root=1696 roots=1697/2048 leaves=4 root_min=0.23461335323404198
+SAVED root=1697 roots=1698/2048 leaves=4 root_min=0.23346275563498958
+SAVED root=1698 roots=1699/2048 leaves=4 root_min=0.2316101247226931
+SAVED root=1699 roots=1700/2048 leaves=4 root_min=0.23012258811058067
+WORK root=1702
+WORK root=1703
+WORK root=1704
+WORK root=1705
+WORK root=1706
+WORK root=1707
+SAVED root=1700 roots=1701/2048 leaves=4 root_min=0.22934569510292852
+SAVED root=1701 roots=1702/2048 leaves=4 root_min=0.22932146470848463
+SAVED root=1702 roots=1703/2048 leaves=4 root_min=0.23007004868287684
+SAVED root=1703 roots=1704/2048 leaves=4 root_min=0.2315932159620781
+SAVED root=1704 roots=1705/2048 leaves=4 root_min=0.23243561468271129
+WORK root=1708
+WORK root=1709
+WORK root=1710
+WORK root=1711
+WORK root=1712
+SAVED root=1705 roots=1706/2048 leaves=4 root_min=0.23255546706199354
+SAVED root=1706 roots=1707/2048 leaves=4 root_min=0.2334099754294412
+SAVED root=1707 roots=1708/2048 leaves=4 root_min=0.23499982656634433
+SAVED root=1708 roots=1709/2048 leaves=4 root_min=0.2373106180908382
+SAVED root=1709 roots=1710/2048 leaves=4 root_min=0.24033541054512692
+SAVED root=1710 roots=1711/2048 leaves=4 root_min=0.24389908113166103
+WORK root=1713
+WORK root=1714
+WORK root=1715
+WORK root=1716
+WORK root=1717
+WORK root=1718
+SAVED root=1711 roots=1712/2048 leaves=3 root_min=0.22642275920728916
+SAVED root=1712 roots=1713/2048 leaves=3 root_min=0.22738883511518521
+SAVED root=1713 roots=1714/2048 leaves=3 root_min=0.22645612090460532
+SAVED root=1714 roots=1715/2048 leaves=3 root_min=0.22578141061845353
+SAVED root=1715 roots=1716/2048 leaves=3 root_min=0.22538072752164434
+WORK root=1719
+WORK root=1720
+WORK root=1721
+WORK root=1722
+WORK root=1723
+SAVED root=1716 roots=1717/2048 leaves=3 root_min=0.2254967996951554
+SAVED root=1717 roots=1718/2048 leaves=3 root_min=0.22618937756813118
+SAVED root=1718 roots=1719/2048 leaves=3 root_min=0.22743713958998169
+SAVED root=1719 roots=1720/2048 leaves=3 root_min=0.2292011740714695
+SAVED root=1720 roots=1721/2048 leaves=3 root_min=0.23030130897457846
+WORK root=1724
+WORK root=1725
+WORK root=1726
+WORK root=1727
+WORK root=1728
+SAVED root=1721 roots=1722/2048 leaves=3 root_min=0.23073527657654647
+SAVED root=1722 roots=1723/2048 leaves=3 root_min=0.23162745067200663
+SAVED root=1723 roots=1724/2048 leaves=3 root_min=0.23292101051702785
+SAVED root=1724 roots=1725/2048 leaves=3 root_min=0.23460472867116067
+SAVED root=1725 roots=1726/2048 leaves=2 root_min=0.22552591704259101
+SAVED root=1726 roots=1727/2048 leaves=2 root_min=0.22780072010020852
+WORK root=1729
+WORK root=1730
+WORK root=1731
+WORK root=1732
+WORK root=1733
+WORK root=1734
+SAVED root=1727 roots=1728/2048 leaves=2 root_min=0.22931132153188488
+SAVED root=1728 roots=1729/2048 leaves=4 root_min=0.23777585228785469
+SAVED root=1729 roots=1730/2048 leaves=4 root_min=0.22975469041809282
+SAVED root=1730 roots=1731/2048 leaves=5 root_min=0.22977947530087472
+SAVED root=1731 roots=1732/2048 leaves=6 root_min=0.2300666644135595
+WORK root=1735
+WORK root=1736
+WORK root=1737
+WORK root=1738
+WORK root=1739
+SAVED root=1732 roots=1733/2048 leaves=7 root_min=0.22527695139376469
+SAVED root=1733 roots=1734/2048 leaves=9 root_min=0.22606958446758962
+SAVED root=1734 roots=1735/2048 leaves=11 root_min=0.22681706968972115
+SAVED root=1735 roots=1736/2048 leaves=12 root_min=0.22920793996110056
+WORK root=1740
+WORK root=1741
+WORK root=1742
+WORK root=1743
+SAVED root=1736 roots=1737/2048 leaves=12 root_min=0.22511913770075276
+SAVED root=1737 roots=1738/2048 leaves=14 root_min=0.22793563748099577
+SAVED root=1738 roots=1739/2048 leaves=15 root_min=0.22521798164240614
+SAVED root=1739 roots=1740/2048 leaves=19 root_min=0.2262124620096016
+WORK root=1744
+WORK root=1745
+WORK root=1746
+WORK root=1747
+SAVED root=1740 roots=1741/2048 leaves=20 root_min=0.22609241669510399
+SAVED root=1741 roots=1742/2048 leaves=22 root_min=0.22825900264001042
+SAVED root=1742 roots=1743/2048 leaves=22 root_min=0.22680294402777523
+SAVED root=1743 roots=1744/2048 leaves=23 root_min=0.2254300470600421
+WORK root=1748
+WORK root=1749
+WORK root=1750
+WORK root=1751
+SAVED root=1744 roots=1745/2048 leaves=28 root_min=0.22610527112754458
+SAVED root=1745 roots=1746/2048 leaves=33 root_min=0.22530333081445458
+SAVED root=1746 roots=1747/2048 leaves=36 root_min=0.22550254211570231
+SAVED root=1747 roots=1748/2048 leaves=40 root_min=0.22594563588429828
+WORK root=1752
+WORK root=1753
+WORK root=1754
+WORK root=1755
+SAVED root=1748 roots=1749/2048 leaves=41 root_min=0.22526057072281497
+SAVED root=1749 roots=1750/2048 leaves=42 root_min=0.22590598689296537
+SAVED root=1750 roots=1751/2048 leaves=41 root_min=0.22540639354401837
+SAVED root=1751 roots=1752/2048 leaves=40 root_min=0.22614275512275483
+SAVED root=1752 roots=1753/2048 leaves=40 root_min=0.22768929974817836
+SAVED root=1753 roots=1754/2048 leaves=36 root_min=0.22517688903083138
+WORK root=1756
+WORK root=1757
+WORK root=1758
+WORK root=1759
+WORK root=1760
+WORK root=1761
+SAVED root=1754 roots=1755/2048 leaves=34 root_min=0.22617180530965136
+SAVED root=1755 roots=1756/2048 leaves=30 root_min=0.22569135226108339
+SAVED root=1756 roots=1757/2048 leaves=25 root_min=0.22559260467835424
+SAVED root=1757 roots=1758/2048 leaves=19 root_min=0.22528377888554602
+SAVED root=1758 roots=1759/2048 leaves=15 root_min=0.22512044722423141
+SAVED root=1759 roots=1760/2048 leaves=13 root_min=0.22562989423555124
+SAVED root=1760 roots=1761/2048 leaves=11 root_min=0.22744897334513225
+SAVED root=1761 roots=1762/2048 leaves=11 root_min=0.22643703386501496
+WORK root=1762
+WORK root=1763
+WORK root=1764
+WORK root=1765
+WORK root=1766
+WORK root=1767
+WORK root=1768
+WORK root=1769
+SAVED root=1762 roots=1763/2048 leaves=12 root_min=0.22937935426842365
+SAVED root=1763 roots=1764/2048 leaves=12 root_min=0.2300305995213297
+SAVED root=1764 roots=1765/2048 leaves=12 root_min=0.23105548318838948
+SAVED root=1765 roots=1766/2048 leaves=11 root_min=0.22589157488066353
+SAVED root=1766 roots=1767/2048 leaves=10 root_min=0.2269243105427271
+WORK root=1770
+WORK root=1771
+WORK root=1772
+WORK root=1773
+WORK root=1774
+SAVED root=1767 roots=1768/2048 leaves=9 root_min=0.22509233891818636
+SAVED root=1768 roots=1769/2048 leaves=9 root_min=0.22603668574796559
+SAVED root=1769 roots=1770/2048 leaves=7 root_min=0.22553026622617711
+SAVED root=1770 roots=1771/2048 leaves=7 root_min=0.22718071624591912
+SAVED root=1771 roots=1772/2048 leaves=7 root_min=0.22887695436626482
+SAVED root=1772 roots=1773/2048 leaves=7 root_min=0.23130653887013708
+WORK root=1775
+WORK root=1776
+WORK root=1777
+WORK root=1778
+WORK root=1779
+WORK root=1780
+SAVED root=1773 roots=1774/2048 leaves=6 root_min=0.22819141221878164
+SAVED root=1774 roots=1775/2048 leaves=5 root_min=0.22547926936325136
+SAVED root=1775 roots=1776/2048 leaves=5 root_min=0.22978501884464475
+SAVED root=1776 roots=1777/2048 leaves=5 root_min=0.23119043512452353
+SAVED root=1777 roots=1778/2048 leaves=5 root_min=0.22983262164550716
+SAVED root=1778 roots=1779/2048 leaves=5 root_min=0.22892189048942452
+WORK root=1781
+WORK root=1782
+WORK root=1783
+WORK root=1784
+WORK root=1785
+WORK root=1786
+SAVED root=1779 roots=1780/2048 leaves=5 root_min=0.22850240347777145
+SAVED root=1780 roots=1781/2048 leaves=5 root_min=0.22879623701698282
+SAVED root=1781 roots=1782/2048 leaves=5 root_min=0.22985784925900238
+SAVED root=1782 roots=1783/2048 leaves=5 root_min=0.23166485879522247
+SAVED root=1783 roots=1784/2048 leaves=4 root_min=0.22738725182602437
+SAVED root=1784 roots=1785/2048 leaves=4 root_min=0.22889036475337499
+WORK root=1787
+WORK root=1788
+WORK root=1789
+WORK root=1790
+WORK root=1791
+WORK root=1792
+SAVED root=1785 roots=1786/2048 leaves=4 root_min=0.2293439501158745
+SAVED root=1786 roots=1787/2048 leaves=4 root_min=0.23045513929724626
+SAVED root=1787 roots=1788/2048 leaves=4 root_min=0.23214707399605644
+SAVED root=1788 roots=1789/2048 leaves=4 root_min=0.23439381864433045
+SAVED root=1789 roots=1790/2048 leaves=4 root_min=0.23715706444182744
+WORK root=1793
+WORK root=1794
+WORK root=1795
+WORK root=1796
+WORK root=1797
+SAVED root=1790 roots=1791/2048 leaves=4 root_min=0.24026185057744143
+SAVED root=1791 roots=1792/2048 leaves=4 root_min=0.24204719460663215
+SAVED root=1792 roots=1793/2048 leaves=11 root_min=0.23003349963099429
+SAVED root=1793 roots=1794/2048 leaves=13 root_min=0.22710259624889451
+SAVED root=1794 roots=1795/2048 leaves=14 root_min=0.22714979458990786
+SAVED root=1795 roots=1796/2048 leaves=18 root_min=0.225807252089546
+WORK root=1798
+WORK root=1799
+WORK root=1800
+WORK root=1801
+WORK root=1802
+WORK root=1803
+SAVED root=1796 roots=1797/2048 leaves=21 root_min=0.22632253254284485
+SAVED root=1797 roots=1798/2048 leaves=27 root_min=0.226572240231111
+SAVED root=1798 roots=1799/2048 leaves=32 root_min=0.22540146288735807
+SAVED root=1799 roots=1800/2048 leaves=38 root_min=0.22599339089702014
+SAVED root=1800 roots=1801/2048 leaves=44 root_min=0.22537252111415718
+SAVED root=1801 roots=1802/2048 leaves=57 root_min=0.22528526836539725
+WORK root=1804
+WORK root=1805
+WORK root=1806
+WORK root=1807
+WORK root=1808
+WORK root=1809
+SAVED root=1802 roots=1803/2048 leaves=75 root_min=0.22515761242501253
+SAVED root=1803 roots=1804/2048 leaves=98 root_min=0.22519026247885321
+SAVED root=1804 roots=1805/2048 leaves=124 root_min=0.2252468663848341
+SAVED root=1805 roots=1806/2048 leaves=167 root_min=0.22516904778308977
+WORK root=1810
+WORK root=1811
+WORK root=1812
+WORK root=1813
+SAVED root=1806 roots=1807/2048 leaves=238 root_min=0.22511855926212204
+SAVED root=1807 roots=1808/2048 leaves=351 root_min=0.2250847283888654
+SAVED root=1808 roots=1809/2048 leaves=691 root_min=0.22508612339954226
+WORK root=1814
+WORK root=1815
+WORK root=1816
+SAVED root=1811 roots=1810/2048 leaves=1322 root_min=0.2250800404738596
+WORK root=1817
+SAVED root=1817 roots=1811/2048 leaves=1144 root_min=0.22508395486595306
+WORK root=1818
+SAVED root=1809 roots=1812/2048 leaves=1322 root_min=0.22508064695149504
+WORK root=1819
+SAVED root=1813 roots=1813/2048 leaves=1257 root_min=0.22508523869649677
+SAVED root=1814 roots=1814/2048 leaves=1136 root_min=0.22508742784291286
+WORK root=1820
+WORK root=1821
+SAVED root=1821 roots=1815/2048 leaves=295 root_min=0.22513654850630577
+WORK root=1822
+SAVED root=1818 roots=1816/2048 leaves=950 root_min=0.22508098305436269
+SAVED root=1820 roots=1817/2048 leaves=606 root_min=0.22508159896828445
+WORK root=1823
+WORK root=1824
+SAVED root=1810 roots=1818/2048 leaves=1453 root_min=0.22508327972191544
+SAVED root=1822 roots=1819/2048 leaves=173 root_min=0.22511500585895894
+WORK root=1825
+WORK root=1826
+SAVED root=1823 roots=1820/2048 leaves=100 root_min=0.22511458869490797
+SAVED root=1824 roots=1821/2048 leaves=72 root_min=0.22518338924811304
+WORK root=1827
+WORK root=1828
+SAVED root=1825 roots=1822/2048 leaves=55 root_min=0.22526157455470852
+SAVED root=1826 roots=1823/2048 leaves=46 root_min=0.22520873600302949
+WORK root=1829
+WORK root=1830
+SAVED root=1815 roots=1824/2048 leaves=1233 root_min=0.22508318850882258
+SAVED root=1827 roots=1825/2048 leaves=39 root_min=0.22553575351218441
+SAVED root=1828 roots=1826/2048 leaves=38 root_min=0.22694715795694415
+WORK root=1831
+WORK root=1832
+WORK root=1833
+SAVED root=1829 roots=1827/2048 leaves=33 root_min=0.22530186111837341
+SAVED root=1830 roots=1828/2048 leaves=30 root_min=0.22570672028362376
+WORK root=1834
+WORK root=1835
+SAVED root=1831 roots=1829/2048 leaves=26 root_min=0.22537656661915112
+SAVED root=1832 roots=1830/2048 leaves=22 root_min=0.22622914892085666
+SAVED root=1833 roots=1831/2048 leaves=21 root_min=0.22593186806208748
+WORK root=1836
+WORK root=1837
+WORK root=1838
+SAVED root=1834 roots=1832/2048 leaves=20 root_min=0.22709933034173768
+SAVED root=1835 roots=1833/2048 leaves=18 root_min=0.22511951539745589
+SAVED root=1836 roots=1834/2048 leaves=16 root_min=0.2254046519375848
+SAVED root=1837 roots=1835/2048 leaves=14 root_min=0.22738972822570486
+WORK root=1839
+WORK root=1840
+WORK root=1841
+WORK root=1842
+SAVED root=1838 roots=1836/2048 leaves=14 root_min=0.23137807126730053
+WORK root=1843
+SAVED root=1839 roots=1837/2048 leaves=12 root_min=0.22655604818228098
+SAVED root=1840 roots=1838/2048 leaves=12 root_min=0.22880929857293691
+SAVED root=1841 roots=1839/2048 leaves=12 root_min=0.2287297336600444
+SAVED root=1842 roots=1840/2048 leaves=12 root_min=0.22868741081394012
+WORK root=1844
+WORK root=1845
+WORK root=1846
+WORK root=1847
+SAVED root=1843 roots=1841/2048 leaves=12 root_min=0.22863318299104385
+SAVED root=1844 roots=1842/2048 leaves=12 root_min=0.22884493700062802
+SAVED root=1845 roots=1843/2048 leaves=12 root_min=0.22947736725240553
+SAVED root=1846 roots=1844/2048 leaves=12 root_min=0.23050447630002774
+WORK root=1848
+WORK root=1849
+WORK root=1850
+WORK root=1851
+SAVED root=1819 roots=1845/2048 leaves=1322 root_min=0.22508179017268848
+SAVED root=1847 roots=1846/2048 leaves=12 root_min=0.23188014334568147
+SAVED root=1848 roots=1847/2048 leaves=12 root_min=0.23294384633663873
+SAVED root=1849 roots=1848/2048 leaves=12 root_min=0.23292596427221657
+WORK root=1852
+WORK root=1853
+WORK root=1854
+WORK root=1855
+SAVED root=1812 roots=1849/2048 leaves=1581 root_min=0.22508039255224832
+SAVED root=1850 roots=1850/2048 leaves=12 root_min=0.2330878119434191
+SAVED root=1851 roots=1851/2048 leaves=11 root_min=0.22524293802312523
+SAVED root=1852 roots=1852/2048 leaves=9 root_min=0.22550949232911427
+SAVED root=1853 roots=1853/2048 leaves=9 root_min=0.22613830571062477
+SAVED root=1854 roots=1854/2048 leaves=9 root_min=0.22683871262600563
+WORK root=1856
+WORK root=1857
+WORK root=1858
+WORK root=1859
+WORK root=1860
+WORK root=1861
+SAVED root=1855 roots=1855/2048 leaves=8 root_min=0.22601918652213104
+SAVED root=1856 roots=1856/2048 leaves=44 root_min=0.22561765780623622
+SAVED root=1857 roots=1857/2048 leaves=64 root_min=0.22512489240988992
+WORK root=1862
+WORK root=1863
+WORK root=1864
+SAVED root=1858 roots=1858/2048 leaves=93 root_min=0.22527227143580647
+SAVED root=1859 roots=1859/2048 leaves=127 root_min=0.22525243369560499
+SAVED root=1860 roots=1860/2048 leaves=203 root_min=0.22509758133824581
+SAVED root=1861 roots=1861/2048 leaves=336 root_min=0.22509356059971092
+WORK root=1865
+WORK root=1866
+WORK root=1867
+WORK root=1868
+SAVED root=1862 roots=1862/2048 leaves=800 root_min=0.22508003099097451
+WORK root=1869
+SAVED root=1816 roots=1863/2048 leaves=1474 root_min=0.22508186489010901
+WORK root=1870
+SAVED root=1863 roots=1864/2048 leaves=2004 root_min=0.22508019961715087
+WORK root=1871
+SAVED root=1864 roots=1865/2048 leaves=1955 root_min=0.22508010925790389
+WORK root=1872
+SAVED root=1865 roots=1866/2048 leaves=1914 root_min=0.22508007523827855
+WORK root=1873
+SAVED root=1866 roots=1867/2048 leaves=1781 root_min=0.22508023778365416
+WORK root=1874
+SAVED root=1867 roots=1868/2048 leaves=1858 root_min=0.22508226079785637
+WORK root=1875
+SAVED root=1868 roots=1869/2048 leaves=1572 root_min=0.22508065000533511
+WORK root=1876
+SAVED root=1869 roots=1870/2048 leaves=1401 root_min=0.22508027091104515
+WORK root=1877
+SAVED root=1870 roots=1871/2048 leaves=1102 root_min=0.22508405292284428
+WORK root=1878
+SAVED root=1871 roots=1872/2048 leaves=952 root_min=0.22508390982137966
+WORK root=1879
+SAVED root=1872 roots=1873/2048 leaves=648 root_min=0.22508978912089039
+WORK root=1880
+SAVED root=1873 roots=1874/2048 leaves=165 root_min=0.22511188036596372
+WORK root=1881
+SAVED root=1874 roots=1875/2048 leaves=183 root_min=0.22508307735584479
+WORK root=1882
+SAVED root=1875 roots=1876/2048 leaves=198 root_min=0.22508870848288312
+WORK root=1883
+SAVED root=1876 roots=1877/2048 leaves=206 root_min=0.22510173574344181
+WORK root=1884
+SAVED root=1877 roots=1878/2048 leaves=204 root_min=0.2251003799138416
+WORK root=1885
+SAVED root=1879 roots=1879/2048 leaves=166 root_min=0.22509038918088572
+WORK root=1886
+SAVED root=1878 roots=1880/2048 leaves=189 root_min=0.22519151435945131
+WORK root=1887
+SAVED root=1887 roots=1881/2048 leaves=708 root_min=0.2250848516178936
+WORK root=1888
+SAVED root=1881 roots=1882/2048 leaves=109 root_min=0.22510456102015908
+WORK root=1889
+SAVED root=1880 roots=1883/2048 leaves=140 root_min=0.22511071305334718
+WORK root=1890
+SAVED root=1886 roots=1884/2048 leaves=916 root_min=0.22508020777600907
+WORK root=1891
+SAVED root=1888 roots=1885/2048 leaves=722 root_min=0.22508025857923758
+WORK root=1892
+SAVED root=1883 roots=1886/2048 leaves=58 root_min=0.22512098688775206
+WORK root=1893
+SAVED root=1889 roots=1887/2048 leaves=832 root_min=0.22508071425650522
+WORK root=1894
+SAVED root=1894 roots=1888/2048 leaves=752 root_min=0.22509005318301867
+WORK root=1895
+SAVED root=1890 roots=1889/2048 leaves=962 root_min=0.22508359394940397
+WORK root=1896
+SAVED root=1895 roots=1890/2048 leaves=326 root_min=0.2250876394992844
+WORK root=1897
+SAVED root=1896 roots=1891/2048 leaves=214 root_min=0.22513095551869511
+WORK root=1898
+SAVED root=1897 roots=1892/2048 leaves=149 root_min=0.225126807005115
+WORK root=1899
+SAVED root=1891 roots=1893/2048 leaves=1279 root_min=0.22508501063066494
+SAVED root=1898 roots=1894/2048 leaves=116 root_min=0.22512710417636078
+WORK root=1900
+WORK root=1901
+SAVED root=1899 roots=1895/2048 leaves=98 root_min=0.22542095133029094
+WORK root=1902
+SAVED root=1900 roots=1896/2048 leaves=79 root_min=0.22509314986682283
+SAVED root=1901 roots=1897/2048 leaves=63 root_min=0.22573111971231097
+WORK root=1903
+WORK root=1904
+SAVED root=1902 roots=1898/2048 leaves=51 root_min=0.22514909380069914
+WORK root=1905
+SAVED root=1903 roots=1899/2048 leaves=43 root_min=0.22508150040518116
+SAVED root=1904 roots=1900/2048 leaves=40 root_min=0.226532477488605
+WORK root=1906
+WORK root=1907
+SAVED root=1893 roots=1901/2048 leaves=1522 root_min=0.22508096690283452
+SAVED root=1905 roots=1902/2048 leaves=40 root_min=0.22724735742289126
+WORK root=1908
+WORK root=1909
+SAVED root=1906 roots=1903/2048 leaves=40 root_min=0.22822133558590424
+SAVED root=1907 roots=1904/2048 leaves=40 root_min=0.22866311052431648
+WORK root=1910
+WORK root=1911
+SAVED root=1908 roots=1905/2048 leaves=40 root_min=0.22924480679960657
+SAVED root=1909 roots=1906/2048 leaves=38 root_min=0.22522302992578908
+WORK root=1912
+WORK root=1913
+SAVED root=1910 roots=1907/2048 leaves=35 root_min=0.2253001901538963
+SAVED root=1911 roots=1908/2048 leaves=34 root_min=0.2261432632558727
+WORK root=1914
+WORK root=1915
+SAVED root=1912 roots=1909/2048 leaves=34 root_min=0.22675874250832484
+SAVED root=1913 roots=1910/2048 leaves=34 root_min=0.22632726424066818
+WORK root=1916
+WORK root=1917
+SAVED root=1914 roots=1911/2048 leaves=34 root_min=0.22589590303663559
+SAVED root=1915 roots=1912/2048 leaves=32 root_min=0.22515890216388312
+WORK root=1918
+WORK root=1919
+SAVED root=1916 roots=1913/2048 leaves=35 root_min=0.22522970248025648
+SAVED root=1917 roots=1914/2048 leaves=36 root_min=0.22665499284905294
+WORK root=1920
+WORK root=1921
+SAVED root=1918 roots=1915/2048 leaves=36 root_min=0.22759798109857887
+SAVED root=1919 roots=1916/2048 leaves=36 root_min=0.22615477707805204
+WORK root=1922
+WORK root=1923
+SAVED root=1892 roots=1917/2048 leaves=1485 root_min=0.22508027101001471
+WORK root=1924
+SAVED root=1882 roots=1918/2048 leaves=84 root_min=0.22523519503430778
+WORK root=1925
+SAVED root=1920 roots=1919/2048 leaves=2139 root_min=0.22508128170328062
+WORK root=1926
+SAVED root=1885 roots=1920/2048 leaves=756 root_min=0.22508140291478679
+WORK root=1927
+SAVED root=1884 roots=1921/2048 leaves=325 root_min=0.22508534337166247
+WORK root=1928
+SAVED root=1921 roots=1922/2048 leaves=2109 root_min=0.22508036501547285
+WORK root=1929
+SAVED root=1922 roots=1923/2048 leaves=2455 root_min=0.22508115244152926
+WORK root=1930
+SAVED root=1923 roots=1924/2048 leaves=1727 root_min=0.2250802700329339
+WORK root=1931
+SAVED root=1924 roots=1925/2048 leaves=2219 root_min=0.2250801558798774
+WORK root=1932
+SAVED root=1925 roots=1926/2048 leaves=1970 root_min=0.22508053234289987
+WORK root=1933
+SAVED root=1926 roots=1927/2048 leaves=1786 root_min=0.22508084053309019
+WORK root=1934
+SAVED root=1927 roots=1928/2048 leaves=298 root_min=0.22509938221725087
+WORK root=1935
+SAVED root=1928 roots=1929/2048 leaves=415 root_min=0.22508325214633024
+WORK root=1936
+SAVED root=1929 roots=1930/2048 leaves=632 root_min=0.22508085030916286
+WORK root=1937
+SAVED root=1930 roots=1931/2048 leaves=837 root_min=0.22508467013948333
+WORK root=1938
+SAVED root=1931 roots=1932/2048 leaves=1173 root_min=0.22508347200107584
+WORK root=1939
+SAVED root=1932 roots=1933/2048 leaves=1946 root_min=0.22508264025851149
+WORK root=1940
+SAVED root=1933 roots=1934/2048 leaves=3147 root_min=0.22508071191038997
+WORK root=1941
+SAVED root=1934 roots=1935/2048 leaves=4743 root_min=0.22508015382123864
+WORK root=1942
+SAVED root=1935 roots=1936/2048 leaves=8734 root_min=0.22508065775509561
+WORK root=1943
+SAVED root=1936 roots=1937/2048 leaves=13758 root_min=0.22508017793448468
+WORK root=1944
+SAVED root=1937 roots=1938/2048 leaves=25101 root_min=0.22508000365354119
+WORK root=1945
+SAVED root=1938 roots=1939/2048 leaves=46778 root_min=0.22508004842203067
+WORK root=1946
+First numeric failure root=1946 path=112 depth=6: nonfinite intermediate
+Root 1946 failed, unresolved=1 fp=0 numeric=1
+STOPPED: root 1946 failed with exit 1
+=== F8a R2 Session 01 END: 2026-12-23T05:07:33+00:00 | ELAPSED=11142s | EXIT_CODE=2 ===
+=== Post-session status verification ===

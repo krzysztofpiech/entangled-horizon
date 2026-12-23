@@ -1,0 +1,8 @@
+g++ -O2 -std=c++17 -fopenmp -ffp-contract=off -fno-fast-math -frounding-math -I. -Wall -Wextra certify_qh_slab_r2.cpp -o certify_qh_slab_r2
+d92ec18118482d13c075750a1230c38e6c2244710b88cee9054dcf954c137038  certify_qh_slab_r2.cpp
+3801a10e56cfb6269a10618ec1ead0b8ba6463c17a51ed909303bdd41de5e759  qh_slab_inputs_r2.bits
+1b93abd3a00160f59940a9deb988bae992d6b08282e131344f1cca03b6b8a66e  certify_qh_slab_r2
+No FMA match in disassembly
+certify_qh_slab_r2.cpp:58:3: error: #error Finite-math-only invalidates the nonfinite guards
+certify_qh_slab_r2.cpp:58:3: error: #error Finite-math-only invalidates the nonfinite guards
+certify_qh_slab_r2.cpp:70:2: error: #error Assertions must remain enabled

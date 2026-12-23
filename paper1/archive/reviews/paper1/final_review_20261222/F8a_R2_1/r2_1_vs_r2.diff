@@ -1,0 +1,112 @@
+--- /home/krzys/f8a_r2_replay/repo/reviews/paper1/final_review_20261222/F8a_R2_checkpoint/certify_qh_slab_r2.cpp	2026-12-23 02:56:19.636088295 +0100
++++ /home/krzys/f8a_r2_replay/repo/reviews/paper1/final_review_20261222/F8a_R2_1/certify_qh_slab_r2_1.cpp	2026-12-23 09:58:02.705637384 +0100
+@@ -1,5 +1,6 @@
+-// F8a R2 candidate. See README.md for assumptions and bounded test results.
+-// Based on frozen F8a, with bounded interval trig, error and failure guards.
++// F8a R2.1 candidate: minimal pre-overflow guard in Stage 3 (run_j2 / build_blk) so overly wide
++// Taylor remainder boxes subdivide safely instead of overflowing tot_r*tot_r to +Inf.
++// Identical Q_h domain, bits manifest, threshold, outward arithmetic, FP guards, and acceptance criteria to R2.
+ // Checks P_H(q, p, theta) > 0.22508 for all:
+ //   q     in Q_h = [0.0862264249019952 - 6e-17, 0.0862264249019952 + 6e-17]
+ //   p     in [0, 1]
+@@ -1303,7 +1304,19 @@
+             }
+     };
+ 
+-    auto run_j2 = [&](const Jet2 V[2][2], std::vector<CJet2>& Be, std::vector<CJet2>& Bo) {
++    auto cjet2_exceeds = [](const CJet2& z, double lim) {
++        return z.r.v.mag() > lim || z.r.vp.mag() > lim || z.r.vt.mag() > lim ||
++               z.r.vpp.mag() > lim || z.r.vpt.mag() > lim || z.r.vtt.mag() > lim ||
++               z.i.v.mag() > lim || z.i.vp.mag() > lim || z.i.vt.mag() > lim ||
++               z.i.vpp.mag() > lim || z.i.vpt.mag() > lim || z.i.vtt.mag() > lim;
++    };
++    auto jet2_exceeds = [](const Jet2& z, double lim) {
++        return z.v.mag() > lim || z.vp.mag() > lim || z.vt.mag() > lim ||
++               z.vpp.mag() > lim || z.vpt.mag() > lim || z.vtt.mag() > lim;
++    };
++    constexpr double JET2_ABORT_MAG = 1e60;
++
++    auto run_j2 = [&](const Jet2 V[2][2], std::vector<CJet2>& Be, std::vector<CJet2>& Bo) -> bool {
+         Jet2 v00 = V[0][0], v11 = V[1][1], v01 = V[0][1];
+         Jet2 vp00 = v00 + Jet2(Iv(1.0)), vp11 = v11 + Jet2(Iv(1.0));
+         Jet2 vm00 = v00 - Jet2(Iv(1.0)), vm11 = v11 - Jet2(Iv(1.0));
+@@ -1312,9 +1325,14 @@
+         Jet2 K00 = (vm00 * vp11 - v01 * v01) * inv_detb, K11 = (vm11 * vp00 - v01 * v01) * inv_detb;
+         Jet2 K01 = (Iv(2.0) * v01) * inv_detb, r_th = Iv(0.5) * (K00 + K11);
+         CJet2 w_sq(Iv(0.5) * (K00 - K11), K01), wc(w_sq.r, -w_sq.i);
++        if (jet2_exceeds(r_th, JET2_ABORT_MAG) || cjet2_exceeds(w_sq, JET2_ABORT_MAG) || jet2_exceeds(c0, JET2_ABORT_MAG))
++            return false;
+         std::vector<CJet2> rho(N * N);
+         rho[0] = CJet2(c0, Jet2(Iv(0.0)));
+-        for (int mm = 2; mm < N; mm += 2) rho[mm * N] = (sq[mm - 1] * inv_sq[mm]) * (w_sq * rho[(mm - 2) * N]);
++        for (int mm = 2; mm < N; mm += 2) {
++            rho[mm * N] = (sq[mm - 1] * inv_sq[mm]) * (w_sq * rho[(mm - 2) * N]);
++            if (cjet2_exceeds(rho[mm * N], JET2_ABORT_MAG)) return false;
++        }
+         for (int n = 1; n < N; ++n) {
+             Iv invn = inv_sq[n], sqnm1 = sq[n - 1];
+             for (int mm = (n & 1); mm < N; mm += 2) {
+@@ -1322,6 +1340,7 @@
+                 if (mm >= 1) val = val + (sq[mm] * (r_th * rho[(mm - 1) * N + (n - 1)]));
+                 if (n >= 2)  val = val + (sqnm1 * (wc * rho[mm * N + (n - 2)]));
+                 rho[mm * N + n] = invn * val;
++                if (cjet2_exceeds(rho[mm * N + n], JET2_ABORT_MAG)) return false;
+             }
+         }
+         Be.resize(m_half * m_half); Bo.resize(m_half * m_half);
+@@ -1330,19 +1349,21 @@
+                 Be[i * m_half + j] = rho[(2 * i) * N + (2 * j)];
+                 Bo[i * m_half + j] = rho[(2 * i + 1) * N + (2 * j + 1)];
+             }
++        return true;
+     };
+ 
+     std::vector<CJet1> Se1, So1, Ee1, Eo1;
+     std::vector<CJet2> Se2, So2, Ee2, Eo2;
+     run_j1(Sp1, Se1, So1); run_j1(Ep1, Ee1, Eo1);
+-    run_j2(Sp2, Se2, So2); run_j2(Ep2, Ee2, Eo2);
++    if (!run_j2(Sp2, Se2, So2) || !run_j2(Ep2, Ee2, Eo2)) return fail;
+ 
++    constexpr double REM_ENTRY_ABORT = 1e6;
+     auto build_blk = [&](const std::vector<CJet1>& E1_b, const std::vector<CJet1>& S1_b,
+                          const std::vector<CJet2>& E2_b, const std::vector<CJet2>& S2_b,
+                          std::vector<std::complex<double>>& D0,
+                          std::vector<std::complex<double>>& Dp,
+                          std::vector<std::complex<double>>& Dt,
+-                         double& rem_frob_ub, double& p_est, double& t_est) {
++                         double& rem_frob_ub, double& p_est, double& t_est) -> bool {
+         int sz = m_half * m_half;
+         D0.assign(sz, {0.0, 0.0}); Dp.assign(sz, {0.0, 0.0}); Dt.assign(sz, {0.0, 0.0});
+         double r_sq = 0.0, p_sq = 0.0, t_sq = 0.0;
+@@ -1374,6 +1395,9 @@
+                                   up(up(up(hp2h * pp_r) + up(hpht * pt_r)) + up(ht2h * tt_r)));
+                 double tot_i = up(up(up(r0i + up(hp * rpi)) + up(ht * rti)) +
+                                   up(up(up(hp2h * pp_i) + up(hpht * pt_i)) + up(ht2h * tt_i)));
++                // Explicit finite pre-overflow guard before squaring: tot > 1e6 guarantees
++                // rem_tr_ub > 1e6 and ph_lb < -2.5e5 < target, so Stage 3 cannot certify this box.
++                if (tot_r > REM_ENTRY_ABORT || tot_i > REM_ENTRY_ABORT) return false;
+                 r_sq = up(r_sq + up(up(tot_r * tot_r) + up(tot_i * tot_i)));
+ 
+                 double pc = hp2h * std::hypot(pp_r, pp_i);
+@@ -1383,15 +1407,19 @@
+         }
+         rem_frob_ub = up(std::sqrt(r_sq));
+         p_est = std::sqrt(p_sq); t_est = std::sqrt(t_sq);
++        return true;
+     };
+ 
+     std::vector<std::complex<double>> D0e, Dpe, Dte, D0o, Dpo, Dto;
+     double rem_e = 0.0, rem_o = 0.0, pe_e = 0.0, te_e = 0.0, pe_o = 0.0, te_o = 0.0;
+-    build_blk(Ee1, Se1, Ee2, Se2, D0e, Dpe, Dte, rem_e, pe_e, te_e);
+-    build_blk(Eo1, So1, Eo2, So2, D0o, Dpo, Dto, rem_o, pe_o, te_o);
++    if (!build_blk(Ee1, Se1, Ee2, Se2, D0e, Dpe, Dte, rem_e, pe_e, te_e) ||
++        !build_blk(Eo1, So1, Eo2, So2, D0o, Dpo, Dto, rem_o, pe_o, te_o))
++        return fail;
+ 
+     double sqm = up(std::sqrt(static_cast<double>(m_half)));
+     double rem_tr_ub = up(sqm * up(rem_e + rem_o));
++    // Exact short-circuit: since max_corner_tr >= 0, rem_tr_ub >= 2.0 forces ph_lb <= 0 < target.
++    if (rem_tr_ub >= 2.0) return FockResult{false, 0.0, 0.0, pe_e + pe_o, te_e + te_o, 0.25 * rem_tr_ub, tail_err, N};
+ 
+     double max_corner_tr = 0.0;
+     int sz = m_half * m_half;

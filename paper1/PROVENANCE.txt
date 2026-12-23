@@ -1,0 +1,49 @@
+Assembled from working-repository commit 93292716bd1d54c32343a04db9c96f535c0df0a3
+package reviews/ai/Paper1_v101_final_20261223/Horizon-Paper1-v101-reproducibility.zip
+sha256  5765ff0da07e43e18ab53ce2b29a9cd1b87db93eebca14d60186fe35a05d9665
+
+Left out of the package: internal README and revision notes, integration notes, text of the referee report.
+Horizon_F7a.zip and Horizon_F7e.zip (early stages, superseded by F7b-F7d and by the phase correction) are also left out.
+Files are byte-identical copies, except EVIDENCE_MAP.md (links and one status line) and README.md (new).
+Checksum lists inside archived folders are the original ones and may name files that were left out.
+
+Archive:
+   16 files   reviews/ai/F7_checkpoint_20261222  @ a09f59cbf1a663c1694aca8a0fd06603a710fbcd
+    8 files   reviews/ai/F7_checkpoint_20261222_AG_Meta_Qwen  @ a09f59cbf1a663c1694aca8a0fd06603a710fbcd
+    5 files   reviews/ai/F7_checkpoint_20261222_Lean_stage4  @ a09f59cbf1a663c1694aca8a0fd06603a710fbcd
+   12 files   reviews/ai/F7_checkpoint_20261222_phase_correction  @ a09f59cbf1a663c1694aca8a0fd06603a710fbcd
+    4 files   reviews/ai/F7e_AG_20261222_verified  @ a09f59cbf1a663c1694aca8a0fd06603a710fbcd
+   14 files   reviews/ai/F8f_Kimi_verified_v2_20261222  @ a09f59cbf1a663c1694aca8a0fd06603a710fbcd
+   13 files   reviews/ai/F8f_interpolation_20261222  @ 12b530e32da26384d07f2ceb06f8a9ed205c4847
+   20 files   reviews/ai/F8g_qdomain_20261222  @ df0b6e79dcb25a6fe932577c8425796bf7364010
+not included  reviews/ai/F9_4_editorial_20261222
+unpacked      reviews/ai/Horizon-Paper1-v09.zip  @ a09f59cbf1a663c1694aca8a0fd06603a710fbcd
+              original zip sha256 50d982ab117abb1461dda828115e9c9fc7cfe88cb5a1a14fba6fc377ff382710; manuscript draft and review task left out
+    1 files   reviews/ai/Paper1_v011_working_20261222/audit_F8g/F8g_Kimi_report.md  @ 97518f1b75ee5e5d0ef8e0f64e7b8c999838ca5b
+unpacked      reviews/ai/Paper1_v012_working_20261222/Horizon-v012-review.zip  @ a09f59cbf1a663c1694aca8a0fd06603a710fbcd
+              original zip sha256 35256dc7ccc7533c3fad2b5258c34240dd18594674ceaa88c6f1ccb0f5cd7938; manuscript draft and review task left out
+not included  reviews/ai/Paper1_v015_working_20261223
+not included  reviews/ai/Paper1_v016_consultation_20261223
+not included  reviews/ai/Paper1_v016_consultation_20261223/lean/verification_20261223
+   51 files   reviews/paper1/final_review_20261222/F8a_R2  @ d614217fe61a9f1f1d7fc0aa7d02ce29f7ffad92
+   19 files   reviews/paper1/final_review_20261222/F8a_R2_1  @ f3500b2d66f63289c72f2230e5a549a7191b5029
+   87 files   reviews/paper1/final_review_20261222/F8a_R2_checkpoint  @ a09f59cbf1a663c1694aca8a0fd06603a710fbcd
+    6 files   reviews/paper1/final_review_20261222/F8a_R2_checkpoint_integration  @ a09f59cbf1a663c1694aca8a0fd06603a710fbcd
+   12 files   reviews/paper1/final_review_20261222/F8a_R2_integration  @ a09f59cbf1a663c1694aca8a0fd06603a710fbcd
+   19 files   reviews/paper1/final_review_20261222/F8a_R2_replay_AG_session01  @ 5f845ab05294c3b8248764a52592a283bed7059e
+left out      reviews/paper1/final_review_20261222/F8a_R2_checkpoint_integration/ASSESSMENT.md
+left out      reviews/paper1/final_review_20261222/F8a_R2_checkpoint_integration/NEON_TASK.md
+left out      reviews/paper1/final_review_20261222/F8a_R2_integration/ASSESSMENT.md
+left out      reviews/paper1/final_review_20261222/F8a_R2_integration/RUN_PLAN.md
+left out      reviews/ai/F8f_interpolation_20261222/F9_4_literature.md
+left out      reviews/ai/F7_checkpoint_20261222_AG_Meta_Qwen/Meta_F7e_reaudit.md
+left out      reviews/ai/F7_checkpoint_20261222_AG_Meta_Qwen/README.md
+left out      reviews/ai/F7_checkpoint_20261222_AG_Meta_Qwen/Qwen_F7e_unfinished_transcript.txt
+left out      reviews/ai/F7_checkpoint_20261222_Lean_stage4/README.md
+left out      reviews/ai/F7_checkpoint_20261222_Lean_stage4/Meta_F7e_third_review.md
+left out      reviews/ai/F7_checkpoint_20261222/Horizon_F7a.zip
+left out      reviews/ai/F7_checkpoint_20261222/Horizon_F7e.zip
+left out      reviews/ai/F7_checkpoint_20261222_phase_correction/README.md
+left out      reviews/ai/F7_checkpoint_20261222_phase_correction/Meta_F7e_review.md
+unpacked      reviews/ai/F7e_AG_20261222_verified/Horizon_F7e_AG_20261222_021511Z.zip
+              original zip sha256 4a56d22c73627305f7c3228a80f56131d0c0ce61915f87a90a486a671a6cdc1b; review summary left out

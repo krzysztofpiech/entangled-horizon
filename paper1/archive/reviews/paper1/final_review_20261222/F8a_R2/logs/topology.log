@@ -1,0 +1,39 @@
+synthetic positive fixture Summary(counts=(2042, 5, 3), minimum=0.23, row=('100', '1', '0', '0x1p-5', '0x1p-4', '0x1.c463abeccb2bdp+1', '0x1.d0f4a996ed426p+1', '1', '0x1.d70a3d70a3d71p-3', '0'))
+duplicate R1 duplicate leaf R2 REJECT line 70: duplicate leaf
+gap_1ulp R1 root 64 not fully covered R2 REJECT line 70: root 64 not fully covered
+skip R1 missing, duplicated or unordered root R2 REJECT line 69: root sequence
+nan R1 nonfinite leaf value R2 REJECT line 69: invalid sign or nonfinite value
+below R1 leaf lower bound below target R2 REJECT line 69: bound incompatible with R2 acceptance
+incomplete R1 not a complete run R2 REJECT line 1: not a complete R2 trace
+overprecision R1 ACCEPT R2 REJECT line 69: noncanonical or rounded hexfloat
+bad_N R1 ACCEPT R2 REJECT line 75: bad method/cutoff
+truncated R1 ACCEPT R2 REJECT line 2052: field count
+lb_R1_threshold R1 ACCEPT R2 REJECT line 69: bound incompatible with R2 acceptance
+fake_lb R1 ACCEPT R2 REJECT line 69: bound incompatible with R2 acceptance
+rounded_threshold R1 - R2 REJECT line 69: bound incompatible with R2 acceptance
+short_N_with_LF R1 - R2 REJECT line 2052: bad method/cutoff
+S1_nonzero R1 - R2 REJECT line 69: bad method/cutoff
+S2_cutoff_from_S3 R1 - R2 REJECT line 70: bad method/cutoff
+S3_cutoff_from_S2 R1 - R2 REJECT line 75: bad method/cutoff
+wrong_method R1 - R2 REJECT line 69: bad method/cutoff
+missing_sibling R1 - R2 REJECT line 4: missing sibling
+ancestor R1 - R2 REJECT line 6: ancestor also a leaf
+wrong_depth R1 - R2 REJECT line 69: invalid path/depth
+wrong_path R1 - R2 REJECT line 69: noncanonical unsigned integer
+overlap R1 - R2 REJECT line 5: children do not partition a rectangle exactly
+extra_field R1 - R2 REJECT line 69: field count
+empty_line R1 - R2 REJECT line 3: field count
+leading_zero R1 - R2 REJECT line 3: noncanonical unsigned integer
+old_header R1 - R2 REJECT line 1: not a complete R2 trace
+no_footer R1 - R2 REJECT line 2053: missing, truncated or overlong record
+truncated_file_at_cutoff R1 - R2 REJECT line 2052: missing, truncated or overlong record
+partial_footer R1 - R2 REJECT line 2053: missing, truncated or overlong record
+bad_total R1 - R2 REJECT line 2053: footer counts
+bad_subtotal R1 - R2 REJECT line 2053: footer counts
+bad_min R1 - R2 REJECT line 2053: footer minimum
+trailing R1 - R2 REJECT line 2053: trailing bytes
+all rejected 33
+scope: plausible interior lb edit not detectable from topology and extrema alone
+TOPOLOGY PASS: roots=2048 leaves=2050 stages=(2042, 5, 3) min_lb=0.23000000000000001 margin=0.0049199999999999799
+Minimum record {'root': '100', 'path': '1', 'depth': '0', 'p_lo': '0x1p-5', 'p_hi': '0x1p-4', 'theta_lo': '0x1.c463abeccb2bdp+1', 'theta_hi': '0x1.d0f4a996ed426p+1', 'method': '1', 'lb': '0x1.d70a3d70a3d71p-3', 'cutoff': '0'}
+Numerical leaf bounds NOT independently verified.

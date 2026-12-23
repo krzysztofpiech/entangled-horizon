@@ -1,0 +1,9 @@
+=== Build certify_qh_slab_r2_1 ===
+ab111313ed2d1de7dbc26608e84ec741f973e7a8b13967ddc9ec4ed7e34549fa  /home/krzys/f8a_r2_replay/repo/reviews/paper1/final_review_20261222/F8a_R2_1/certify_qh_slab_r2_1.cpp
+3801a10e56cfb6269a10618ec1ead0b8ba6463c17a51ed909303bdd41de5e759  /home/krzys/f8a_r2_replay/repo/reviews/paper1/final_review_20261222/F8a_R2_1/qh_slab_inputs_r2.bits
+747b71340b0d9da8da910ce629068d9d4dfb3563897909e7b97f2090f3edba7a  /tmp/certify_qh_slab_r2_1
+FMA_COUNT=0
+/home/krzys/f8a_r2_replay/repo/reviews/paper1/final_review_20261222/F8a_R2_1/certify_qh_slab_r2_1.cpp:59:3: error: #error Finite-math-only invalidates the nonfinite guards
+/home/krzys/f8a_r2_replay/repo/reviews/paper1/final_review_20261222/F8a_R2_1/certify_qh_slab_r2_1.cpp:59:3: error: #error Finite-math-only invalidates the nonfinite guards
+/home/krzys/f8a_r2_replay/repo/reviews/paper1/final_review_20261222/F8a_R2_1/certify_qh_slab_r2_1.cpp:71:2: error: #error Assertions must remain enabled
+F8A_R2_WORKER_V1	2048	0x1.ccf6be37de93bp-3

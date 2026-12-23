@@ -1,0 +1,150 @@
+========================================================================================
+HORIZON F7e — INDEPENDENT MATHEMATICAL & NUMERICAL AUDIT (NO grid.bin / NO FLINT)
+========================================================================================
+Python  : 3.12.3 (/home/krzys/envs/research/.venv/bin/python)
+Platform: Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39
+Libraries: mpmath=1.3.0, sympy=1.14.0
+Out dir : /mnt/c/Users/krzys/Documents/horizon-information/reviews/ai/F7e_AG/20261222_021511Z
+========================================================================================
+PART 1: EXACT SYMBOLIC VERIFICATION (SymPy)
+========================================================================================
+[OK] P^2 = P and P Z P = (G/c) P verified symbolically.
+[OK] In adapted basis {e, k} at Re(d)=0: N(u_i) = [[2X, B_B], [B_A, 0]] EXACT.
+[OK] B(u_i) = max(||P N (I-P)||_2, ||(I-P) N P||_2) = max(|B_A|, |B_B|) EXACT.
+[OK] Crossover T(xi) = [[G'(u_i)xi + 2pi X, pi B_B], [pi B_A, 0]]:
+     tr(T T^T) = alpha(xi)^2 + pi^2(B_A^2 + B_B^2), det(T T^T) = pi^4 B_A^2 B_B^2.
+     Exact minimum over xi in R is at xi_* = -2*pi*X / G'(u_i),
+     with min_xi ||T(xi)||_2 = pi * max(|B_A|, |B_B|) > 0.
+[OK] Homodyne gap expansion: (1/2 - P_hom) / phi(1) = 7*mu**4/64 + 5*mu**3/32 + mu**2/4 + mu/2 + O(mu^4)
+     Exact leading coeff = (1/2)*phi(1)*mu, quadratic coeff = (1/4)*phi(1)*mu^2.
+[OK] Counterexample to Meta's omitted-cross-term bound at t0=1.0e-06:
+     (I_A + |C|)^2 / w_A = 0.999999999998 > P_A + P_B/2 = 0.75
+     Valid F7d/F7e bound <= P_A + P_B = 1.000000 holds strictly (True).
+
+========================================================================================
+PART 2: EXACT ANALYTIC BOUNDS ON H(v), F_u(t), QUADRATURE & IR KERNELS (mpmath 60 dps)
+========================================================================================
+K_H (n=320, kmax=36) = 0.051240105464897399285039345867879459
+|K_H(320,36) - K_H(480,40)| = 5.26806e-76
+sup |F_u(t)| <= int H(v) dv          = 0.375797870739   (claimed <= 1: True)
+sup |d_t F_u(t)| <= int |v| H(v) dv  = 0.647200712833   (claimed <= 4: True)
+sup |d_t^2 F_u(t)| <= int v^2 H(v)dv = 1.14398355446
+sup |d_u F_u(t)| <= int e^v H(v) dv  = 2.1796409175
+H(-ln 2) jump                        = 0.000173049899818
+int |H'(v)| dv                       = 1.23843241945
+Uniform IBP bound M1 (|F_u(t)|<=M1/|t|, u in [0,1]) = 3.41824638686
+Plancherel L2 Lipschitz const ||F_u - F_u0||_L2 / |u-u0| <= 6.08014134687
+Exact Lipschitz bound on |F(+-t)|^2 & conj(mf): 0.4864332996 (claimed <= 8: True)
+Exact IR subtracted integrand bound (on (0,q_m]): 0.1494425243 <= claimed 3.0
+E_1.2 check for certify_phase_zeros.py (n=480, u in [0,1]):
+  max |k| on E_1.2     = 33.128478 (< 34: True)
+  max |integrand F0|   = 103.79981 -> GL err <= 2.01016e-73
+  max |integrand F0'|  = 858.8591 -> GL err <= 1.66324e-72
+  tail k>=32 for F0    = 1.87545e-76
+  tail k>=32 for F0'   = 6.01577e-75
+  padding in script    = 1e-38 (exceeds both GL+tail by > 10^10x: True)
+Scan c(u)=|F_u(0)|^2 on [0,1] (1001 pts): min c = 0.0170442490203 at u = 1.0 (> 0)
+
+========================================================================================
+PART 3: INDEPENDENT CERTIFICATION OF EXACTLY 4 SIMPLE PHASE ZEROS (mpmath.iv, NO FLINT/NO GRID)
+========================================================================================
+Quadrature check (n=240 vs n=320): max|dF0|=5.0979e-57, max|dF0'|=1.2235e-55
+[PASS] Complement [0,1] \ union(4 brackets) certified root-free in 52 mpmath.iv leaves.
+[PASS] Root u_1 in [27/200, 17/125]: G' in [[-1.585112409275450049740254920107732149164785008698, -1.585112409275450049740254920107732149164785008698], [-1.5662521395088575718454957673722954526105868586687, -1.5662521395088575718454957673722954526105868586687]]
+       u_1 = 0.135403741458123991350211935317 (|u - cert_log| = 1.373e-17), a_1 = 7.385320296406046775404
+       c(u_1) = 0.13582219307412, eps = +1, G'(u_1) = -1.57585848719981, G''(u_1) = 1.81086457971
+[PASS] Root u_2 in [81/200, 203/500]: G' in [[1.1504669540093743626350071304039135637812346555772, 1.1504669540093743626350071304039135637812346555772], [1.1655065440038395784587381732380499191004703994199, 1.1655065440038395784587381732380499191004703994199]]
+       u_2 = 0.405994382383440058847574954549 (|u - cert_log| = 1.437e-17), a_2 = 2.463088267698131078294
+       c(u_2) = 0.0994771859383366, eps = -1, G'(u_2) = 1.15603846425911, G''(u_2) = -3.9776329863
+[PASS] Root u_3 in [27/40, 169/250]: G' in [[-0.63133545531705418830267186946944189696653643595833, -0.63133545531705418830267186946944189696653643595833], [-0.62036275429074660928918697055338633076902580993159, -0.62036275429074660928918697055338633076902580993159]]
+       u_3 = 0.675918869227304728716201972362 (|u - cert_log| = 2.039e-17), a_3 = 1.479467500505167937771
+       c(u_3) = 0.0535482735391811, eps = +1, G'(u_3) = -0.624356336754471, G''(u_3) = 3.56381936709
+[PASS] Root u_4 in [118/125, 189/200]: G' in [[0.24723205218182535381971564992101558125197249353529, 0.24723205218182535381971564992101558125197249353529], [0.25414411818942578595475951246107256371979011529006, 0.25414411818942578595475951246107256371979011529006]]
+       u_4 = 0.944757360072217338314807106026 (|u - cert_log| = 4.613e-18), a_4 = 1.058472833621068492419
+       c(u_4) = 0.0213575964736243, eps = -1, G'(u_4) = 0.250168515810658, G''(u_4) = -1.98267465638
+
+========================================================================================
+PART 4: INDEPENDENT RESIDUALS & ASYMPTOTIC COEFFICIENTS AT ALL 4 PHASE ZEROS (NO GRID.BIN)
+========================================================================================
+Parseval+Hilbert quadrature self-check (n_panel=48 vs 72 at u_1): max_diff = 8.5199e-43
+Direct t-integration (t_max=128 + H_jump^2/128) vs Parseval+Hilbert at u_1:
+  |daA|=1.462e-13, |daB|=1.012e-13, |dc1_re|=2.539e-44, |dc1_im|=2.662e-44
+
+[Root 1] u_1 = 0.1354037414581239913502, a_1 = 7.38532029640604678
+  B_A = 0.3617304234398694, B_B = 0.5795021034199266, X = -8.699763928206783e-5
+  B_A + B_B = 0.941232526859796 >= exact integral lower bound 0.9411363078895468 > 0
+  B(u_i) = max(|B_A|, |B_B|) = 0.5795021034199266 > 0
+  2*pi*||N(u_i)||_2 = 3.64111937058194604  (certify_phase_zeros.log: 3.6411194, |diff|=2.942e-8)
+  Crossover min shift xi_* = -0.000346872700396, min_xi ||T(xi)||_2 = 1.8205595508439
+
+[Root 2] u_2 = 0.4059943823834400588476, a_2 = 2.46308826769813108
+  B_A = 0.1821718537375653, B_B = 0.7747897308568145, X = 0.0001802254315980714
+  B_A + B_B = 0.9569615845943799 >= exact integral lower bound 0.9563340568223687 > 0
+  B(u_i) = max(|B_A|, |B_B|) = 0.7747897308568145 > 0
+  2*pi*||N(u_i)||_2 = 4.86814801071658717  (certify_phase_zeros.log: 4.86814801, |diff|=7.166e-10)
+  Crossover min shift xi_* = -0.000979543344626, min_xi ||T(xi)||_2 = 2.4340737265366
+
+[Root 3] u_3 = 0.6759188692273047287162, a_3 = 1.47946750050516794
+  B_A = 0.0724733101062001, B_B = 0.9043628205957448, X = -0.0001404374761274136
+  B_A + B_B = 0.9768361307019449 >= exact integral lower bound 0.9759195602759423 > 0
+  B(u_i) = max(|B_A|, |B_B|) = 0.9043628205957448 > 0
+  2*pi*||N(u_i)||_2 = 5.68227946255014454  (certify_phase_zeros.log: 5.68227946, |diff|=2.55e-9)
+  Crossover min shift xi_* = -0.00141328698795, min_xi ||T(xi)||_2 = 2.8411395933633
+
+[Root 4] u_4 = 0.9447573600722173383148, a_4 = 1.05847283362106849
+  B_A = 0.02254455816011011, B_B = 0.968223681799111, X = 6.004237147557673e-5
+  B_A + B_B = 0.9907682399592212 >= exact integral lower bound 0.9900789623845884 > 0
+  B(u_i) = max(|B_A|, |B_B|) = 0.968223681799111 > 0
+  2*pi*||N(u_i)||_2 = 6.08352885835853343  (certify_phase_zeros.log: 6.08352886, |diff|=1.641e-9)
+  Crossover min shift xi_* = -0.001508012889, min_xi ||T(xi)||_2 = 3.0417644057717
+
+========================================================================================
+PART 5: DIRECT VERIFICATION OF CROSSOVER THEOREM (2) & UNIFORM TWO-SIDED BOUND (3) (NO GRID.BIN)
+========================================================================================
+
+--- 5A. Convergence at exact phase zeros (xi = 0) ---
+  Root 1 (target=3.64111937058): | 2^-40: 4.67648744 (err*ell=28.706) | 2^-100: 4.05526663 (err*ell=28.707) | 2^-300: 3.77916845 (err*ell=28.706) | 2^-1000: 3.68253409 (err*ell=28.706)
+  Root 2 (target=4.86814801072): | 2^-40: 5.79405465 (err*ell=25.672) | 2^-100: 5.23851063 (err*ell=25.672) | 2^-300: 4.9916022 (err*ell=25.672) | 2^-1000: 4.90518427 (err*ell=25.672)
+  Root 3 (target=5.68227946255): | 2^-40: 6.45653063 (err*ell=21.467) | 2^-100: 5.99197987 (err*ell=21.467) | 2^-300: 5.78551291 (err*ell=21.467) | 2^-1000: 5.71324949 (err*ell=21.467)
+  Root 4 (target=6.08352885836): | 2^-40: 6.70859126 (err*ell=17.33) | 2^-100: 6.33355388 (err*ell=17.33) | 2^-300: 6.16687051 (err*ell=17.33) | 2^-1000: 6.10853135 (err*ell=17.33)
+
+--- 5B. Crossover profile u(q) = u_1 + xi/ell around Root 1 (comparing vs eq. (2)) ---
+  xi=     -5.0        | pred=8.16187758143 | 2^-100: 9.579734046 (d*ell=98.278) | 2^-300: 8.926969046 (d*ell=159.1) | 2^-1000: 8.417410672 (d*ell=177.12)
+  xi=     -2.0        | pred=3.77293617276 | 2^-100: 4.683238775 (d*ell=63.097) | 2^-300: 4.092814336 (d*ell=66.517) | 2^-1000: 3.870254753 (d*ell=67.456)
+  xi=-0.0003468727 [xi_*] | pred=1.82055955084 | 2^-100: 2.027620767 (d*ell=14.352) | 2^-300: 1.889579897 (d*ell=14.352) | 2^-1000: 1.841265649 (d*ell=14.352)
+  xi=      0.0        | pred=1.82055968529 | 2^-100: 2.027633316 (d*ell=14.353) | 2^-300: 1.889584226 (d*ell=14.353) | 2^-1000: 1.841267047 (d*ell=14.353)
+  xi=      2.0        | pred=3.77386899476 | 2^-100: 4.617448784 (d*ell=58.472) | 2^-300: 4.073672155 (d*ell=62.342) | 2^-1000: 3.865416935 (d*ell=63.456)
+  xi=      5.0        | pred=8.1629339254 | 2^-100: 9.043356334 (d*ell=61.026) | 2^-300: 8.731241617 (d*ell=118.18) | 2^-1000: 8.358816809 (d*ell=135.78)
+
+--- 5C. Off-zero verification at u = 0, 0.5, 1.0 (NO grid.bin vs check_ir_phase.log) ---
+  u=0.0, q=2^-100  : ratio=1.308024207454 (check_ir_phase.log=1.308024207, |diff|=4.537e-10) | limit |G|/c=1.0
+  u=0.0, q=2^-1000 : ratio=1.028944236793 (check_ir_phase.log=1.0289442368, |diff|=6.86e-12) | limit |G|/c=1.0
+  u=0.0, q=2^-10000: ratio=1.00287584184 (check_ir_phase.log=1.00287584184, |diff|=2.082e-13) | limit |G|/c=1.0
+  u=0.5, q=2^-100  : ratio=1.388397270424 (check_ir_phase.log=1.38839727, |diff|=4.238e-10) | limit |G|/c=0.887991509116
+  u=0.5, q=2^-1000 : ratio=0.9340208176457 (check_ir_phase.log=0.934020818, |diff|=3.543e-10) | limit |G|/c=0.887991509116
+  u=0.5, q=2^-10000: ratio=0.892548812963 (check_ir_phase.log=0.89254881296, |diff|=2.978e-12) | limit |G|/c=0.887991509116
+  u=1.0, q=2^-100  : ratio=3.110795215094 (check_ir_phase.log=3.1107952, |diff|=1.509e-8) | limit |G|/c=0.603106408455
+  u=1.0, q=2^-1000 : ratio=0.7899319458531 (check_ir_phase.log=0.789931946, |diff|=1.469e-10) | limit |G|/c=0.603106408455
+  u=1.0, q=2^-10000: ratio=0.6192990304923 (check_ir_phase.log=0.6192990305, |diff|=7.714e-12) | limit |G|/c=0.603106408455
+
+--- 5D. Global scan on u in [0, 1] for two-sided uniform estimate (3) ---
+  Global scan (61 points across [0,1] incl. all 4 roots & neighborhoods):
+  max ||N(u)||_2 = 0.9799838759 (pi*max||N||_2 = 3.078710145)
+  min (|G(u)| + B(u)) = 0.1412240397 > 0  (never vanish simultaneously)
+  q = 2^-40 : K_eff = mu/(2 h q ell (1 + ell|G|)) in [1.4514983 (at u=0.075), 3.3542956 (at u=0.94475736)]
+  q = 2^-100: K_eff = mu/(2 h q ell (1 + ell|G|)) in [1.134188 (at u=0.1), 3.1667769 (at u=0.94475736)]
+  q = 2^-300: K_eff = mu/(2 h q ell (1 + ell|G|)) in [0.98182208 (at u=0.125), 3.0834353 (at u=0.94475736)]
+
+--- 5E. Check worst-case shifted minima u_i + xi_{*,i}/ell (where diagonal entry vanishes) ---
+  Root 1 shifted min (2^-100): u=0.135398737143, ell|G|=0.000546624, mu/(2hqell)=2.027620767 (pred min=1.820559551), K_eff=2.026513
+  Root 1 shifted min (2^-300): u=0.135402073353, ell|G|=0.000546623, mu/(2hqell)=1.889579897 (pred min=1.820559551), K_eff=1.8885476
+  Root 2 shifted min (2^-100): u=0.40598025056, ell|G|=0.00113242, mu/(2hqell)=2.619228972 (pred min=2.434073727), K_eff=2.6162663
+  Root 2 shifted min (2^-300): u=0.405989671776, ell|G|=0.0011324, mu/(2hqell)=2.495791816 (pred min=2.434073727), K_eff=2.4929688
+  Root 3 shifted min (2^-100): u=0.675898479806, ell|G|=0.000882446, mu/(2hqell)=2.995969695 (pred min=2.841139593), K_eff=2.9933282
+  Root 3 shifted min (2^-300): u=0.675912072754, ell|G|=0.000882412, mu/(2hqell)=2.892749094 (pred min=2.841139593), K_eff=2.8901987
+  Root 4 shifted min (2^-100): u=0.944735604045, ell|G|=0.00037729, mu/(2hqell)=3.166769131 (pred min=3.041764406), K_eff=3.1655748
+  Root 4 shifted min (2^-300): u=0.944750108063, ell|G|=0.000377268, mu/(2hqell)=3.083432136 (pred min=3.041764406), K_eff=3.0822693
+
+Saved CSVs: phase_zeros_independent.csv, crossover_profile_root1.csv, uniform_two_sided_scan.csv
+
+ALL INDEPENDENT F7e AUDIT CHECKS PASSED in 214.96s.

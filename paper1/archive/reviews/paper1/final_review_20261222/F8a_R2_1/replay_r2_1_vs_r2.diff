@@ -1,0 +1,20 @@
+--- /home/krzys/f8a_r2_replay/repo/reviews/paper1/final_review_20261222/F8a_R2_checkpoint/replay.py	2026-12-23 02:56:19.638074775 +0100
++++ /home/krzys/f8a_r2_replay/repo/reviews/paper1/final_review_20261222/F8a_R2_1/replay.py	2026-12-23 09:57:04.249008900 +0100
+@@ -60,7 +60,7 @@
+ def identity(worker, bits):
+     need(digest(bits) == BITS_SHA, 'unexpected input digest')
+     return dict(format=FORMAT, worker_sha256=digest(worker), bits_sha256=BITS_SHA,
+-                source_sha256=digest(HERE/'certify_qh_slab_r2.cpp'),
++                source_sha256=digest(HERE/'certify_qh_slab_r2_1.cpp'),
+                 driver_sha256=digest(Path(__file__)), verifier_sha256=digest(HERE/'verify_topology.py'),
+                 threshold=TARGET, threshold_hex=vt.TARGET.hex(), grid=[32,64],
+                 system=platform.system(), machine=platform.machine(),
+@@ -311,7 +311,7 @@
+     parser = argparse.ArgumentParser(description=__doc__,allow_abbrev=False)
+     parser.add_argument('action',choices=['start','resume','status'])
+     parser.add_argument('state',type=Path)
+-    parser.add_argument('--worker',type=Path,default=HERE/'certify_qh_slab_r2')
++    parser.add_argument('--worker',type=Path,default=HERE/'certify_qh_slab_r2_1')
+     parser.add_argument('--bits',type=Path,default=HERE/'qh_slab_inputs_r2.bits')
+     parser.add_argument('--jobs',type=int,default=1)
+     group=parser.add_mutually_exclusive_group()

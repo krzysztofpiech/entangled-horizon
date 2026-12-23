@@ -1,0 +1,9 @@
+paths.tsv 21 same boxes, methods, cutoffs and decisions
+stage 1 n 10 positive 10 tightest early0 - lb 0.2250800107324068 margin 1.0732406768854119e-08 max_abs_change 0.0
+stage 2 n 5 positive 5 tightest s2_722000 - lb 0.22508388763104045 margin 3.8876310404223346e-06 max_abs_change 9.636735853746359e-14
+stage 3 n 6 positive 6 tightest s3_37000 - lb 0.22508100916116186 margin 1.009161161830141e-06 max_abs_change 0.0
+stress.tsv 75 same boxes, methods, cutoffs and decisions
+stage 1 n 25 positive 9 tightest early0 24 lb 0.22508000000920481 margin 9.204775830440326e-12 max_abs_change 0.0
+stage 2 n 25 positive 12 tightest s2_722000 24 lb 0.22508000000547082 margin 5.4707904872941526e-12 max_abs_change 9.636735853746359e-14
+stage 3 n 25 positive 12 tightest s3_37000 22 lb 0.22508000000147457 margin 1.4745427101559017e-12 max_abs_change 0.0
+R1 7 BBP exceptions, R2 zero. R2 7 bad FP configurations rejected. Microcases 5/5 completed.

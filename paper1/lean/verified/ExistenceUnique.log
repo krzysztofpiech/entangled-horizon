@@ -1,0 +1,2 @@
+'HorizonThreshold.exists_best_of_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HorizonThreshold.unique_best_of_band' depends on axioms: [propext, Classical.choice, Quot.sound]

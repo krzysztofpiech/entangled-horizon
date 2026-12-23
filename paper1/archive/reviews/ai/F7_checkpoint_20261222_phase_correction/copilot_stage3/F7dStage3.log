@@ -1,0 +1,6 @@
+'HorizonThreshold.local_min_max_implies_local_constancy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HorizonThreshold.second_derivative_zero_of_local_min_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HorizonThreshold.no_local_min_of_negative_second_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HorizonThreshold.local_strict_drop_of_no_local_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HorizonThreshold.unique_best_on_nested_bands' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HorizonThreshold.unique_best_on_F7d_bands' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+HORIZON_ORDER=280; frozen v0.9 sensitivity.py; archived first candidate
+{'prep': 'SRC', 'variant': 'A', 'ap': '38.7005', 'ad': '38.7005', 'r': '1.0', 'theta': '0.0', 'hom': '0.14136346362177055', 'het': '0.1632370248697747'}
+recomputed hom, het: (np.float64(0.14136346362177032), 0.16323702486977448)
+ordinary floating-point check, not an enclosure

@@ -1,0 +1,29 @@
+
+Exact rational witness chosen: q=1134519/12500000, p=48060181/50000000, theta=222318687/100000000
+
+220-bit Arb rigorous integrals at q = 1134519/12500000 (computed in 1.95s, NO grid.bin):
+  I_A  = [0.0218189952230430115 +/- 4.20e-20]
+  I_B  = [0.9796782596439622855 +/- 7.66e-20]
+  U_A  = [0.003075110494879396797668 +/- 1.63e-25]
+  U_B  = [0.004069198496742578873700 +/- 2.42e-25]
+  Re C = [0.003211243370825019152 +/- 4.57e-22]
+  Im C = [-0.004169810339085780905 +/- 6.06e-22]
+Minimax-basis covariance enclosures:
+  S' = [[[17.5293313001 +/- 4.20e-11], [1e-16 +/- 3.88e-17]], [[1e-16 +/- 3.88e-17], [9.94361809649 +/- 3.24e-12]]]
+  E' = [[[1.42184338048 +/- 3.89e-12], [7e-16 +/- 8.89e-17]], [[7e-16 +/- 8.89e-17], [17.5293313001 +/- 4.19e-11]]]
+Built 220-bit Arb Fock blocks (N=320, 2 x 160x160) in 0.24s.
+  Block even (160x160): ||W^2-I||_F <= [8.78703e-13 +/- 6.62e-20], Tr(W D)/||W||_inf = [0.612138745145863 +/- 9.32e-16]
+  Block odd  (160x160): ||W^2-I||_F <= [4.70210e-13 +/- 1.57e-19], Tr(W D)/||W||_inf = [0.487574887644592 +/- 6.05e-16]
+
+Dual trace-norm certification finished in 0.86s:
+  ||rho_E - rho_S||_1 >= [1.09971363279046 +/- 5.69e-15]
+  P_H(q_w, p_w, th_w) <= [0.225071591802386 +/- 4.23e-16]
+  Strictly < 0.225071591802387 ?  True
+  Reference P_hom at witness = 0.230265743664
+Saved certified witness to witness_certificate.json
+
+PASS: Step 2 witness certificate completed in 3.07s.
+
+real	0m3.669s
+user	0m4.866s
+sys	0m0.100s

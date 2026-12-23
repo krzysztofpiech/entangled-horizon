@@ -1,0 +1,12 @@
+UV progress {'visits': 10000, 'split': 5005, 'certified': 4995} queue 11 seconds 4.29
+UV progress {'visits': 20000, 'split': 10004, 'certified': 9996} queue 9 seconds 4.82
+UV progress {'visits': 30000, 'split': 15006, 'certified': 14994} queue 13 seconds 5.34
+UV progress {'visits': 40000, 'split': 20004, 'certified': 19996} queue 9 seconds 5.87
+UV progress {'visits': 50000, 'split': 25004, 'certified': 24996} queue 9 seconds 6.41
+UV progress {'visits': 60000, 'split': 30005, 'certified': 29995} queue 11 seconds 6.95
+UV progress {'visits': 70000, 'split': 35005, 'certified': 34995} queue 11 seconds 7.51
+UV progress {'visits': 80000, 'split': 40005, 'certified': 39995} queue 11 seconds 8.06
+UV progress {'visits': 90000, 'split': 45006, 'certified': 44994} queue 13 seconds 8.58
+UV progress {'visits': 100000, 'split': 50005, 'certified': 49995} queue 11 seconds 9.12
+TIME/CELL BUDGET, incomplete root [['3', '13/4'], ['0', '1'], ['0', '1']]
+{"strip": "UV", "counts": {"visits": 100000, "split": 50005, "certified": 49995}, "seconds": 9.125205248999919, "complete_roots": [], "min_fidelity": "[0.69767680054988280550309805888606631 +/- 2.55e-36]"}

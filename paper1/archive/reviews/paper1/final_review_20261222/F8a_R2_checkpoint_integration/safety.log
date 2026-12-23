@@ -1,0 +1,42 @@
+OK 1 worker rejects malformed and out-of-range indices
+OK 2 explicit scope required, ambiguous and invalid selectors rejected
+OK 3 bounded run exits 3, no global output
+OK 4 start never replaces a prior state
+OK 5 missing manifest
+OK 6 interrupted manifest
+OK 7 different verifier
+OK 8 foreign run with same inputs
+OK 9 swapped checkpoint
+OK 10 truncation
+OK 11 bit edit
+OK 12 extra root outside grid
+OK 13 symlink instead of a root
+OK 14 changed threshold in manifest
+OK 15 premature final trace
+OK 16 input byte change
+OK 17 different executable
+OK 18 missing checkpoint recomputed deterministically
+OK 19 limit counts only missing roots
+OK 20 wrong root header
+OK 21 wrong leaf root
+OK 22 impossible cutoff
+OK 23 lb at machine threshold
+OK 24 duplicate leaf
+OK 25 missing sibling
+OK 26 wrong root boundary
+OK 27 wrong stage counts
+OK 28 wrong root minimum
+OK 29 missing footer
+OK 30 trailing data
+OK 31 SIGKILL before atomic link, correct recovery
+OK 32 SIGKILL after atomic link, correct recovery
+OK 33 no clobber
+OK 34 disk full before commit
+OK 35 no checkpoint after nonzero worker response
+OK 36 no checkpoint after partial worker response
+OK 37 no checkpoint after badfp worker response
+OK 38 synthetic missing last root
+OK 39 final verifier rejects before publication
+OK 40 synthetic 2048-root merge: exact 2050 rows and footer, idempotent finalization
+OK 41 damaged existing final never silently replaced
+checks 41 passed; complete merge used synthetic records only

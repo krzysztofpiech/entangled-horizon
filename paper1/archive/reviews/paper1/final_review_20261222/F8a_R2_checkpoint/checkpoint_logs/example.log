@@ -1,0 +1,24 @@
+python3 replay.py start ../r2-proba --limit 4 --jobs 2
+CHECKED run=08f5dd24771664fb48e4d1427bcb67a8a9bbe6c89ba9e52cfbfb90b536a09350 roots=0/2048 leaves=0 stages=(0, 0, 0) min_lb=-
+WORK root=0
+WORK root=1
+SAVED root=0 roots=1/2048 leaves=1 root_min=0.39908255778346458
+SAVED root=1 roots=2/2048 leaves=1 root_min=0.39908255778346458
+WORK root=2
+WORK root=3
+SAVED root=2 roots=3/2048 leaves=1 root_min=0.39908255778346458
+SAVED root=3 roots=4/2048 leaves=1 root_min=0.39908255778346458
+PAUSED roots=4/2048 leaves=4 stages=(4, 0, 0) min_lb=0.39908255778346458
+exit 3
+python3 replay.py status ../r2-proba
+CHECKED run=08f5dd24771664fb48e4d1427bcb67a8a9bbe6c89ba9e52cfbfb90b536a09350 roots=4/2048 leaves=4 stages=(4, 0, 0) min_lb=0.39908255778346458
+PAUSED or in progress; no verified final trace
+exit 3
+python3 replay.py resume ../r2-proba --limit 2 --jobs 1
+CHECKED run=08f5dd24771664fb48e4d1427bcb67a8a9bbe6c89ba9e52cfbfb90b536a09350 roots=4/2048 leaves=4 stages=(4, 0, 0) min_lb=0.39908255778346458
+WORK root=4
+SAVED root=4 roots=5/2048 leaves=1 root_min=0.39908255778346458
+WORK root=5
+SAVED root=5 roots=6/2048 leaves=1 root_min=0.39908255778346458
+PAUSED roots=6/2048 leaves=6 stages=(6, 0, 0) min_lb=0.39908255778346458
+exit 3

@@ -1,0 +1,11 @@
+'HorizonThreshold.exists_best_of_band_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HorizonThreshold.global_best_mem_of_better_outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HorizonThreshold.no_valley_of_local_strict_drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HorizonThreshold.no_local_min_of_nonzero_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HorizonThreshold.local_max_of_negative_second_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HorizonThreshold.local_drop_of_negative_quadratic_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HorizonThreshold.local_drop_of_negative_second_order_taylor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HorizonThreshold.no_local_min_of_negative_second_order_taylor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HorizonThreshold.unique_best_from_stage2' depends on axioms: [propext, Classical.choice, Quot.sound]

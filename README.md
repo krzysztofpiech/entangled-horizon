@@ -14,10 +14,10 @@ An observer who keeps accelerating in empty space has a horizon behind them, jus
 
 | | Topic | Status |
 |---|---|---|
-| 1 | Optimal homodyne receiver: a unique best low-frequency threshold and the infrared limit | in preparation |
+| 1 | [Optimal homodyne receiver: a unique best low-frequency threshold and the infrared limit](paper1/) ([PDF](paper1/Horizon-Paper1-v101.pdf)) | manuscript v1.0.1, not yet peer reviewed |
 | … | further papers | planned |
 
-Each paper gets its own folder here (`paper1/`, …) with the manuscript, the data behind every figure, the computer-assisted proofs and their checksums. Every release is archived on Zenodo with a DOI. Material appears together with the arXiv preprint.
+Each paper gets its own folder here (`paper1/`, …) with the manuscript, the data behind every figure, the computer-assisted proofs and their checksums. An arXiv preprint and a Zenodo archive with a DOI are planned.
 
 ## On the shoulders of giants
 
@@ -29,4 +29,4 @@ The research uses several AI models for derivations, code, independent replicati
 
 ## Licence
 
-Code: MIT ([`LICENSE`](LICENSE)). Text, data, certificates and figures: CC BY 4.0 ([`LICENSE-DATA.md`](LICENSE-DATA.md)).
+Code: MIT ([`LICENSE`](LICENSE)). Text, data, certificates and figures: CC BY 4.0 ([`LICENSE-DATA.md`](LICENSE-DATA.md)). The manuscripts themselves are © Krzysztof Piech; their licence will be set with the preprint.

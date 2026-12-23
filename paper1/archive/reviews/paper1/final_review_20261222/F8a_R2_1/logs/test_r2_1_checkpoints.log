@@ -1,0 +1,33 @@
+--- start --roots 1955,2047 ---
+CHECKED run=b18c40a0d73d54c901cf01aa702d52237426e646a7361cf2790a8033e502947e roots=0/2048 leaves=0 stages=(0, 0, 0) min_lb=-
+WORK root=1955
+WORK root=2047
+SAVED root=2047 roots=1/2048 leaves=2823 root_min=0.22508035882056066
+SAVED root=1955 roots=2/2048 leaves=115 root_min=0.22513801059506233
+PAUSED roots=2/2048 leaves=2938 stages=(2787, 151, 0) min_lb=0.22508035882056066
+EXIT=3
+--- status (after start) ---
+CHECKED run=b18c40a0d73d54c901cf01aa702d52237426e646a7361cf2790a8033e502947e roots=2/2048 leaves=2938 stages=(2787, 151, 0) min_lb=0.22508035882056066
+PAUSED or in progress; no verified final trace
+EXIT=3
+--- resume --roots 1955,2000,2047 ---
+CHECKED run=b18c40a0d73d54c901cf01aa702d52237426e646a7361cf2790a8033e502947e roots=2/2048 leaves=2938 stages=(2787, 151, 0) min_lb=0.22508035882056066
+WORK root=2000
+SAVED root=2000 roots=3/2048 leaves=3931 root_min=0.22508043449669296
+PAUSED roots=3/2048 leaves=6869 stages=(4126, 2743, 0) min_lb=0.22508035882056066
+EXIT=3
+--- status (after resume) ---
+CHECKED run=b18c40a0d73d54c901cf01aa702d52237426e646a7361cf2790a8033e502947e roots=3/2048 leaves=6869 stages=(4126, 2743, 0) min_lb=0.22508035882056066
+PAUSED or in progress; no verified final trace
+EXIT=3
+--- verify_composite negative check (incomplete 3/109 R2.1 must fail closed!) ---
+COMPOSITE VERIFY FAIL: R2.1 root set mismatch: count=3 expected=109 missing=[1939, 1940, 1941, 1942, 1943] extra=[]
+COMPOSITE_INCOMPLETE_EXIT=1
+total 720
+drwx------  2 krzys krzys   4096 Dec 23 10:14 .
+drwxrwxrwt 20 root  root    4096 Dec 23 10:11 ..
+-r--------  1 krzys krzys  11746 Dec 23 10:11 root-1955.ckpt
+-r--------  1 krzys krzys 412843 Dec 23 10:14 root-2000.ckpt
+-r--------  1 krzys krzys 295104 Dec 23 10:11 root-2047.ckpt
+-r--------  1 krzys krzys    657 Dec 23 10:11 run.json
+CHECKPOINT_TRIAL=PASS

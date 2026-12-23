@@ -1,0 +1,10 @@
+Root-free intervals certified: 56
+Unique simple root bracket 27/200 17/125 derivative [-1.6 +/- 0.0338]
+u = [0.13540374145812399135 +/- 5.85e-22] a = [7.3853202964060467754 +/- 4.78e-20] mu/(h q log(1/q)) -> [3.6411194 +/- 3.90e-8]
+Unique simple root bracket 81/200 203/500 derivative [1.2 +/- 0.0496]
+u = [0.40599438238344005885 +/- 3.10e-21] a = [2.4630882676981310783 +/- 6.98e-21] mu/(h q log(1/q)) -> [4.86814801 +/- 4.25e-9]
+Unique simple root bracket 27/40 169/250 derivative [-0.6 +/- 0.0314]
+u = [0.67591886922730472872 +/- 4.43e-21] a = [1.4794675005051679378 +/- 2.96e-20] mu/(h q log(1/q)) -> [5.68227946 +/- 5.12e-9]
+Unique simple root bracket 118/125 189/200 derivative [0.25 +/- 4.15e-3]
+u = [0.94475736007221733831 +/- 5.37e-21] a = [1.0584728336210684924 +/- 1.98e-20] mu/(h q log(1/q)) -> [6.08352886 +/- 3.95e-9]
+PHASE ROOT CERTIFICATE PASS: exactly four simple roots, conditional on analytic quadrature / enclosure bounds

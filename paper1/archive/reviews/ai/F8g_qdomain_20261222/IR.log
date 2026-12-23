@@ -1,0 +1,15 @@
+COMPLETED [['1/4096', '3/8192'], ['0', '1'], ['0', '1']] counts {'visits': 3063, 'split': 1531, 'certified': 1532}
+IR progress {'visits': 10000, 'split': 5004, 'certified': 4996} queue 10 seconds 4.32
+IR progress {'visits': 20000, 'split': 10001, 'certified': 9999} queue 4 seconds 4.85
+COMPLETED [['3/8192', '1/2048'], ['0', '1'], ['0', '1']] counts {'visits': 23970, 'split': 11984, 'certified': 11986}
+IR progress {'visits': 30000, 'split': 15002, 'certified': 14998} queue 7 seconds 5.39
+IR progress {'visits': 40000, 'split': 20003, 'certified': 19997} queue 9 seconds 5.91
+IR progress {'visits': 50000, 'split': 25002, 'certified': 24998} queue 7 seconds 6.44
+IR progress {'visits': 60000, 'split': 30002, 'certified': 29998} queue 7 seconds 6.99
+COMPLETED [['1/2048', '3/4096'], ['0', '1'], ['0', '1']] counts {'visits': 60815, 'split': 30406, 'certified': 30409}
+IR progress {'visits': 70000, 'split': 35002, 'certified': 34998} queue 8 seconds 7.57
+IR progress {'visits': 80000, 'split': 40002, 'certified': 39998} queue 8 seconds 8.1
+IR progress {'visits': 90000, 'split': 45000, 'certified': 45000} queue 4 seconds 8.62
+IR progress {'visits': 100000, 'split': 50001, 'certified': 49999} queue 6 seconds 9.16
+TIME/CELL BUDGET, incomplete root [['3/4096', '1/1024'], ['0', '1'], ['0', '1']]
+{"strip": "IR", "counts": {"visits": 100000, "split": 50001, "certified": 49999}, "seconds": 9.156894028999886, "complete_roots": [[["1/4096", "3/8192"], ["0", "1"], ["0", "1"]], [["3/8192", "1/2048"], ["0", "1"], ["0", "1"]], [["1/2048", "3/4096"], ["0", "1"], ["0", "1"]]], "min_fidelity": "[0.69767613792591350773948473664834460 +/- 2.02e-36]"}

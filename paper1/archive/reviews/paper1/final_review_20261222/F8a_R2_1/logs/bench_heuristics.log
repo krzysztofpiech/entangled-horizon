@@ -1,0 +1,19 @@
+=== EMPIRICAL HEURISTIC BENCHMARK (OpenMP threads=8, identical R2.1 math & target) ===
+
+Domain: DomA_root1946_path112
+  H0_Minimal_R2.1  wall=98.34 s cpu=594.31s (cpu_speedup=1.00x) leaves=(0,989,129) evals=(S2:2235,S3:252) unres=0 nf=0 min_lb=0.225080105839
+  H1_SplitRatio    wall=110.82s cpu=682.37s (cpu_speedup=0.87x) leaves=(0,989,129) evals=(S2:2235,S3:252) unres=0 nf=0 min_lb=0.225080105839
+  H2_TightS3Gate   wall=105.46s cpu=668.60s (cpu_speedup=0.89x) leaves=(0,989,129) evals=(S2:2235,S3:244) unres=0 nf=0 min_lb=0.225080105839
+  H3_Combined      wall=134.62s cpu=1031.36s (cpu_speedup=0.58x) leaves=(0,0,256) evals=(S2:511,S3:504) unres=0 nf=0 min_lb=0.226142620756
+
+Domain: DomB_root1942_minCore
+  H0_Minimal_R2.1  wall=149.72s cpu=1136.00s (cpu_speedup=1.00x) leaves=(0,0,256) evals=(S2:511,S3:511) unres=0 nf=0 min_lb=0.225083355838
+  H1_SplitRatio    wall=147.20s cpu=1110.56s (cpu_speedup=1.02x) leaves=(0,0,256) evals=(S2:511,S3:511) unres=0 nf=0 min_lb=0.225083355838
+  H2_TightS3Gate   wall=137.92s cpu=1048.53s (cpu_speedup=1.08x) leaves=(0,0,256) evals=(S2:511,S3:508) unres=0 nf=0 min_lb=0.225083355838
+  H3_Combined      wall=145.23s cpu=1098.49s (cpu_speedup=1.03x) leaves=(0,0,256) evals=(S2:511,S3:510) unres=0 nf=0 min_lb=0.225083355838
+
+Domain: DomC_root1948_flank
+  H0_Minimal_R2.1  wall=42.03 s cpu=304.32s (cpu_speedup=1.00x) leaves=(0,1655,0) evals=(S2:3309,S3:0) unres=0 nf=0 min_lb=0.225080096195
+  H1_SplitRatio    wall=42.10 s cpu=305.32s (cpu_speedup=1.00x) leaves=(0,1655,0) evals=(S2:3309,S3:0) unres=0 nf=0 min_lb=0.225080096195
+  H2_TightS3Gate   wall=40.28 s cpu=293.50s (cpu_speedup=1.04x) leaves=(0,1655,0) evals=(S2:3309,S3:0) unres=0 nf=0 min_lb=0.225080096195
+  H3_Combined      wall=246.78s cpu=1325.87s (cpu_speedup=0.23x) leaves=(0,1655,0) evals=(S2:3309,S3:970) unres=0 nf=0 min_lb=0.225080096195

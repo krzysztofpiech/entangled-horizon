@@ -1,0 +1,14 @@
+{
+  "certified_min_lower": "[0.2250842125943698457057981459099473865196 +/- 3.87e-41]",
+  "completed": true,
+  "corners": 15,
+  "counts": {
+    "certified": 8,
+    "pending": 0,
+    "split": 7,
+    "unresolved": 0
+  },
+  "iterations": 12,
+  "state_sha256": "d59ae285dcb103b4d7062b5ddded73ab13838f1d28695c005ef7470d16fddca0",
+  "wall_seconds": 6.045362931999989
+}
