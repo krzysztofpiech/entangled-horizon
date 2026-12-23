@@ -2,6 +2,9 @@
 
 > Public edition. Links point to copies in `archive/`. A link to `PROVENANCE.txt` marks an earlier draft or note
 > that is not included. Statements about pending deposits describe the date of each section.
+>
+> The manuscript in this folder is version 1.0.8. It differs from version 1.0.1 only in the AI Use Disclosure and in
+> Ref. [15], which now cites the Zenodo record. All theorems, equations, tables and figures are unchanged.
 
 ## Version 1.0.1 release update
 

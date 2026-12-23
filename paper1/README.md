@@ -1,12 +1,12 @@
 # Paper 1: manuscript, data, proofs and code
 
-K. Piech, *Optimal homodyne discrimination of Gaussian field states in a Rindler wedge: unique thresholds and infrared crossover*, version 1.0.1 (23 December 2026). Preprint version, not yet peer reviewed.
+K. Piech, *Optimal homodyne discrimination of Gaussian field states in a Rindler wedge: unique thresholds and infrared crossover*, version 1.0.8 (23 December 2026). Preprint version, not yet peer reviewed. The archived data and code are release 1.0.1; later manuscript versions change only the AI Use Disclosure and Ref. [15].
 
 ## What is here
 
 | Folder or file | Content |
 |---|---|
-| [`Horizon-Paper1-v101.pdf`](Horizon-Paper1-v101.pdf), [`.tex`](Horizon-Paper1-v101.tex) | The paper and its LaTeX source (REVTeX 4.2; uses `figures/`) |
+| [`Horizon-Paper1-v108.pdf`](Horizon-Paper1-v108.pdf), [`.tex`](Horizon-Paper1-v108.tex) | The paper and its LaTeX source (REVTeX 4.2; uses `figures/`) |
 | [`EVIDENCE_MAP.md`](EVIDENCE_MAP.md) | For each theorem, equation and table: the files that support it and the scope of each check |
 | `data/`, `plot_results.py`, `figures/` | Numerical data behind the figures, the plotting program, and the figures (PDF, PNG, EPS) |
 | `evidence/` | Short proof records, corrections ([`evidence/ERRATA.md`](evidence/ERRATA.md)) and the independent audit programs with their logs (`evidence/astra_v017/`) |
@@ -35,4 +35,4 @@ The archived release (Zenodo and GitHub source downloads) contains the data and 
 
 Files under `archive/` and most of `evidence/` are unchanged working records, some of them in Polish. They may name local folders, earlier version numbers, or a private working repository that is not needed to use this material. Reports of independent replays, some of them prepared with AI tools, are included where the evidence map relies on them. Earlier manuscript drafts, review correspondence and internal notes are not included. Where a record was later corrected, `evidence/ERRATA.md` and the evidence map take precedence.
 
-Licence: code MIT; data, certificates, figures and accompanying text CC BY 4.0 (see the repository root). The manuscript (`Horizon-Paper1-v101.pdf` and `.tex`) is © 2026 Krzysztof Piech and is not covered by these licences; its licence will be set with the arXiv preprint.
+Licence: code MIT; data, certificates, figures and accompanying text CC BY 4.0 (see the repository root). The manuscript (`Horizon-Paper1-v108.pdf` and `.tex`) is © 2026 Krzysztof Piech and is not covered by these licences; its licence will be set with the arXiv preprint.

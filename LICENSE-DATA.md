@@ -4,6 +4,6 @@ Data, logs, certificates, result files, figures and accompanying documentation i
 
 Attribution: cite the article and this repository.
 
-Not covered: the manuscripts (`paper1/Horizon-Paper1-v101.pdf` and `.tex`), © 2026 Krzysztof Piech. Their licence will be set with the preprint.
+Not covered: the manuscripts (`paper1/Horizon-Paper1-v108.pdf` and `.tex`), © 2026 Krzysztof Piech. Their licence will be set with the preprint.
 
 Source code (`*.py`, `*.cpp`, `*.lean`, `*.sh`) is under the MIT licence in `LICENSE`.

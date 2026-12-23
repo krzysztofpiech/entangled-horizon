@@ -14,7 +14,7 @@ An observer who keeps accelerating in empty space has a horizon behind them, jus
 
 | | Topic | Status |
 |---|---|---|
-| 1 | [Optimal homodyne receiver: a unique best low-frequency threshold and the infrared limit](paper1/) ([PDF](paper1/Horizon-Paper1-v101.pdf)) | manuscript v1.0.1, not yet peer reviewed |
+| 1 | [Optimal homodyne receiver: a unique best low-frequency threshold and the infrared limit](paper1/) ([PDF](paper1/Horizon-Paper1-v108.pdf)) | manuscript v1.0.8, not yet peer reviewed |
 | … | further papers | planned |
 
 Each paper gets its own folder here (`paper1/`, …) with the manuscript, the data behind every figure, the computer-assisted proofs and their checksums. The data, proofs and code of Paper 1, version 1.0.1, are archived on Zenodo: [doi:10.5281/zenodo.25567343](https://doi.org/10.5281/zenodo.25567343). An arXiv preprint is planned.

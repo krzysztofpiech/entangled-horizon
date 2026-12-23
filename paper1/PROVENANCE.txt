@@ -1,6 +1,7 @@
 Assembled from working-repository commit 93292716bd1d54c32343a04db9c96f535c0df0a3
 package reviews/ai/Paper1_v101_final_20261223/Horizon-Paper1-v101-reproducibility.zip
 sha256  5765ff0da07e43e18ab53ce2b29a9cd1b87db93eebca14d60186fe35a05d9665
+Manuscript (PDF, TeX) version 1.0.8 from commit d90a09d1bb19efd806c8f520085c8baff7964ab9, folder reviews/ai/Paper1_v108_final_20261223
 
 Left out of the package: internal README and revision notes, integration notes, text of the referee report.
 Horizon_F7a.zip and Horizon_F7e.zip (early stages, superseded by F7b-F7d and by the phase correction) are also left out.

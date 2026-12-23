@@ -1,5 +1,5 @@
 # Release archives (GitHub source downloads, Zenodo) hold data, proofs and code under open licences.
 # The manuscript is distributed separately, because one licence applies to every file of a Zenodo record.
-/paper1/Horizon-Paper1-v101.pdf export-ignore
-/paper1/Horizon-Paper1-v101.tex export-ignore
+/paper1/Horizon-Paper1-v*.pdf export-ignore
+/paper1/Horizon-Paper1-v*.tex export-ignore
 /docs export-ignore
